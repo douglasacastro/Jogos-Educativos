@@ -378,6 +378,17 @@ p.lead{color:var(--muted);margin:0 0 14px}
 .ajfb.ok{background:var(--ok)} .ajfb.no{background:var(--bad)}
 .ajref{display:block;color:var(--muted);font-size:.92rem;margin-top:4px}
 .ajm{background:var(--bg2);border-radius:14px;padding:10px 12px;margin-bottom:10px}
+.qjscene{position:relative;width:100%;max-width:620px;margin:0 auto;aspect-ratio:16/11;border-radius:22px;overflow:hidden;border:4px solid #1D2A44;background:linear-gradient(#FFF4C7,#CFE8FF 58%,#A6D98C 58%,#86C46C);box-shadow:0 6px 0 rgba(0,0,0,.15)}
+.qjill{position:absolute;left:50%;top:38%;transform:translate(-50%,-50%);font-size:clamp(40px,12vw,84px);display:flex;gap:4px;white-space:nowrap;filter:drop-shadow(0 4px 4px rgba(0,0,0,.18))}
+.qjjesus{position:absolute;left:5%;bottom:5%;width:clamp(54px,15vw,92px)}
+.qjjesus .ajjesus{width:100%}
+.qjkid{position:absolute;right:7%;bottom:5%;width:clamp(42px,11vw,70px)}
+.qjkid .bon{position:relative;transform:none;left:auto;top:auto;width:100%}
+.ajopt b{color:var(--sky)}
+.ajopt.qjok{background:var(--ok);box-shadow:0 3px 0 var(--leaf)}
+.ajopt.qjno{background:var(--bad);opacity:.7}
+.sbjesus{position:absolute;transform:translate(-50%,-100%);z-index:2;pointer-events:none}
+.sbjesus .ajjesus{width:100%}
 .kbmic{border:2px solid var(--line);border-radius:12px;padding:8px 10px;background:var(--bg);color:var(--ink);font:inherit;font-size:1.1rem;flex:1 1 160px;max-width:280px;min-width:0}
 .check{display:flex;gap:8px;align-items:center;color:var(--muted);font-size:.95rem;margin:10px 0}
 @media (prefers-reduced-motion: reduce){*{animation:none!important;transition:none!important}}
@@ -699,18 +710,18 @@ function updateStarsBadge(){ const el=$("#stars"); if(el&&V.player) el.textConte
 /* ---------- estado de navegação ---------- */
 const saved=cacheGet("sel")||{};
 const V = { cwN:5, forcaModo:"palavra", vset:null, pages:5, book:null, screen:"home", player:saved.player||"laura", tema:saved.tema||"animais", sel:saved.sel||["laura","luiza","douglas","bel"], open:null, game:null };
-const PARENT = {mat:"home",rel:"home",cad:"home",cadPers:"cad",cadTemas:"cad",cadFotos:"cad",ingSel:"home",ingHub:"ingSel",vocab:"ingHub",match:"ingHub",memory:"ingHub",dialog:"ingHub",speak:"ingHub",leitura:"ingHub",forca:"ingHub",cruz:"ingHub",quiz:"ingHub",sobeCfg:"mat",sobe:"sobeCfg",sobeIngCfg:"ingHub",sobeIng:"sobeIngCfg",ajCfg:"rel",aj:"ajCfg",matCfg:"mat",matPlay:"matCfg",dado:"matCfg",livro:"leitura",livroManual:"leitura",dialogoManual:"dialog"};
-const TITLES = {mat:"Matemática",rel:"Ensino Religioso",cad:"Cadastros",cadPers:"Cadastro de personagens",cadTemas:"Cadastro de temas",cadFotos:"Cadastro de fotos",ingSel:"Inglês – escolha o tema",vocab:"Palavras",match:"Ligue os pontos",memory:"Jogo da memória",dialog:"Diálogo",speak:"Fale em inglês",leitura:"Leitura",forca:"Jogo da forca",quiz:"Quiz em inglês",sobeCfg:"Sobe e desce",sobe:"Sobe e desce",sobeIngCfg:"Sobe e desce em inglês",ajCfg:"Ajude Jesus",aj:"Ajude Jesus",sobeIng:"Sobe e desce em inglês",dado:"Jogo do dado",cruz:"Palavras cruzadas",livro:"Livro",livroManual:"Criar livro manual",dialogoManual:"Inserir diálogo manual"};
+const PARENT = {mat:"home",rel:"home",cad:"home",cadPers:"cad",cadTemas:"cad",cadFotos:"cad",ingSel:"home",ingHub:"ingSel",vocab:"ingHub",match:"ingHub",memory:"ingHub",dialog:"ingHub",speak:"ingHub",leitura:"ingHub",forca:"ingHub",cruz:"ingHub",quiz:"ingHub",sobeCfg:"mat",sobe:"sobeCfg",sobeIngCfg:"ingHub",sobeIng:"sobeIngCfg",ajCfg:"rel",aj:"ajCfg",qjCfg:"rel",qj:"qjCfg",sobeRelCfg:"rel",sobeRel:"sobeRelCfg",matCfg:"mat",matPlay:"matCfg",dado:"matCfg",livro:"leitura",livroManual:"leitura",dialogoManual:"dialog"};
+const TITLES = {mat:"Matemática",rel:"Ensino Religioso",cad:"Cadastros",cadPers:"Cadastro de personagens",cadTemas:"Cadastro de temas",cadFotos:"Cadastro de fotos",ingSel:"Inglês – escolha o tema",vocab:"Palavras",match:"Ligue os pontos",memory:"Jogo da memória",dialog:"Diálogo",speak:"Fale em inglês",leitura:"Leitura",forca:"Jogo da forca",quiz:"Quiz em inglês",sobeCfg:"Sobe e desce",sobe:"Sobe e desce",sobeIngCfg:"Sobe e desce em inglês",ajCfg:"Ajude Jesus",aj:"Ajude Jesus",qjCfg:"Quiz de Jesus",qj:"Quiz de Jesus",sobeRelCfg:"Sobe e desce com Jesus",sobeRel:"Sobe e desce com Jesus",sobeIng:"Sobe e desce em inglês",dado:"Jogo do dado",cruz:"Palavras cruzadas",livro:"Livro",livroManual:"Criar livro manual",dialogoManual:"Inserir diálogo manual"};
 function go(screen){ V.screen=screen; V.open=null; if(tts) try{tts.stop()}catch(e){} if("speechSynthesis" in window) speechSynthesis.cancel(); render(); window.scrollTo(0,0); }
 function saveSel(){ cacheSet("sel",{player:V.player,tema:V.tema,sel:V.sel}); }
 
-const TEMA_SCREENS=["ingHub","vocab","match","memory","dialog","speak","forca","cruz","quiz","leitura","sobeCfg","sobe","sobeIngCfg","sobeIng","ajCfg","aj"];
+const TEMA_SCREENS=["ingHub","vocab","match","memory","dialog","speak","forca","cruz","quiz","leitura","sobeCfg","sobe","sobeIngCfg","sobeIng","ajCfg","aj","qjCfg","qj","sobeRelCfg","sobeRel"];
 function themeBar(){
   return `<div class="tbar"><label for="tsel">🧩 Tema</label><select id="tsel" class="tsel" aria-label="Mudar tema">${S.temas.map(x=>`<option value="${x.id}" ${x.id===V.tema?"selected":""}>${esc((x.emoji||"")+" "+x.nome)}</option>`).join("")}</select>${V.screen!=="ingHub"&&V.screen!=="leitura"?`<span class="ex">trocar o tema já começa um jogo novo</span>`:""}</div>`;
 }
 function bar(){
   const t = V.screen==="ingHub" ? (tema(V.tema)?.nome||"Inglês") : (V.screen==="matCfg"||V.screen==="matPlay") ? OPN[M.op].nome : TITLES[V.screen];
-  const inEng = ["ingHub","vocab","match","memory","dialog","speak","leitura","livro","forca","cruz","quiz","mat","matCfg","matPlay","dado","sobeCfg","sobe","sobeIngCfg","sobeIng","ajCfg","aj"].includes(V.screen);
+  const inEng = ["ingHub","vocab","match","memory","dialog","speak","leitura","livro","forca","cruz","quiz","mat","matCfg","matPlay","dado","sobeCfg","sobe","sobeIngCfg","sobeIng","ajCfg","aj","qjCfg","qj","sobeRelCfg","sobeRel"].includes(V.screen);
   const p=pers(V.player);
   return `<div class="bar"><button class="back" data-act="back" aria-label="Voltar">←</button><h1>${esc(t)}</h1>${inEng&&p?`<span class="player">${avatar(p)}<span id="stars">⭐ ${S.progresso.stars[p.id]||0}</span></span>`:""}</div>${TEMA_SCREENS.includes(V.screen)?themeBar():""}`;
 }
@@ -1564,7 +1575,7 @@ document.addEventListener("keydown",e=>{
 /* ===================== SOBE E DESCE ===================== */
 const SB=Object.assign({n:2,ids:["laura","luiza"],size:30,perg:true,mover:"arrastar"},cacheGet("sobe")||{});
 const saveSB=()=>cacheSet("sobe",SB);
-R.sobeCfg=()=>sobeCfgHTML(); R.sobeIngCfg=()=>sobeCfgHTML(); R.sobe=()=>sobeHTML(); R.sobeIng=()=>sobeHTML();
+R.sobeCfg=()=>sobeCfgHTML(); R.sobeRelCfg=()=>sobeCfgHTML(); R.sobeRel=()=>sobeHTML(); R.sobeIngCfg=()=>sobeCfgHTML(); R.sobe=()=>sobeHTML(); R.sobeIng=()=>sobeHTML();
 const PCOL=["#FF6B6B","#2E9BEA","#2FB463","#8E5CF0"];
 const TEMA_COR={animais:["#FFF0C2","#FFDD8A"],corpo:["#FFE3EA","#FFC9D6"],biblicos:["#F7EBD0","#EBD5A8"],historias:["#E2F1FF","#C4E0FC"],natureza:["#E6F7DC","#C9ECB6"],fazenda:["#FFF3CC","#F9DCA3"],floresta:["#D9EED4","#B7DCAE"],transportes:["#ECEFF4","#D2D8E3"],escola:["#E4EEFF","#CADCFF"],familia:["#FFE9DA","#FFD3B8"]};
 function addStarsTo(id,n){ if(!id||!n) return; S.progresso.stars[id]=(S.progresso.stars[id]||0)+n; updateStarsBadge(); clearTimeout(addStars.t); addStars.t=setTimeout(()=>persist("progresso"),1500); }
@@ -1581,6 +1592,7 @@ function newSobe(mode){
   const size=SB.size, [C,R]=sbDims(size), J=sbJumps(size,C);
   const ws=palavras(tema(V.tema)).filter(w=>w.i), deco={};
   let cellw=null;
+  if(mode==="rel"){ for(const k in J) delete J[k]; cellw={}; for(let n=2;n<size;n++) cellw[n]={q:relRandQ(ids),adv:rnd(1,3),back:rnd(1,2)}; }
   if(mode==="ing"){ if(ws.length<3) return false; for(const k in J) delete J[k]; cellw={}; let pool=[];
     for(let n=2;n<size;n++){ if(!pool.length) pool=shuffle(ws); cellw[n]={w:pool.pop(),adv:rnd(1,3),back:rnd(1,2)}; } }
   if(ws.length) for(let n=2;n<size;n++) if(!J[n]&&!Object.values(J).includes(n)&&Math.random()<.55) deco[n]=pick(ws).i;
@@ -1610,17 +1622,17 @@ function sobeCfgHTML(){
     <p class="ex">Toque nos personagens na ordem dos jogadores. Toque de novo para tirar.</p><div class="chips">${chips}</div>
     <h3>Tamanho do tabuleiro</h3><div class="row">${[[30,"30 casas (rápido)"],[50,"50 casas"],[100,"100 casas"]].map(([v,l])=>cfgOpt("sbsize",v,SB.size,l)).join("")}</div>
     <h3>Como o boneco anda?</h3><div class="row">${cfgOpt("sbmover","arrastar",SB.mover,"🖐️ A criança arrasta e conta as casas")}${cfgOpt("sbmover","auto",SB.mover,"🚶 Anda sozinho")}</div>
-    ${ing?`<p class="note">Cada casa tem uma figura do tema escolhido acima. Ao parar nela, responda a palavra em inglês: <b style="color:var(--leaf)">+N</b> é quanto avança se acertar e <b style="color:var(--coral)">−N</b> é quanto volta se errar.</p>`:`<h3>Perguntas de matemática</h3><div class="row">${cfgOpt("sbperg",1,+SB.perg,"Sim, nas escadas e cobras")}${cfgOpt("sbperg",0,+SB.perg,"Não, só o dado")}</div>
+    ${V.screen==="sobeRelCfg"?`<p class="note">Cada casa tem uma pergunta de Jesus: atitudes boas e ruins e perguntas sobre a Bíblia. Jesus espera vocês no Céu, na última casa! <b style="color:var(--leaf)">+N</b> é quanto avança se acertar e <b style="color:var(--coral)">−N</b> é quanto volta se errar.</p>`:ing?`<p class="note">Cada casa tem uma figura do tema escolhido acima. Ao parar nela, responda a palavra em inglês: <b style="color:var(--leaf)">+N</b> é quanto avança se acertar e <b style="color:var(--coral)">−N</b> é quanto volta se errar.</p>`:`<h3>Perguntas de matemática</h3><div class="row">${cfgOpt("sbperg",1,+SB.perg,"Sim, nas escadas e cobras")}${cfgOpt("sbperg",0,+SB.perg,"Não, só o dado")}</div>
     <p class="note">Com perguntas: na escada, acerte a conta para subir; na cobra, acerte para escapar. As contas seguem o nível (${NIVEIS[M.nivel][0]} ${NIVEIS[M.nivel][1]}) e a última operação escolhida na Matemática. O fundo do tabuleiro segue o tema escolhido acima.</p>`}
     <div style="margin-top:16px"><button class="btn go" data-act="sbstart">▶ Começar</button></div></div></div>`;
 };
 function sobeHTML(){
-  const mode=V.screen==="sobeIng"?"ing":"mat";
+  const mode=V.screen==="sobeIng"?"ing":V.screen==="sobeRel"?"rel":"mat";
   if(!V.game||V.game.type!=="sobe"||V.game.mode!==mode){ if(!newSobe(mode)) return `<div class="wrap"><div class="empty">Escolha os personagens${mode==="ing"?" e um tema com pelo menos 3 palavras":""}.</div></div>`; }
   const g=V.game, {C,R:Rw,size}=g, th=tema(V.tema), cols=TEMA_COR[V.tema]||["#E9F4FF","#D3E9FF"];
   let cells="";
   for(let rt=0;rt<Rw;rt++) for(let c=0;c<C;c++){ const r=Rw-1-rt, n=r*C+(r%2===0?c+1:C-c);
-    cells+=`<div class="sbc ${g.showTarget&&g.phase==="drag"&&n===g.target?"tgt":""}" data-n="${n}" data-act="sbcell" style="background:${(r+c)%2?cols[0]:cols[1]}"><span class="sbn">${n}</span>${n===size?`<span class="sbf">🏁</span>`:n===1?`<span class="sbi">Início</span>`:g.cellw&&g.cellw[n]?`<span class="sbw">${g.cellw[n].w.foto?`<img src="${g.cellw[n].w.foto}" alt="">`:`<span class="sbwe">${esc(g.cellw[n].w.i)}</span>`}</span><span class="sbadv">+${g.cellw[n].adv}</span><span class="sbbk">−${g.cellw[n].back}</span>`:!g.cellw&&g.deco[n]?`<span class="sbd">${esc(g.deco[n])}</span>`:""}</div>`; }
+    cells+=`<div class="sbc ${g.showTarget&&g.phase==="drag"&&n===g.target?"tgt":""}" data-n="${n}" data-act="sbcell" style="background:${(r+c)%2?cols[0]:cols[1]}"><span class="sbn">${n}</span>${n===size?(g.mode==="rel"?`<span class="sbi" style="margin-top:0;color:#A87800">☁️ Céu</span>`:`<span class="sbf">🏁</span>`):n===1?`<span class="sbi">Início</span>`:g.cellw&&g.cellw[n]&&g.cellw[n].q?`<span class="sbw"><span class="sbwe">${esc((g.cellw[n].q.ill||"💛").split(" ")[0])}</span></span><span class="sbadv">+${g.cellw[n].adv}</span><span class="sbbk">−${g.cellw[n].back}</span>`:g.cellw&&g.cellw[n]?`<span class="sbw">${g.cellw[n].w.foto?`<img src="${g.cellw[n].w.foto}" alt="">`:`<span class="sbwe">${esc(g.cellw[n].w.i)}</span>`}</span><span class="sbadv">+${g.cellw[n].adv}</span><span class="sbbk">−${g.cellw[n].back}</span>`:!g.cellw&&g.deco[n]?`<span class="sbd">${esc(g.deco[n])}</span>`:""}</div>`; }
   let svg=""; Object.entries(g.jumps).forEach(([a,b],i)=>{ a=+a; svg+= b>a ? ladderSVG(a,b,C,Rw) : snakeSVG(a,b,C,Rw,["#2E9E4F","#7B3FC4","#D9480F","#1C7ED6"][i%4]); });
   const byPos={}; g.players.forEach((p,i)=>{(byPos[p.pos]=byPos[p.pos]||[]).push(i)});
   const toks=g.players.map((p,i)=>{ const [x,y]=sbXY(p.pos,C,Rw), grp=byPos[p.pos], k=grp.indexOf(i), off=(k-(grp.length-1)/2)*0.3, now=i===g.turn&&g.phase!=="won";
@@ -1631,13 +1643,14 @@ function sobeHTML(){
   const cur=g.players[g.turn], cp=pers(cur.id);
   const plist=g.players.map((p,i)=>`<span class="sbp ${i===g.turn&&g.phase!=="won"?"now":""}" style="border-color:${i===g.turn&&g.phase!=="won"?PCOL[i]:"transparent"}">${avatar(pers(p.id))}${esc(pers(p.id)?.nome||"?")} · casa ${p.pos}</span>`).join("");
   let ctrl="";
-  if(g.phase==="won"){ const w=pers(g.winner); ctrl=`<div class="panel win" style="margin-top:12px"><div class="big">🏆</div><h2>${esc(w?w.nome:"")} venceu!</h2><p class="lead">Chegou na casa ${size} primeiro. Ganhou 3 estrelas!</p><div class="row" style="justify-content:center"><button class="btn go" data-act="again">🔄 Jogar de novo</button><button class="btn" data-act="back">Trocar jogadores</button></div></div>`; }
+  if(g.phase==="won"){ const w=pers(g.winner); ctrl=`<div class="panel win" style="margin-top:12px"><div class="big">🏆</div><h2>${esc(w?w.nome:"")} ${g.mode==="rel"?"chegou ao Céu com Jesus!":"venceu!"}</h2><p class="lead">Chegou na casa ${size} primeiro. Ganhou 3 estrelas!</p><div class="row" style="justify-content:center"><button class="btn go" data-act="again">🔄 Jogar de novo</button><button class="btn" data-act="back">Trocar jogadores</button></div></div>`; }
   else if(g.phase==="question"&&g.mode==="ing") ctrl=sbWordQ(g);
+  else if(g.phase==="question"&&g.mode==="rel") ctrl=sbRelQ(g);
   else if(g.phase==="question"){ const q=g.q; ctrl=`<div class="panel mq" style="margin-top:12px"><p class="lead" style="margin:0">${esc(g.msg)}</p><div class="inline-q">${q.a} <span class="ssym">${OPN[q.op].sym}</span> ${q.b} = ?</div><div class="mopts">${q.opts.map(v=>`<button class="mopt" data-act="sbans" data-v="${v}">${v}</button>`).join("")}</div></div>`; }
   else ctrl=`<div class="sbbar">${avatar(cp,"lg")}<div class="dice" style="margin:0">${die(g.face,g.phase==="rolling")}</div><button class="btn go" data-act="sbroll" ${g.phase!=="roll"?"disabled":""}>🎲 Jogar o dado</button></div><p class="mfb" style="text-align:center">${esc(g.msg)}</p>`;
   return `<div class="wrap"><div class="row" style="margin-bottom:10px"><button class="btn" data-act="again">🔄 Novo jogo</button><span class="ex">${th?esc((th.emoji||"")+" "+th.nome):""} · ${size} casas</span></div>
     <div class="sbplayers">${plist}</div>${g.phase==="won"?"":ctrl}
-    <div class="sbwrap" id="sbwrap" style="aspect-ratio:${C}/${Rw}"><div class="sbgrid" style="grid-template-columns:repeat(${C},1fr)">${cells}</div><svg viewBox="0 0 ${C*10} ${Rw*10}" preserveAspectRatio="none" aria-hidden="true">${svg}</svg>${toks}</div>${g.phase==="won"?ctrl:""}</div>`;
+    <div class="sbwrap" id="sbwrap" style="aspect-ratio:${C}/${Rw}"><div class="sbgrid" style="grid-template-columns:repeat(${C},1fr)">${cells}</div><svg viewBox="0 0 ${C*10} ${Rw*10}" preserveAspectRatio="none" aria-hidden="true">${svg}</svg>${g.mode==="rel"?(()=>{ const [x,y]=sbXY(size,C,Rw); return `<div class="sbjesus" style="left:${x/C*100}%;top:${(y+0.42)/Rw*100}%;width:${100/C*0.62}%">${jesusSVG()}</div>`; })():""}${toks}</div>${g.phase==="won"?ctrl:""}</div>`;
 };
 let sbDrag=null;
 function sbCellAt(cx,cy,r,g){ const x=cx-r.left, y=cy-r.top; if(x<0||y<0||x>r.width||y>r.height) return 0; const col=Math.min(g.C-1,Math.floor(x/r.width*g.C)), rt=Math.min(g.R-1,Math.floor(y/r.height*g.R)), rr=g.R-1-rt; return rr*g.C+(rr%2===0?col+1:g.C-col); }
@@ -1648,7 +1661,7 @@ function sbMoveTo(e){ const d=sbDrag, r=d.rect, g=d.g;
   if(e.clientX<d.lastX-2) d.el.classList.add("flip"); else if(e.clientX>d.lastX+2) d.el.classList.remove("flip");
   d.lastX=e.clientX; const n=sbCellAt(e.clientX,e.clientY,r,g); if(n!==d.hov){ d.hov=n; sbHov(n); } }
 document.addEventListener("pointerdown",e=>{
-  const el=e.target.closest&&e.target.closest(".bon.can"); if(!el||(V.screen!=="sobe"&&V.screen!=="sobeIng")) return;
+  const el=e.target.closest&&e.target.closest(".bon.can"); if(!el||!["sobe","sobeIng","sobeRel"].includes(V.screen)) return;
   const g=V.game; if(!g||g.phase!=="drag") return; e.preventDefault();
   sbDrag={el,g,rect:$("#sbwrap").getBoundingClientRect(),lastX:e.clientX,id:e.pointerId,hov:0};
   el.classList.add("drag","walk"); try{ el.setPointerCapture(e.pointerId); }catch(x){} sbMoveTo(e);
@@ -1688,7 +1701,7 @@ function sbWAns(k){
   else { g.msg=`❌ Era “${q.w.en}” (${q.w.pt}). Volte ${q.back} casa${s(q.back)}.`; render(true);
     setTimeout(()=>sbWalkBy(g,-q.back,()=>sbNext(g)),2000); }
 }
-function sbAlive(g){ return (V.screen==="sobe"||V.screen==="sobeIng")&&V.game===g; }
+function sbAlive(g){ return ["sobe","sobeIng","sobeRel"].includes(V.screen)&&V.game===g; }
 function sbRoll(){
   const g=V.game; if(g.phase!=="roll") return; g.phase="rolling"; let k=0;
   const tick=()=>{ if(!sbAlive(g)) return; g.face=rnd(1,6); k++; render(true);
@@ -1708,6 +1721,7 @@ function sbLand(g){
   g.walking=false;
   const p=g.players[g.turn], pp=pers(p.id);
   if(p.pos>=g.size){ p.pos=g.size; g.phase="won"; g.winner=p.id; addStarsTo(p.id,3); speak(`${pp?pp.nome:""} venceu!`,"pt"); render(true); return; }
+  if(g.mode==="rel"){ const cw=g.cellw[p.pos]; if(!cw) return sbNext(g); g.q={...cw.q,adv:cw.adv,back:cw.back}; g.phase="question"; render(true); setTimeout(sbRSay,300); return; }
   if(g.mode==="ing"){ const cw=g.cellw[p.pos]; if(!cw) return sbNext(g);
     const type=pick(["pic2en","pt2en","listen"]), others=shuffle(g.words.filter(x=>x.en!==cw.w.en)).filter((x,i,a)=>a.findIndex(y=>y.en===x.en)===i).slice(0,2);
     g.q={w:cw.w,adv:cw.adv,back:cw.back,type,opts:shuffle([cw.w,...others])}; g.phase="question"; render(true);
@@ -1973,6 +1987,8 @@ function ajScene(g){
   return `<div class="ajscene ${g.phase==="won"?"ajwin":""}" id="ajscene">${svg}<span class="ajceu">✨ Céu ✨</span>${labels}${deco}${grp}</div>`;
 }
 R.rel = () => `<div class="wrap"><p class="lead">Jogos para aprender os valores da Bíblia com a família.</p><div class="hub">
+  <button class="block b-sky" data-act="nav" data-to="qjCfg"><span class="big">❓</span>Quiz de Jesus<small>livros e personagens da Bíblia</small></button>
+  <button class="block b-leaf" data-act="nav" data-to="sobeRelCfg"><span class="big">🪜</span>Sobe e desce com Jesus<small>a última casa é o Céu</small></button>
   <button class="block b-grape" data-act="nav" data-to="ajCfg"><span class="big">✝️</span>Ajude Jesus<small>atitudes boas e os Dez Mandamentos</small></button></div>
   <p class="note">As histórias da Bíblia em inglês ficam no Inglês › tema Histórias da Bíblia › Leitura e Diálogo.</p></div>`;
 R.ajCfg = () => {
@@ -2018,6 +2034,140 @@ document.addEventListener("input",e=>{ const el=e.target; if(!el.dataset||!el.da
   const k=el.dataset.ajm; AJ.manual[i][k]= k==="good" ? el.value==="1" : el.value; saveAJ(); });
 document.addEventListener("change",e=>{ const el=e.target; if(!el.dataset||el.dataset.ajm!=="good") return; const i=+el.dataset.i; AJ.manual[i]=AJ.manual[i]||{}; AJ.manual[i].good=el.value==="1"; saveAJ(); });
 
+/* ===================== QUIZ DE JESUS ===================== */
+const QJ_TAGS=[["adao","Adão e Eva","🌳","p"],["noe","Noé","🚢","p"],["jose","José do Egito","🧥","p"],["moises","Moisés","🧺","p"],["davi","Davi","🪨","p"],["daniel","Daniel","🦁","p"],["jonas","Jonas","🐋","p"],["maria","Maria","👩","p"],["jesus","Jesus","✝️","p"],["pedro","Pedro","🎣","p"],["zaqueu","Zaqueu","🌳","p"],
+  ["genesis","Gênesis","📗","l"],["exodo","Êxodo","📘","l"],["samuel","1 Samuel","📙","l"],["mateus","Mateus","📕","l"],["marcos","Marcos","📒","l"],["lucas","Lucas","📓","l"],["joao","João","📔","l"]];
+const QZ_RAW=[
+"criacao genesis|Em quantos dias Deus fez o mundo, antes de descansar no sétimo?|Seis dias;Dois dias;Trinta dias|🌍 ✨|Gênesis 1–2",
+"criacao genesis|O que Deus disse no primeiro dia da criação?|“Haja luz!”;“Haja chuva!”;“Haja música!”|💡 ☀️|Gênesis 1:3",
+"adao genesis|Quem foram as primeiras pessoas que Deus criou?|Adão e Eva;Maria e José;Davi e Golias|👨 👩 🌳|Gênesis 2",
+"adao genesis|Como se chamava o jardim onde Adão e Eva moravam?|Éden;Getsêmani;Belém|🌳 🌺|Gênesis 2:8",
+"adao genesis|Que animal enganou Eva no jardim?|A serpente;O leão;O macaco|🐍 🌳|Gênesis 3:1",
+"noe genesis|Quem construiu a arca?|Noé;Moisés;Pedro|🔨 🚢|Gênesis 6:14",
+"noe genesis|Como os animais entraram na arca?|De dois em dois;Sozinhos, um só de cada espécie;Nenhum animal entrou|🦒 🦒 🐘 🐘|Gênesis 7:9",
+"noe genesis|Por quantos dias choveu no dilúvio?|Quarenta dias;Três dias;Cem dias|🌧️ 🌊|Gênesis 7:12",
+"noe genesis|Que ave voltou para a arca com uma folha de oliveira?|A pomba;O papagaio;A coruja|🕊️ 🌿|Gênesis 8:11",
+"noe genesis|Qual foi o sinal da promessa de Deus depois do dilúvio?|O arco-íris;Uma estrela cadente;Um trovão|🌈|Gênesis 9:13",
+"jose genesis|O que Jacó deu de presente para José?|Uma túnica colorida;Um cavalo;Uma coroa|🧥 🌈|Gênesis 37:3",
+"jose genesis|Para qual país José foi levado?|Egito;Brasil;Roma|🏜️ 🐪|Gênesis 37:28",
+"jose genesis|O que José fez quando reencontrou os irmãos?|Perdoou e abraçou os irmãos;Mandou prendê-los para sempre;Fugiu deles|🤗 ❤️|Gênesis 45:15",
+"moises exodo|Onde a mãe de Moisés colocou o bebê para protegê-lo?|Num cesto, no rio;Numa caverna;Num barco grande|🧺 🏞️|Êxodo 2:3",
+"moises exodo|Quem encontrou o bebê Moisés no rio?|A filha do faraó;A rainha Ester;Maria, mãe de Jesus|👸 👶|Êxodo 2:5",
+"moises exodo|Como se chamava a irmã de Moisés?|Miriã;Rute;Ana|👧 👀|Êxodo 2:4; 15:20",
+"moises exodo|De dentro de que Deus falou com Moisés?|De uma sarça que pegava fogo;De uma nuvem de chuva;De um poço|🔥 🌿|Êxodo 3:2",
+"moises exodo|Que mar Deus abriu para o povo passar?|O mar Vermelho;O mar Morto;O oceano Pacífico|🌊 🚶 🌊|Êxodo 14",
+"moises exodo|Que comida Deus mandou do céu no deserto?|O maná;Pizza;Bananas|🍞 ☁️|Êxodo 16:15",
+"moises exodo|Quantos mandamentos Deus deu a Moisés?|Dez;Cinco;Doze|📜 🔟|Êxodo 20; 34:28",
+"moises exodo|Em qual monte Moisés recebeu os mandamentos?|Monte Sinai;Monte das Oliveiras;Monte Everest|⛰️ ☁️|Êxodo 19:20",
+"davi samuel|O que Davi fazia antes de ser rei?|Cuidava das ovelhas;Era pescador;Era soldado romano|🧑‍🌾 🐑|1 Samuel 16:11",
+"davi samuel|Quem era o gigante que Davi enfrentou?|Golias;Sansão;Faraó|🗿 🪨|1 Samuel 17:4",
+"davi samuel|Quantas pedras lisas Davi pegou no riacho?|Cinco;Uma;Dez|🪨 ✋|1 Samuel 17:40",
+"davi samuel|Que instrumento Davi tocava para o rei Saul?|Harpa;Guitarra;Bateria|🎵 🎶|1 Samuel 16:23",
+"daniel|Quantas vezes por dia Daniel orava?|Três vezes;Nenhuma vez;Uma vez por ano|🙏 🪟|Daniel 6:10",
+"daniel|Em que lugar Daniel foi colocado?|Na cova dos leões;No mar;Num poço com cobras|🦁 🦁|Daniel 6:16",
+"daniel|Quem Deus enviou para fechar a boca dos leões?|Um anjo;Um soldado;Um pastor|👼 🦁|Daniel 6:22",
+"jonas|Para qual cidade Deus mandou Jonas ir?|Nínive;Jerusalém;Belém|🏙️ 🚶|Jonas 1:2",
+"jonas|O que engoliu Jonas no mar?|Um grande peixe;Uma tartaruga;Um polvo|🐋 🌊|Jonas 1:17",
+"jonas|Quantos dias Jonas ficou dentro do peixe?|Três dias;Um mês;Um ano|🐋 🙏|Jonas 1:17",
+"jesus maria lucas|Em que cidade Jesus nasceu?|Belém;Nazaré;Roma|⭐ 🏠|Lucas 2:4-7",
+"jesus maria lucas|Como se chamava a mãe de Jesus?|Maria;Marta;Sara|👩 👶|Lucas 1:30-31",
+"jesus maria lucas|Onde o bebê Jesus foi colocado para dormir?|Numa manjedoura;Num berço de ouro;Numa cama de hotel|👶 🌾|Lucas 2:7",
+"jesus lucas|A quem os anjos contaram que Jesus tinha nascido?|Aos pastores;Aos soldados;Aos pescadores|👼 🐑|Lucas 2:8-11",
+"maria lucas|Que anjo visitou Maria?|Gabriel;Golias;Pedro|👼 ✨|Lucas 1:26-27",
+"jesus marcos|O que Jesus fez quando o mar ficou agitado?|Acalmou a tempestade;Fugiu nadando;Ficou com medo|⛈️ ⛵|Marcos 4:39",
+"jesus joao|Quantos pães o menino tinha quando Jesus multiplicou a comida?|Cinco;Mil;Um|🍞 👦|João 6:9",
+"jesus joao|E quantos peixes o menino tinha?|Dois;Doze;Cem|🐟 🐟|João 6:9",
+"jesus joao|Qual foi o primeiro milagre de Jesus?|Transformar água em vinho;Fazer chover;Acender uma fogueira|🏺 🍇|João 2:1-11",
+"jesus pedro mateus|Sobre o que Jesus andou no mar da Galileia?|Sobre as águas;Sobre as nuvens;Sobre o fogo|🌊 🚶|Mateus 14:25",
+"jesus lucas|Quantos apóstolos Jesus escolheu?|Doze;Três;Cinquenta|👥 ✨|Lucas 6:13",
+"pedro mateus|Qual discípulo era pescador e andou sobre as águas com Jesus?|Pedro;Judas;Tomé|🎣 🌊|Mateus 14:29",
+"pedro marcos|Qual era a profissão de Pedro antes de seguir Jesus?|Pescador;Rei;Carpinteiro|🎣 🐟|Marcos 1:16-17",
+"jesus mateus|Jesus disse: “Deixem vir a mim as…”|crianças;ovelhas;moedas|👧 👦 💛|Mateus 19:14",
+"zaqueu lucas jesus|Onde Zaqueu subiu para ver Jesus?|Numa árvore;No telhado;Num camelo|🌳 🧗|Lucas 19:4",
+"zaqueu lucas|Por que Zaqueu subiu na árvore?|Porque era baixinho;Para pegar frutas;Para se esconder da chuva|🧍 👥|Lucas 19:3",
+"jesus lucas|Na parábola, quantas ovelhas o pastor tinha?|Cem;Dez;Duas|🐑 🐑 🐑|Lucas 15:4",
+"jesus lucas|O que o pastor fez quando achou a ovelha perdida?|Fez festa com os amigos;Brigou com ela;Vendeu a ovelha|🎉 🐑|Lucas 15:5-6",
+"jesus lucas|Em que dia Jesus ressuscitou?|No terceiro dia;No primeiro dia;No sétimo dia|✝️ 🌅|Lucas 24:7",
+"jesus mateus|Qual é o maior mandamento, segundo Jesus?|Amar a Deus de todo o coração;Ganhar muito dinheiro;Ser o mais forte|❤️ 🙏|Mateus 22:37-38"
+];
+const QZ=QZ_RAW.map(s=>{ const [tg,q,o,ill,ref]=s.split("|"); return {tags:tg.split(" "),q,o:o.split(";"),ill,ref}; });
+const QJ=Object.assign({ids:["laura"],tags:[],txt:"",n:8},cacheGet("qjesus")||{});
+const saveQJ=()=>cacheSet("qjesus",QJ);
+const qzObj=z=>({kind:"esc",t:z.q,opts:shuffle(z.o.map((x,i)=>({x,ok:i===0}))),why:`A resposta certa é: ${z.o[0]}.`,ref:z.ref,ill:z.ill});
+function relRandQ(ids){ if(Math.random()<.5){ const z=pick(QZ); return qzObj(z); } const q=ajNextQ({ids,pool:[],manual:null,step:0}); q.ill="💛"; return q; }
+function qzFiltered(){ const tags=QJ.tags.slice(), nt=norm(QJ.txt||"");
+  if(nt) QJ_TAGS.forEach(([id,nome])=>{ if(nt.includes(norm(nome).split(" ")[0])||nt.includes(id)) tags.push(id); });
+  return tags.length?QZ.filter(z=>z.tags.some(t=>tags.includes(t))):QZ.slice(); }
+const qjAsk=(nome,q)=>`${nome}, ${/^(Quem|Qual|Quais|Quantos|Quantas|Que|O|A|Onde|Em|Por|Como|Para|De|Na|No|E)\b/.test(q)?q.charAt(0).toLowerCase()+q.slice(1):q}`;
+async function newQuizJesus(){
+  const ids=QJ.ids.filter(id=>pers(id)).slice(0,4); if(!ids.length) return toast("Escolha quem vai jogar.");
+  const n=QJ.n, txt=(QJ.txt||"").trim(); let qs=null;
+  if(sampleFn&&txt){
+    busy(true,"Jesus está preparando as perguntas…","qj-status");
+    const sel=QJ.tags.map(t=>(QJ_TAGS.find(x=>x[0]===t)||[])[1]).filter(Boolean);
+    const prompt=`Crie ${n} perguntas de quiz bíblico para crianças brasileiras de 4 a 9 anos, em português do Brasil.
+Tema pedido pelos pais: "${txt}"${sel.length?` e também: ${sel.join(", ")}`:""} (pode ser um livro, capítulo ou personagem da Bíblia).
+Regras: perguntas variadas e fiéis ao texto bíblico; linguagem simples; 3 alternativas curtas, só uma certa; as erradas devem ser claramente erradas, sem pegadinhas.
+Para cada pergunta, dê 1 a 3 emojis que ilustrem a cena da pergunta e a referência bíblica.
+Responda SOMENTE com JSON: {"questions":[{"q":"...","options":["certa","errada","errada"],"answer":0,"emojis":["🚢"],"reference":"Gênesis 6:14"}]}`;
+    try{ const r=await askJSON(prompt); const L=(r&&Array.isArray(r.questions)?r.questions:[]).filter(x=>x&&x.q&&Array.isArray(x.options)&&x.options.length>=2).slice(0,n);
+      if(L.length) qs=L.map(x=>{ const a=Math.max(0,Math.min(x.options.length-1,+x.answer||0)); return {kind:"esc",t:String(x.q),opts:shuffle(x.options.slice(0,4).map((o,i)=>({x:String(o),ok:i===a}))),why:`A resposta certa é: ${x.options[a]}.`,ref:String(x.reference||""),ill:cleanEmo(x.emojis).join(" ")||"📖"}; });
+      busy(false,"","qj-status"); }
+    catch(e){ if(e&&e.code==="cancelled"){ busy(false,"","qj-status"); return; } busy(false,aiErr(e)+" Vou usar as perguntas prontas.","qj-status"); }
+  }
+  if(!qs){ const pool=qzFiltered(); if(!pool.length){ busy(false,"Não encontrei perguntas prontas para isso. Escolha um personagem ou livro da lista.","qj-status"); return; }
+    let src=shuffle(pool); while(src.length<n) src=src.concat(shuffle(pool)); qs=src.slice(0,n).map(qzObj); }
+  V.game={type:"qj",ids,qs,i:0,turn:0,res:null,score:Object.fromEntries(ids.map(id=>[id,0]))};
+  go("qj"); setTimeout(qjSay,350);
+}
+function qjSay(slow){ const g=V.game; if(!g||g.type!=="qj"||g.i>=g.qs.length) return; const q=g.qs[g.i], p=pers(g.ids[g.turn]);
+  speak(qjAsk(p?p.nome:"",q.t)+" "+q.opts.map((o,i)=>`${["A","B","C","D"][i]}: ${o.x}.`).join(" "),"pt",slow); }
+R.qjCfg = () => {
+  const chips=S.personagens.map(p=>{ const i=QJ.ids.indexOf(p.id); return `<button class="chip ${i>=0?"on":""}" data-act="qjpick" data-id="${p.id}">${avatar(p)}${esc(p.nome)}${i>=0?` <span class="ord">${i+1}</span>`:""}</button>`; }).join("");
+  const tag=t=>`<button class="btn sm ${QJ.tags.includes(t[0])?"armed":""}" data-act="qjtag" data-id="${t[0]}">${t[2]} ${esc(t[1])}</button>`;
+  return `<div class="wrap"><div class="panel cfg"><p class="lead" style="margin-top:0">Jesus faz perguntas sobre os livros e personagens da Bíblia que vocês escolherem.</p>
+    <h3>Quem vai jogar? (até 4, um de cada vez)</h3><div class="chips">${chips}</div>
+    <h3>Personagens da Bíblia</h3><div class="row" style="gap:6px">${QJ_TAGS.filter(t=>t[3]==="p").map(tag).join("")}</div>
+    <h3>Livros da Bíblia</h3><div class="row" style="gap:6px">${QJ_TAGS.filter(t=>t[3]==="l").map(tag).join("")}</div>
+    <p class="ex">Não marcou nada? Vale tudo. Pode marcar vários.</p>
+    <label class="field" style="margin-top:10px">${sampleFn?"Outro livro, capítulo ou personagem (o Claude cria as perguntas)":"Outro personagem ou livro"}<input id="qj-txt" maxlength="80" value="${esc(QJ.txt||"")}" placeholder="Ex.: Ester, Rute, Atos 2, Sansão" autocomplete="off"></label>
+    <h3>Quantas perguntas?</h3><div class="row">${[5,8,10,15].map(n=>cfgOpt("qjn",n,QJ.n,n)).join("")}</div>
+    <div class="row" style="margin-top:16px"><button class="btn go" data-act="qjstart" data-busy>▶ Começar o quiz</button></div><div id="qj-status" class="fb" style="margin-top:8px"></div>
+    ${sampleFn?"":`<p class="note">Aqui o Claude não está disponível: o quiz usa as ${QZ.length} perguntas prontas dos personagens e livros da lista.</p>`}</div></div>`;
+};
+R.qj = () => {
+  const g=V.game; if(!g||g.type!=="qj") return `<div class="wrap"><div class="empty">Volte e toque em “Começar o quiz”.</div></div>`;
+  const board=`<div class="sbplayers">${g.ids.map((id,i)=>`<span class="sbp ${i===g.turn&&g.i<g.qs.length?"now":""}" style="border-color:${i===g.turn&&g.i<g.qs.length?PCOL[i]:"transparent"}">${avatar(pers(id))}${esc(pers(id)?.nome||"")} · ⭐ ${g.score[id]}</span>`).join("")}</div>`;
+  if(g.i>=g.qs.length){ const best=Math.max(...Object.values(g.score)); return `<div class="wrap">${board}<div class="panel win"><div class="big">🏆</div><h2>Fim do quiz!</h2><p class="lead">${g.ids.length>1?`Quem acertou mais: ${g.ids.filter(id=>g.score[id]===best).map(id=>esc(pers(id).nome)).join(" e ")} (${best})`:`Você acertou ${best} de ${g.qs.length}!`}<br>“Lâmpada para os meus pés é a tua palavra.” — Salmos 119:105</p><div class="row" style="justify-content:center"><button class="btn go" data-act="qjagain">🔄 Novo quiz</button><button class="btn" data-act="back">Mudar opções</button></div></div></div>`; }
+  const q=g.qs[g.i], id=g.ids[g.turn], p=pers(id), col=PCOL[g.turn];
+  const scene=`<div class="qjscene"><div class="qjill">${(q.ill||"📖").split(" ").filter(Boolean).map(e=>`<span>${esc(e)}</span>`).join("")}</div><div class="qjjesus">${jesusSVG()}</div><div class="qjkid">${ajBon(p,col)}</div><div class="qjtail"></div></div>`;
+  const opts=q.opts.map((o,k)=>`<button class="ajopt ${g.res&&o.ok?"qjok":""} ${g.res&&g.res.k===k&&!o.ok?"qjno":""}" data-act="qjans" data-k="${k}" ${g.res?"disabled":""}><b>${["A","B","C","D"][k]}</b> · ${esc(o.x)}</button>`).join("");
+  const fb=g.res?`<div class="ajfb ${g.res.ok?"ok":"no"}"><b>${g.res.ok?"Muito bem! 🎉":"Quase! 💛"}</b> ${esc(q.why)}${q.ref?`<span class="ajref">📖 ${esc(q.ref)}</span>`:""}</div><div style="margin-top:12px"><button class="btn go" data-act="qjnext">${g.i===g.qs.length-1?"Ver resultado ✓":"Próxima pergunta ›"}</button></div>`:"";
+  return `<div class="wrap"><div class="row" style="margin-bottom:8px"><button class="btn" data-act="qjagain">🔄 Novo quiz</button><span class="ex">Pergunta ${g.i+1} de ${g.qs.length}</span></div>${board}
+    <div class="ajwrap">${scene}<div class="panel"><div class="ajjhead"><div style="width:44px">${jesusSVG()}</div><div><b>Jesus pergunta</b><div class="tools" style="justify-content:flex-start;margin-top:4px"><button class="ic" data-act="qjread" aria-label="Ouvir">🔊</button><button class="ic" data-act="qjread" data-slow="1" aria-label="Ouvir devagar">🐢</button></div></div></div>
+    <p class="ajq">${esc(qjAsk(p?p.nome:"",q.t))}</p>${opts}${fb}</div></div></div>`;
+};
+function qjAnswer(k){ const g=V.game, q=g.qs[g.i]; if(g.res) return; const ok=q.opts[k].ok; g.res={ok,k};
+  if(ok){ g.score[g.ids[g.turn]]++; addStarsTo(g.ids[g.turn],1); } speak(ok?"Muito bem!":`Quase! ${q.why}`,"pt"); render(true); }
+/* Sobe e desce com Jesus: perguntas das casas */
+function sbRelQ(g){
+  const q=g.q, pp=pers(g.players[g.turn].id);
+  const body = q.kind==="bin" ? `<p class="ajq">${esc(q.t)}</p><p class="ex" style="margin:0">Essa atitude é boa ou ruim?</p><div class="ajans"><button class="ajbtn good" data-act="sbrans" data-v="good">👍 Boa</button><button class="ajbtn bad" data-act="sbrans" data-v="bad">👎 Ruim</button></div>`
+    : `${q.ill&&q.ill!=="💛"?`<div class="sbqpic">${esc(q.ill)}</div>`:""}<p class="ajq">${esc(qjAsk(pp?pp.nome:"",q.t))}</p>${q.opts.map((o,k)=>`<button class="ajopt" data-act="sbrans" data-v="${k}">${esc(o.x)}</button>`).join("")}`;
+  return `<div class="panel" style="margin-top:12px"><div class="ajjhead"><div style="width:44px">${jesusSVG()}</div><div><b>Jesus pergunta a ${esc(pp?pp.nome:"")}</b><div class="tools" style="justify-content:flex-start;margin-top:4px"><button class="ic" data-act="sbrread" aria-label="Ouvir">🔊</button></div></div></div>
+    <div class="sbrule"><span class="ok">✅ Acertou: avança +${q.adv}</span><span class="no">❌ Errou: volta −${q.back}</span></div>${body}</div>`;
+}
+function sbRSay(){ const g=V.game, q=g&&g.q; if(!q) return; const pp=pers(g.players[g.turn].id); speak(q.kind==="bin"?q.t+" Essa atitude é boa ou ruim?":qjAsk(pp?pp.nome:"",q.t)+" "+q.opts.map(o=>o.x).join(". "),"pt"); }
+function sbRAns(v){
+  const g=V.game, q=g.q; if(!g||g.phase!=="question"||g.mode!=="rel") return;
+  const p=g.players[g.turn], ok=q.kind==="bin"?((v==="good")===q.good):q.opts[+v].ok, s=n=>n>1?"s":"";
+  g.phase="moving";
+  if(ok){ addStarsTo(p.id,1); g.msg=`✅ Muito bem! ${q.why} Avance ${q.adv} casa${s(q.adv)}!`; speak("Muito bem! "+q.why,"pt"); render(true);
+    setTimeout(()=>sbWalkBy(g,q.adv,()=>{ if(p.pos>=g.size) sbLand(g); else sbNext(g); }),2200); }
+  else { g.msg=`💛 Quase! ${q.kind==="bin"?`Essa atitude é ${q.good?"boa":"ruim"}. `:""}${q.why} Volte ${q.back} casa${s(q.back)}.`; speak("Quase! "+q.why,"pt"); render(true);
+    setTimeout(()=>sbWalkBy(g,-q.back,()=>sbNext(g)),2600); }
+}
+
 /* ---------- render e eventos ---------- */
 function addTurtles(){
   document.querySelectorAll('button[data-act="say"]').forEach(b=>{
@@ -2057,7 +2207,7 @@ document.addEventListener("click",e=>{
     case "sbpick": { const i=SB.ids.indexOf(id); if(i>=0) SB.ids.splice(i,1); else if(SB.ids.length<SB.n) SB.ids.push(id); else { toast(`Já escolheu ${SB.n}. Toque num escolhido para trocar.`); break; } saveSB(); render(true); break; }
     case "sbsize": SB.size=+el.dataset.v; saveSB(); render(true); break;
     case "sbperg": SB.perg=el.dataset.v==="1"; saveSB(); render(true); break;
-    case "sbstart": if(SB.ids.filter(x=>pers(x)).length<SB.n){ toast(`Escolha ${SB.n} personagem(ns).`); break; } V.game=null; go(V.screen==="sobeIngCfg"?"sobeIng":"sobe"); break;
+    case "sbstart": if(SB.ids.filter(x=>pers(x)).length<SB.n){ toast(`Escolha ${SB.n} personagem(ns).`); break; } V.game=null; go({sobeIngCfg:"sobeIng",sobeRelCfg:"sobeRel"}[V.screen]||"sobe"); break;
     case "sbroll": sbRoll(); break;
     case "sbwans": sbWAns(+el.dataset.k); break;
     case "sbmover": SB.mover=el.dataset.v; saveSB(); render(true); break;
@@ -2077,6 +2227,16 @@ document.addEventListener("click",e=>{
     case "ajgo": ajGo(); break;
     case "ajretry": { const g=V.game; g.res=null; if(!g.q.manual) g.q=ajNextQ(g); render(true); setTimeout(()=>ajSay(false),200); break; }
     case "ajread": ajSay(!!el.dataset.slow); break;
+    case "qjpick": { const i=QJ.ids.indexOf(id); if(i>=0) QJ.ids.splice(i,1); else if(QJ.ids.length<4) QJ.ids.push(id); else { toast("Até 4 jogadores."); break; } saveQJ(); render(true); break; }
+    case "qjtag": { const i=QJ.tags.indexOf(id); if(i>=0) QJ.tags.splice(i,1); else QJ.tags.push(id); saveQJ(); render(true); break; }
+    case "qjn": QJ.n=+el.dataset.v; saveQJ(); render(true); break;
+    case "qjstart": { const inp=$("#qj-txt"); if(inp){ QJ.txt=inp.value; saveQJ(); } newQuizJesus(); break; }
+    case "qjagain": { if(V.screen==="qj"){ newQuizJesus(); } break; }
+    case "qjans": qjAnswer(+el.dataset.k); break;
+    case "qjnext": { const g=V.game; g.i++; g.res=null; g.turn=(g.turn+1)%g.ids.length; render(); window.scrollTo(0,0); setTimeout(qjSay,300); break; }
+    case "qjread": qjSay(!!el.dataset.slow); break;
+    case "sbrans": sbRAns(el.dataset.v); break;
+    case "sbrread": sbRSay(); break;
     case "quizn": V.quizN=+el.dataset.n; V.game=null; render(true); break;
     case "qans": { const g=V.game, q=g.qs[g.i], k=+el.dataset.k; if(q.done) break;
       if(q.opts[k].en===q.w.en){ q.done=true; if(!q.tried.length){ g.ok++; addStars(1); } speak(q.w.en); }
