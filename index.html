@@ -995,6 +995,169 @@ p.lead{color:var(--muted);margin:0 0 14px}
 .qsreveal .qscard.huge .qspic{width:140px;height:140px}
 .qsreveal .qscard.huge .qse{font-size:110px}
 .qsreveal .qscard.huge b{font-size:1.8rem}
+.cbstage{position:relative;flex-shrink:0;overflow:hidden;box-sizing:border-box;max-width:min(980px,calc(100vw - 16px));border-radius:28px;padding:16px 14px 28px;color:#4A2340;background:radial-gradient(circle at 15% 0%,#FFFFFF 0,transparent 35%),radial-gradient(circle at 90% 10%,#FFE6F2 0,transparent 40%),linear-gradient(180deg,#FFF0F7 0%,#FDE2EE 60%,#F8CFE2 100%)}
+.cbstage .lbubble{background:#fff;color:#4A2340;box-shadow:0 8px 18px rgba(160,60,110,.18);min-width:0;flex:1 1 200px}
+.cbstage .ex{color:#8A5A78}
+.j-pink{--j1:#FF9CC9;--j2:#E8508F;--j3:#A8265E}.j-white{--j1:#FFFFFF;--j2:#F6E7EF;--j3:#D9B9C9;color:#4A2340!important;text-shadow:none!important}.j-gray{--j1:#E0E0E0;--j2:#BDBDBD;--j3:#9E9E9E;opacity:.6}
+.cbhero{display:flex;gap:12px;align-items:center;justify-content:center;flex-wrap:wrap}
+.cbherobaby{width:150px;flex:none;animation:bob 2.4s ease-in-out infinite}
+.cbbaby{width:100%;height:auto;display:block;overflow:visible}
+.cbbaby.idle{animation:cbbreath 3s ease-in-out infinite;transform-origin:50% 100%}
+@keyframes cbbreath{50%{transform:scale(1.02,.985)}}
+.cbbaby.rock{transition:transform .25s;transform-origin:50% 90%}
+.cbtitle{text-align:center;font-size:clamp(2rem,8vw,3rem);margin:10px 0;color:#E8508F;text-shadow:0 2px 0 #fff,0 5px 0 #FFB0D2,0 10px 16px rgba(160,40,90,.25)}
+.cbh3{text-align:center;color:#C2185B;margin:14px 0 8px}
+.cbbabies{display:grid;grid-template-columns:repeat(auto-fill,minmax(120px,1fr));gap:12px}
+.cbbcard{border:none;background:#fff;border-radius:22px;padding:10px;display:flex;flex-direction:column;align-items:center;gap:2px;box-shadow:0 6px 0 #F2B8CF,0 10px 16px rgba(160,60,110,.12);color:#4A2340;cursor:pointer}
+.cbbcard small{color:#A0708A}
+.cbbtns{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:14px;margin-top:16px}
+.cbcria{display:grid;gap:14px;grid-template-columns:1fr}
+@media(min-width:760px){.cbcria{grid-template-columns:260px 1fr}}
+.cbprev{background:#fff;border-radius:24px;padding:10px;box-shadow:0 6px 0 #F2B8CF;max-width:260px;margin:0 auto;width:100%;align-self:start}
+.cbform{background:rgba(255,255,255,.75);border-radius:22px;padding:12px}
+.cbform h4{margin:12px 0 6px;color:#C2185B}
+.cbfield{display:flex;flex-direction:column;gap:4px;font-weight:700}
+.cbfield input{border:2px solid #F2B8CF;border-radius:14px;padding:10px;font:inherit;font-size:1.1rem}
+.cbrow{display:flex;flex-wrap:wrap;gap:8px}
+.cbopt{border:none;border-radius:16px;padding:8px 12px;background:linear-gradient(#fff,#F6E7EF);box-shadow:inset 0 2px 0 #fff,0 4px 0 #D9B9C9;font:inherit;font-weight:700;color:#4A2340;cursor:pointer;display:flex;flex-direction:column;align-items:center}
+.cbopt small{font-weight:500;font-size:.72rem;color:#A0708A}
+.cbopt.on{background:linear-gradient(#FFB0D2,#E8508F);color:#fff;box-shadow:inset 0 2px 0 rgba(255,255,255,.6),0 4px 0 #A8265E}
+.cbopt.on small{color:#fff}
+.cbsw{width:44px;height:44px;border-radius:50%;border:4px solid #fff;background:radial-gradient(circle at 35% 30%,#fff9,transparent 35%),linear-gradient(var(--c),var(--c2));box-shadow:0 3px 0 #D9B9C9;cursor:pointer}
+.cbsw.on{border-color:#E8508F;transform:scale(1.12)}
+.cbdet{margin-top:8px}
+.cbdet summary{cursor:pointer;font-weight:700;color:#A0708A}
+.cbtop{display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:space-between;font-size:1.05rem;margin-bottom:8px}
+.cbcoins{background:#FFF3C4;border-radius:999px;padding:4px 12px;font-weight:800;box-shadow:0 3px 0 #E8C35A}
+.cbneeds{display:grid;grid-template-columns:repeat(3,1fr);gap:6px 10px;background:rgba(255,255,255,.7);border-radius:18px;padding:8px 10px}
+@media(min-width:620px){.cbneeds{grid-template-columns:repeat(6,1fr)}}
+.cbneed{display:flex;align-items:center;gap:4px}
+.cbneed span{font-size:1.2rem}
+.cbneed i{flex:1;height:12px;border-radius:999px;background:#F3DCE6;overflow:hidden;box-shadow:inset 0 2px 3px rgba(0,0,0,.12)}
+.cbneed u{display:block;height:100%;border-radius:999px;transition:width .5s;box-shadow:inset 0 3px 0 rgba(255,255,255,.45)}
+.cbneed.low span{animation:pulse .9s infinite}
+.cbmis{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:8px 0;font-size:.9rem}
+.cbmis span{background:#fff;border-radius:999px;padding:4px 10px;font-weight:700;box-shadow:0 2px 0 #F2B8CF}
+.cbmis span.ok{background:#DFF7E6;color:#1E7F45}
+.cbroom{position:relative;border-radius:26px;height:min(64vw,380px);overflow:hidden;box-shadow:inset 0 -26px 0 rgba(0,0,0,.06),0 8px 0 #E7A8C3,0 12px 22px rgba(160,60,110,.18);border:5px solid #fff}
+.cbdecor span{position:absolute;font-size:clamp(28px,8vw,46px);opacity:.85;filter:drop-shadow(0 4px 3px rgba(0,0,0,.15))}
+.cbbabywrap{position:absolute;left:50%;bottom:6%;transform:translateX(-50%);height:82%;aspect-ratio:200/252}
+.cbbabywrap .cbbaby{height:100%;width:auto}
+.cbask{position:absolute;left:62%;top:-2%;background:#fff;border-radius:18px;padding:6px 10px;font-weight:700;font-size:.85rem;white-space:nowrap;box-shadow:0 6px 12px rgba(0,0,0,.15);animation:bob 1.6s infinite;z-index:2}
+.cbcuid{position:absolute;left:4%;bottom:6%;display:flex;flex-direction:column;align-items:center;width:18%;min-width:56px}
+.cbcuid span{font-size:clamp(40px,12vw,70px);filter:drop-shadow(0 5px 3px rgba(0,0,0,.2))}
+.cbcuid .bon{position:relative;transform:none;left:auto;top:auto;width:100%}
+.cbcuid small{background:#fff;border-radius:999px;padding:1px 8px;font-weight:700;font-size:.7rem}
+.cbrooms{display:flex;gap:8px;overflow-x:auto;padding:12px 2px 4px;scrollbar-width:none}
+.cbroombtn{flex:1 0 auto;border:none;border-radius:18px;padding:8px 10px;background:linear-gradient(#fff,#F6E7EF);box-shadow:0 4px 0 #D9B9C9;font:inherit;font-weight:700;color:#4A2340;display:flex;flex-direction:column;align-items:center;cursor:pointer}
+.cbroombtn span{font-size:1.5rem}
+.cbroombtn.on{background:linear-gradient(#FFE27A,#FFB020);box-shadow:0 4px 0 #C27C00}
+.cbacts{display:grid;grid-template-columns:repeat(auto-fill,minmax(110px,1fr));gap:12px;margin-top:8px}
+.cbact{font-size:.95rem!important;padding:10px 6px!important}
+.cbact span{font-size:1.9rem!important}
+.cbmini{max-width:540px}
+.cbminihead{display:flex;align-items:center;gap:8px}
+.cbminihead span{margin-left:auto;font-size:.85rem;color:#A0708A}
+.cbq{font-size:1.15rem;font-weight:700;text-align:center;margin:8px 0}
+.cbprog{background:#FFE3EF;color:#C2185B;border-radius:999px;padding:2px 10px;margin-left:4px}
+.cbarea{position:relative;width:min(70vw,280px);margin:0 auto;aspect-ratio:200/252;touch-action:none;user-select:none;-webkit-user-select:none;background:radial-gradient(circle at 50% 45%,#FFF4F9,#FDE2EE 70%);border-radius:26px}
+.cbtgt{position:absolute;transform:translate(-50%,-50%);width:54px;height:54px;border-radius:50%;border:3px solid #fff;background:radial-gradient(circle at 35% 30%,#fff,#FFD3E5);box-shadow:0 5px 10px rgba(0,0,0,.2);font-size:1.6rem;animation:pulse 1s infinite;cursor:pointer;z-index:2}
+.cbtgt.dirt{background:radial-gradient(circle at 40% 35%,#D7B899,#8D6E63);opacity:.85;width:44px;height:44px}
+.cbbub{display:none}
+.cbspoon{position:absolute;right:-6%;bottom:30%;font-size:3rem;border:none;background:#fff;border-radius:50%;width:76px;height:76px;box-shadow:0 6px 12px rgba(0,0,0,.2);cursor:pointer;z-index:2}
+.cbholdfx{position:absolute;right:6%;top:40%;font-size:3rem;animation:bob .6s infinite}
+.cbbar{height:16px;border-radius:999px;background:#F3DCE6;overflow:hidden;margin:10px 0}
+.cbbar u{display:block;height:100%;background:linear-gradient(90deg,#FF9CC9,#E8508F);border-radius:999px;transition:width .08s}
+.cbhold{user-select:none;-webkit-user-select:none;touch-action:none}
+.cbchoices{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:10px}
+.cbchoices.col{grid-template-columns:1fr}
+.cbch{font-size:.9rem!important;padding:10px 6px!important}
+.cbch.row{flex-direction:row!important;justify-content:flex-start;gap:10px!important;font-size:1rem!important}
+.cbch span{font-size:1.8rem!important}
+.cbdica{background:#FFF7D6;border-radius:14px;padding:10px;color:#6B4A10}
+.cbminibaby{width:160px;margin:0 auto}
+.cbstack{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-top:10px}
+.cbtower{display:flex;flex-direction:column;align-items:center;gap:2px;margin-top:10px;min-height:20px}
+.cbblock{height:40px;border:none;border-radius:10px;color:#fff;font-weight:900;font-size:1.2rem;box-shadow:inset 0 4px 0 rgba(255,255,255,.4),0 4px 0 rgba(0,0,0,.2);display:flex;align-items:center;justify-content:center;cursor:pointer}
+.cbblock.b1{background:#E8508F}.cbblock.b2{background:#FFB020}.cbblock.b3{background:#4CD07D}.cbblock.b4{background:#3B8FD9}
+.cbgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(110px,1fr));gap:10px;margin:8px 0}
+.cbitem{border:3px solid transparent;background:#fff;border-radius:18px;padding:8px;display:flex;flex-direction:column;align-items:center;gap:4px;box-shadow:0 5px 0 #F2B8CF;font:inherit;color:#4A2340;cursor:pointer}
+.cbitem.on{border-color:#E8508F}
+.cbitem.own b{color:#1E7F45}
+.cbitem small{font-weight:700;text-align:center;font-size:.8rem}
+.cbswatch{width:60px;height:60px;border-radius:16px;box-shadow:inset 0 6px 0 rgba(255,255,255,.4),inset 0 -6px 0 rgba(0,0,0,.12);display:flex;align-items:center;justify-content:center;font-size:1.6rem}
+.cbacci{font-size:2.6rem;height:60px;display:flex;align-items:center}
+.cbhint{text-align:center;color:#8A5A78;background:rgba(255,255,255,.7);border-radius:16px;padding:10px;margin-top:10px}
+.cbfotos{display:grid;grid-template-columns:repeat(auto-fill,minmax(140px,1fr));gap:14px}
+.cbfoto{background:#fff;padding:10px 10px 14px;border-radius:6px;box-shadow:0 8px 16px rgba(0,0,0,.15);transform:rotate(-2deg);display:flex;flex-direction:column;align-items:center;gap:4px}
+.cbfoto:nth-child(even){transform:rotate(2deg)}
+.cbfoto small{font-weight:700;text-align:center;font-size:.75rem}
+.cbconqs{display:flex;flex-wrap:wrap;gap:10px;justify-content:center}
+.cbconq{background:rgba(255,255,255,.6);border-radius:16px;padding:8px;width:104px;text-align:center;opacity:.6}
+.cbconq.got{opacity:1;background:#fff;box-shadow:0 4px 0 #F2B8CF}
+.cbconq span{font-size:1.9rem;display:block}
+.slstage{position:relative;flex-shrink:0;overflow:hidden;box-sizing:border-box;max-width:min(980px,calc(100vw - 16px));border-radius:28px;padding:14px 14px 26px;color:#43264A;background:radial-gradient(circle at 85% 0%,#FFFFFFCC 0,transparent 35%),repeating-linear-gradient(90deg,transparent 0 46px,rgba(255,255,255,.35) 46px 50px),linear-gradient(180deg,var(--d1) 0%,var(--d2) 100%)}
+.slstage .lbubble{background:#fff;color:#43264A;box-shadow:0 8px 18px rgba(120,50,110,.18);min-width:0;flex:1 1 200px}
+.slsign{text-align:center;font-family:Fredoka,sans-serif;font-weight:900;font-size:clamp(1.3rem,5.5vw,2rem);color:#fff;background:linear-gradient(#3A2050,#26123A);border-radius:18px;padding:8px 14px;margin:0 auto 10px;max-width:520px;text-shadow:0 0 6px #FF7EC8,0 0 14px #FF4FB0,0 0 24px #C44DFF;box-shadow:0 6px 0 #170A24,0 10px 18px rgba(0,0,0,.25);display:flex;justify-content:center;gap:10px}
+.slsign.sm{font-size:clamp(1rem,4.4vw,1.4rem);padding:6px 10px}
+.slsign span{animation:pulse 1.4s infinite}
+.slhero{display:flex;gap:12px;align-items:center;justify-content:center;flex-wrap:wrap}
+.slherocli{width:150px;flex:none;animation:bob 2.6s ease-in-out infinite}
+.slcli{width:100%;height:auto;display:block;overflow:visible}
+.slcli.shine{filter:drop-shadow(0 0 10px #fff) saturate(1.08)}
+.sltitle{text-align:center;font-size:clamp(1.9rem,7.5vw,2.9rem);margin:8px 0;color:#C2185B;text-shadow:0 2px 0 #fff,0 5px 0 #FFB0D2,0 10px 16px rgba(160,40,90,.25)}
+.slstats{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin-bottom:10px}
+.slstats span{background:#fff;border-radius:999px;padding:4px 12px;font-weight:800;box-shadow:0 3px 0 rgba(160,60,110,.2)}
+.slbox{background:rgba(255,255,255,.8);border-radius:22px;padding:12px;display:flex;flex-direction:column;gap:6px}
+.slbox h4{margin:10px 0 4px;color:#C2185B}
+.slbox .jelly{margin-top:6px}
+.slorder{display:flex;gap:10px;align-items:center;background:#fff;border-radius:20px;padding:8px 10px;box-shadow:0 5px 0 rgba(160,60,110,.18)}
+.slorderav{width:50px;height:50px;border-radius:50%;background:#FFE3EF;display:flex;align-items:center;justify-content:center;font-size:1.8rem;flex:none;overflow:hidden}
+.slorderav img{width:100%;height:100%;object-fit:cover}
+.slreqs{display:flex;flex-wrap:wrap;gap:4px;margin-top:4px}
+.slreq{background:#FFF1F7;border-radius:999px;padding:2px 8px;font-size:.82rem;font-weight:700}
+.slreq.ok{background:#DFF7E6;color:#1E7F45}
+.slcount{margin-left:auto;text-align:center;display:flex;flex-direction:column;line-height:1.05}
+.slcount b{font-size:1.6rem;color:#C2185B}
+.slcount small{font-size:.65rem;color:#8A5A78}
+.slchair{position:relative;margin:12px auto 6px;max-width:360px;padding:14px 18px 0;border-radius:180px 180px 26px 26px;background:linear-gradient(#FFFFFF,#FFEAF4);box-shadow:0 0 0 6px #F5D27A,0 0 0 10px #E8B23A,0 14px 24px rgba(120,50,110,.25)}
+.slmirror{position:absolute;inset:0;border-radius:inherit;background:linear-gradient(120deg,transparent 30%,rgba(255,255,255,.7) 40%,transparent 50%);pointer-events:none;z-index:3}
+.slmirror::before{content:"";position:absolute;left:-14px;right:-14px;top:30%;display:flex;height:0}
+.slarea{position:relative;touch-action:none;user-select:none;-webkit-user-select:none}
+.sltgt{position:absolute;transform:translate(-50%,-50%);width:52px;height:52px;border-radius:50%;border:3px solid #fff;background:radial-gradient(circle at 35% 30%,#fff,#FFD3E5);box-shadow:0 5px 10px rgba(0,0,0,.2);font-size:1.5rem;animation:pulse 1s infinite;cursor:pointer;z-index:4}
+.sltgt.foam{background:radial-gradient(circle at 35% 30%,#fff,#DDEFFF)}
+.slhandwrap{padding:10px 20px 0}
+.slhand{width:100%;display:block}
+.slnail{cursor:pointer}
+.slstations{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:12px 0 8px}
+.slstbtn{position:relative;border:none;border-radius:18px;padding:8px 4px;background:linear-gradient(#fff,#F6E7EF);box-shadow:inset 0 2px 0 #fff,0 4px 0 #D9B9C9;font:inherit;font-weight:700;font-size:.8rem;color:#43264A;display:flex;flex-direction:column;align-items:center;cursor:pointer}
+.slstbtn span{font-size:1.6rem}
+.slstbtn.on{background:linear-gradient(#FF9CC9,#E8508F);color:#fff;box-shadow:inset 0 2px 0 rgba(255,255,255,.6),0 4px 0 #A8265E}
+.slstbtn i{position:absolute;top:2px;right:6px;font-style:normal;color:#2FB463;font-weight:900}
+.slstbtn.on i{color:#fff}
+.slpanel{background:rgba(255,255,255,.85);border-radius:22px;padding:12px;margin-bottom:10px}
+.slpanel h4{margin:8px 0 4px;color:#C2185B}
+.slq{font-weight:800;text-align:center;margin:4px 0 8px}
+.slcolor{width:44px;height:44px;border-radius:50%;border:4px solid #fff;box-shadow:inset 0 -5px 0 rgba(0,0,0,.15),inset 0 4px 0 rgba(255,255,255,.4),0 3px 0 #D9B9C9;cursor:pointer}
+.slcolor.on{border-color:#43264A;transform:scale(1.12)}
+.slwigs{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.slwig{border:3px solid transparent;background:#fff;border-radius:18px;padding:8px;display:flex;flex-direction:column;align-items:center;gap:4px;box-shadow:0 4px 0 #F2B8CF;font:inherit;cursor:pointer;color:#43264A}
+.slwig.on{border-color:#E8508F}
+.slwig span{width:54px;height:42px;border-radius:28px 28px 10px 10px;box-shadow:inset 0 5px 0 rgba(255,255,255,.35),inset 0 -5px 0 rgba(0,0,0,.18)}
+.slwig small{font-weight:700;font-size:.75rem;text-align:center}
+.slhold{user-select:none;-webkit-user-select:none;touch-action:none}
+.slqm{max-width:520px}
+.slend{max-width:560px}
+.slba{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:8px 0}
+.slba > div{background:linear-gradient(#FFF,#FFEAF4);border-radius:20px;padding:8px;box-shadow:0 4px 0 #F2B8CF}
+.slba small{font-weight:800;color:#8A5A78}
+.slhandmini{width:90px;margin:0 auto}
+.slstars{font-size:2rem;letter-spacing:2px;text-align:center}
+.slpay{font-weight:800;text-align:center}
+.slbook{display:grid;grid-template-columns:repeat(auto-fill,minmax(140px,1fr));gap:14px}
+.slpolaroid{background:#fff;padding:10px 10px 14px;border-radius:6px;box-shadow:0 8px 16px rgba(0,0,0,.15);transform:rotate(-2deg);display:flex;flex-direction:column;align-items:center;gap:4px}
+.slpolaroid:nth-child(even){transform:rotate(2deg)}
+.slpolaroid small{font-weight:700;text-align:center;font-size:.75rem}
 .kbmic{border:2px solid var(--line);border-radius:12px;padding:8px 10px;background:var(--bg);color:var(--ink);font:inherit;font-size:1.1rem;flex:1 1 160px;max-width:280px;min-width:0}
 .check{display:flex;gap:8px;align-items:center;color:var(--muted);font-size:.95rem;margin:10px 0}
 @media (prefers-reduced-motion: reduce){*{animation:none!important;transition:none!important}}
@@ -1353,8 +1516,8 @@ function updateStarsBadge(){ const el=$("#stars"); if(el&&V.player) el.textConte
 /* ---------- estado de navegação ---------- */
 const saved=cacheGet("sel")||{};
 const V = { arqPid:cacheGet("arqpid")||null, cwN:5, forcaModo:"palavra", vset:null, pages:5, book:null, screen:"home", player:saved.player||"laura", tema:(cacheGet("livre1")?saved.tema:null)||"livre", sel:saved.sel||["laura","luiza","douglas","bel"], open:null, game:null };
-const PARENT = {mat:"home",rel:"home",cad:"home",cadPers:"cad",cadVoz:"cad",cadTemas:"cad",cadFotos:"cad",ingSel:"home",ingHub:"ingSel",vocab:"ingHub",match:"ingHub",memory:"ingHub",dialog:"ingHub",speak:"ingHub",leitura:"ingHub",forca:"ingHub",cruz:"ingHub",quiz:"ingHub",sobeCfg:"mat",sobe:"sobeCfg",mkCfg:"mat",mk:"mkCfg",cantoCfg:"rel",canto:"cantoCfg",cantoIngCfg:"ingHub",cantoIng:"cantoIngCfg",sobeIngCfg:"ingHub",sobeIng:"sobeIngCfg",ajCfg:"rel",aj:"ajCfg",qjCfg:"rel",qj:"qjCfg",por:"home",qsHome:"outros",qsTesta:"qsHome",qsPerg:"qsHome",artHome:"outros",artPick:"artHome",artDrawPick:"artHome",artPlay:"artHome",artMuseu:"artHome",tgHome:"logica",tg:"tgHome",tgSimple:"tgHome",tgGal:"tgHome",detHome:"logica",det:"detHome",wd:"ingHub",wdBook:"wd",bsHome:"rel",bs:"bsHome",bsAlbum:"bsHome",blkHome:"mat",blk:"blkHome",blkAlbum:"blkHome",pacHome:"rel",pac:"pacHome",tesHome:"rel",tesMapa:"tesHome",tes:"tesMapa",tesAlbum:"tesHome",pais:"home",jedit:"pais",jmapa:"jlist",jlist:"home",logica:"home",seqHome:"logica",seq:"seqHome",stopCfg:"por",stop:"stopCfg",outros:"home",arq:"outros",labHome:"outros",labFases:"labHome",lab:"labFases",labEvo:"labHome",arqLoja:"arq",arqCasa:"arq",sobeRelCfg:"rel",sobeRel:"sobeRelCfg",matCfg:"mat",matPlay:"matCfg",dado:"matCfg",livro:"leitura",livroManual:"leitura",dialogoManual:"dialog"};
-const TITLES = {mat:"Matemática",rel:"Ensino Religioso",cad:"Cadastros",cadPers:"Cadastro de personagens",cadVoz:"Voz dos áudios",cadTemas:"Cadastro de temas",cadFotos:"Cadastro de fotos",ingSel:"Inglês",vocab:"Palavras",match:"Ligue os pontos",memory:"Jogo da memória",dialog:"Diálogo",speak:"Fale em inglês",leitura:"Leitura",forca:"Jogo da forca",quiz:"Quiz em inglês",sobeCfg:"Sobe e desce",sobe:"Sobe e desce",mkCfg:"Mercadinho",mk:"Mercadinho",cantoCfg:"Cantando para Jesus",cantoIngCfg:"Cantando em Inglês",cantoIng:"Cantando em Inglês",canto:"Cantando para Jesus",sobeIngCfg:"Sobe e desce em inglês",ajCfg:"Ajude Jesus",aj:"Ajude Jesus",qjCfg:"Quiz de Jesus",por:"Português",qsHome:"Quem Sou Eu?",qsTesta:"Quem Sou Eu? · Na testa",qsPerg:"Quem Sou Eu? · Perguntas",artHome:"Pequeno Artista",artPick:"Colorir",artDrawPick:"Desenhe comigo",artPlay:"Pequeno Artista",artMuseu:"Meu Museu",tgHome:"Mestre das Formas",tg:"Mestre das Formas",tgSimple:"Formas simples",tgGal:"Minha galeria",detHome:"Detetive das Diferenças",det:"Detetive das Diferenças",wd:"Word Detective",wdBook:"My Word Book",bsHome:"O Bom Samaritano",bs:"O Bom Samaritano",bsAlbum:"Medalhas e álbum",blkHome:"Bloquinhos dos Números",blk:"Bloquinhos dos Números",blkAlbum:"Álbum dos Bloquinhos",pacHome:"Come-Come do Bem",pac:"Come-Come do Bem",tesHome:"O Grande Tesouro de Deus",tesMapa:"Mapa da aventura",tes:"O Grande Tesouro de Deus",tesAlbum:"Álbum de tesouros",pais:"Área dos pais",jedit:"Jornada",jmapa:"Minha Jornada",jlist:"Minhas Jornadas",logica:"Raciocínio Lógico",seqHome:"Mestre das Sequências",seq:"Mestre das Sequências",outros:"Outros jogos",labHome:"Labirinto Inteligente",labFases:"Labirinto Inteligente",lab:"Labirinto Inteligente",labEvo:"Conquistas do Labirinto",arq:"Jogo da Arquiteta",arqLoja:"Imobiliária",arqCasa:"Minha casa",stopCfg:"Stop – Adedonha",stop:"Stop – Adedonha",qj:"Quiz de Jesus",sobeRelCfg:"Sobe e desce com Jesus",sobeRel:"Sobe e desce com Jesus",sobeIng:"Sobe e desce em inglês",dado:"Jogo do dado",cruz:"Palavras cruzadas",livro:"Livro",livroManual:"Criar livro manual",dialogoManual:"Inserir diálogo manual"};
+const PARENT = {mat:"home",rel:"home",cad:"home",cadPers:"cad",cadVoz:"cad",cadTemas:"cad",cadFotos:"cad",ingSel:"home",ingHub:"ingSel",vocab:"ingHub",match:"ingHub",memory:"ingHub",dialog:"ingHub",speak:"ingHub",leitura:"ingHub",forca:"ingHub",cruz:"ingHub",quiz:"ingHub",sobeCfg:"mat",sobe:"sobeCfg",mkCfg:"mat",mk:"mkCfg",cantoCfg:"rel",canto:"cantoCfg",cantoIngCfg:"ingHub",cantoIng:"cantoIngCfg",sobeIngCfg:"ingHub",sobeIng:"sobeIngCfg",ajCfg:"rel",aj:"ajCfg",qjCfg:"rel",qj:"qjCfg",por:"home",slHome:"outros",sl:"slHome",slBook:"slHome",cbHome:"outros",cbCria:"cbHome",cb:"cbHome",cbLoja:"cb",cbAlbum:"cb",qsHome:"outros",qsTesta:"qsHome",qsPerg:"qsHome",artHome:"outros",artPick:"artHome",artDrawPick:"artHome",artPlay:"artHome",artMuseu:"artHome",tgHome:"logica",tg:"tgHome",tgSimple:"tgHome",tgGal:"tgHome",detHome:"logica",det:"detHome",wd:"ingHub",wdBook:"wd",bsHome:"rel",bs:"bsHome",bsAlbum:"bsHome",blkHome:"mat",blk:"blkHome",blkAlbum:"blkHome",pacHome:"rel",pac:"pacHome",tesHome:"rel",tesMapa:"tesHome",tes:"tesMapa",tesAlbum:"tesHome",pais:"home",jedit:"pais",jmapa:"jlist",jlist:"home",logica:"home",seqHome:"logica",seq:"seqHome",stopCfg:"por",stop:"stopCfg",outros:"home",arq:"outros",labHome:"outros",labFases:"labHome",lab:"labFases",labEvo:"labHome",arqLoja:"arq",arqCasa:"arq",sobeRelCfg:"rel",sobeRel:"sobeRelCfg",matCfg:"mat",matPlay:"matCfg",dado:"matCfg",livro:"leitura",livroManual:"leitura",dialogoManual:"dialog"};
+const TITLES = {mat:"Matemática",rel:"Ensino Religioso",cad:"Cadastros",cadPers:"Cadastro de personagens",cadVoz:"Voz dos áudios",cadTemas:"Cadastro de temas",cadFotos:"Cadastro de fotos",ingSel:"Inglês",vocab:"Palavras",match:"Ligue os pontos",memory:"Jogo da memória",dialog:"Diálogo",speak:"Fale em inglês",leitura:"Leitura",forca:"Jogo da forca",quiz:"Quiz em inglês",sobeCfg:"Sobe e desce",sobe:"Sobe e desce",mkCfg:"Mercadinho",mk:"Mercadinho",cantoCfg:"Cantando para Jesus",cantoIngCfg:"Cantando em Inglês",cantoIng:"Cantando em Inglês",canto:"Cantando para Jesus",sobeIngCfg:"Sobe e desce em inglês",ajCfg:"Ajude Jesus",aj:"Ajude Jesus",qjCfg:"Quiz de Jesus",por:"Português",slHome:"Meu Salão de Beleza",sl:"Meu Salão de Beleza",slBook:"Book do Salão",cbHome:"Cuidando com Amor",cbCria:"Novo bebê",cb:"Cuidando com Amor",cbLoja:"Lojinha",cbAlbum:"Álbum do bebê",qsHome:"Quem Sou Eu?",qsTesta:"Quem Sou Eu? · Na testa",qsPerg:"Quem Sou Eu? · Perguntas",artHome:"Pequeno Artista",artPick:"Colorir",artDrawPick:"Desenhe comigo",artPlay:"Pequeno Artista",artMuseu:"Meu Museu",tgHome:"Mestre das Formas",tg:"Mestre das Formas",tgSimple:"Formas simples",tgGal:"Minha galeria",detHome:"Detetive das Diferenças",det:"Detetive das Diferenças",wd:"Word Detective",wdBook:"My Word Book",bsHome:"O Bom Samaritano",bs:"O Bom Samaritano",bsAlbum:"Medalhas e álbum",blkHome:"Bloquinhos dos Números",blk:"Bloquinhos dos Números",blkAlbum:"Álbum dos Bloquinhos",pacHome:"Come-Come do Bem",pac:"Come-Come do Bem",tesHome:"O Grande Tesouro de Deus",tesMapa:"Mapa da aventura",tes:"O Grande Tesouro de Deus",tesAlbum:"Álbum de tesouros",pais:"Área dos pais",jedit:"Jornada",jmapa:"Minha Jornada",jlist:"Minhas Jornadas",logica:"Raciocínio Lógico",seqHome:"Mestre das Sequências",seq:"Mestre das Sequências",outros:"Outros jogos",labHome:"Labirinto Inteligente",labFases:"Labirinto Inteligente",lab:"Labirinto Inteligente",labEvo:"Conquistas do Labirinto",arq:"Jogo da Arquiteta",arqLoja:"Imobiliária",arqCasa:"Minha casa",stopCfg:"Stop – Adedonha",stop:"Stop – Adedonha",qj:"Quiz de Jesus",sobeRelCfg:"Sobe e desce com Jesus",sobeRel:"Sobe e desce com Jesus",sobeIng:"Sobe e desce em inglês",dado:"Jogo do dado",cruz:"Palavras cruzadas",livro:"Livro",livroManual:"Criar livro manual",dialogoManual:"Inserir diálogo manual"};
 function go(screen){ if(CA||(V.game&&V.game.type==="canto")) cantoStop(); const prev=V.screen; V.screen=screen; if(NV_GATE.includes(screen)&&!isDesc(prev,screen)) V.nivelAsk=true; V.open=null; if(tts) try{tts.stop()}catch(e){} if("speechSynthesis" in window) speechSynthesis.cancel(); render(); window.scrollTo(0,0); }
 function saveSel(){ cacheSet("sel",{player:V.player,tema:V.tema,sel:V.sel}); }
 if(!cacheGet("livre1")){ cacheSet("livre1",1); saveSel(); }
@@ -1365,7 +1528,7 @@ function themeBar(){
 }
 function bar(){
   const t = V.screen==="ingHub" ? (tema(V.tema)?.nome||"Inglês") : (V.screen==="matCfg"||V.screen==="matPlay") ? OPN[M.op].nome : TITLES[V.screen];
-  const inEng = ["ingHub","vocab","match","memory","dialog","speak","leitura","livro","forca","cruz","quiz","mat","matCfg","matPlay","dado","sobeCfg","sobe","sobeIngCfg","sobeIng","ajCfg","aj","qjCfg","qj","sobeRelCfg","sobeRel","por","stopCfg","stop","logica","seqHome","seq","outros","arq","arqLoja","arqCasa","labHome","labFases","lab","labEvo","mkCfg","mk","cantoCfg","canto","cantoIngCfg","cantoIng","tesHome","tesMapa","tes","tesAlbum","pacHome","pac","blkHome","blk","blkAlbum","bsHome","bs","bsAlbum","detHome","det","wd","wdBook","tgHome","tg","tgSimple","tgGal","artHome","artPick","artDrawPick","artPlay","artMuseu","qsHome","qsTesta","qsPerg"].includes(V.screen);
+  const inEng = ["ingHub","vocab","match","memory","dialog","speak","leitura","livro","forca","cruz","quiz","mat","matCfg","matPlay","dado","sobeCfg","sobe","sobeIngCfg","sobeIng","ajCfg","aj","qjCfg","qj","sobeRelCfg","sobeRel","por","stopCfg","stop","logica","seqHome","seq","outros","arq","arqLoja","arqCasa","labHome","labFases","lab","labEvo","mkCfg","mk","cantoCfg","canto","cantoIngCfg","cantoIng","tesHome","tesMapa","tes","tesAlbum","pacHome","pac","blkHome","blk","blkAlbum","bsHome","bs","bsAlbum","detHome","det","wd","wdBook","tgHome","tg","tgSimple","tgGal","artHome","artPick","artDrawPick","artPlay","artMuseu","qsHome","qsTesta","qsPerg","cbHome","cbCria","cb","cbLoja","cbAlbum","slHome","sl","slBook"].includes(V.screen);
   const p=pers(V.player);
   return `<div class="bar"><button class="back" data-act="back" aria-label="Voltar">←</button><h1>${esc(t)}</h1>${inEng&&p?`<span class="player">${avatar(p)}<span id="stars">⭐ ${S.progresso.stars[p.id]||0}</span></span>`:""}</div>${TEMA_SCREENS.includes(V.screen)?themeBar():NV_SCREENS.includes(V.screen)?`<div class="tbar">${nivelBar()}</div>`:""}`;
 }
@@ -1985,7 +2148,7 @@ function lvWords(ws){ if(M.nivel!=="ini") return ws; const s=ws.filter(w=>w.en.l
 function lvBook(){ return M.nivel==="ini"?"each page has ONE very short sentence, at most 7 words, with very common words":M.nivel==="av"?"each page has 2 or 3 short sentences, at most 20 words in total, with a few new words":"each page has 1 or 2 very short sentences (at most 12 words in total)"; }
 function lvQuizPt(){ return M.nivel==="ini"?"Nível fácil (3 a 5 anos): perguntas bem simples e famosas, só 2 alternativas.":M.nivel==="av"?"Nível desafio (8 anos ou mais): perguntas com mais detalhes, 3 alternativas.":"Nível médio (6 a 7 anos): perguntas simples, 3 alternativas."; }
 const NV_GATE=["ingHub","mat","rel","stopCfg","arq"];
-const NV_SCREENS=["qsHome","qsPerg","artHome","artPick","artDrawPick","tgHome","tg","detHome","det","bsHome","bs","blkHome","blk","pacHome","tesHome","tesMapa","tes","cantoCfg","mkCfg","mk","mat","matCfg","matPlay","dado","rel","ajCfg","qjCfg","qj","stopCfg","stop","arq","arqLoja","arqCasa","livro"];
+const NV_SCREENS=["slHome","sl","qsHome","qsPerg","artHome","artPick","artDrawPick","tgHome","tg","detHome","det","bsHome","bs","blkHome","blk","pacHome","tesHome","tesMapa","tes","cantoCfg","mkCfg","mk","mat","matCfg","matPlay","dado","rel","ajCfg","qjCfg","qj","stopCfg","stop","arq","arqLoja","arqCasa","livro"];
 const NV_RESET=["vocab","match","memory","speak","forca","cruz","quiz","matPlay","dado","sobe","sobeIng","sobeRel","aj","stop","wd","det"];
 function isDesc(prev,scr){ let s=prev, k=0; while(s&&k++<12){ if(s===scr) return true; s=PARENT[s]; } return false; }
 function nivelBar(){ return `<span class="nvbar">🎚️ Nível ${Object.entries(NIVEIS).map(([k,v])=>`<button class="opt nvopt ${M.nivel===k?"on":""}" data-act="nvset" data-v="${k}" title="${esc(NIVDESC[k])}">${v[0]} ${v[1]}</button>`).join("")}</span>`; }
@@ -3104,6 +3267,8 @@ function qmHTML(){ const m=V.qmodal; if(!m) return ""; const q=m.q;
     ${m.res?`<div class="ajfb ${m.res.ok?"ok":"no"}"><b>${m.res.ok?"Acertou! 🎉":"Quase! 💛"}</b> ${esc(q.why||"")}${q.ref?`<span class="ajref">📖 ${esc(q.ref)}</span>`:""}</div>
       <div style="margin-top:12px">${m.res.ok?`<button class="btn go" data-act="qmbuy">🔑 Comprar ${esc(m.label)}</button>`:`<button class="btn go" data-act="qmnew">Outra pergunta</button>`}</div>`:""}</div></div>`; }
 R.outros = () => `<div class="wrap"><p class="lead">Mais brincadeiras para a família.</p><div class="hub">
+  <button class="block b-grape" data-act="nav" data-to="slHome"><span class="big">💇‍♀️</span>Meu Salão de Beleza<small>corte, pinte, maquie e faça unhas</small></button>
+  <button class="block b-coral" data-act="nav" data-to="cbHome"><span class="big">🍼</span>Cuidando com Amor<small>cuide de um bebê</small></button>
   <button class="block b-grape" data-act="nav" data-to="qsHome"><span class="big">🤔</span>Quem Sou Eu?<small>adivinhe a carta da testa</small></button>
   <button class="block b-coral" data-act="nav" data-to="artHome"><span class="big">🎨</span>Pequeno Artista<small>desenhar, pintar e colorir</small></button>
   <button class="block b-grape" data-act="nav" data-to="arq"><span class="big">🏡</span>Jogo da Arquiteta<small>compre casas e decore</small></button>
@@ -3703,6 +3868,8 @@ const JGAMES={
  "ing-leitura":{area:"ing",nome:"Leitura (ler um livro)",e:"📚",scr:["leitura","livro","livroManual"],noGame:true,go:()=>{ V.book=null; go("leitura"); setTimeout(()=>toast("Crie ou escolha um livro e leia até o fim!"),400); },chk:()=>V.book&&V.book.starred?"win":null},
  "ing-canto":{area:"ing",nome:"Cantando em Inglês",e:"🎤",scr:["cantoIngCfg","cantoIng"],go:()=>{ V.game=null; go("cantoIngCfg"); setTimeout(()=>toast("Crie a música e cante até o fim!"),400); },chk:g=>g&&g.type==="canto"&&g.done?"win":null},
  "rel-tes":{area:"rel",nome:"O Grande Tesouro de Deus",e:"💰",scr:["tes","tesMapa","tesHome"],noGame:true,go:c=>{ V.jrun.base=tsCount(c); let i=TS_W.findIndex((w,k)=>tsUnl(c,k)&&!tsW(c,w.id).chest); if(i<0) i=0; V.tsW=i; V.tm=null; go("tes"); setTimeout(()=>toast("Cumpra 1 missão do mapa para vencer a etapa!"),400); },chk:()=>tsCount(V.player)>(V.jrun.base||0)?"win":null},
+ "out-sl":{area:"out",nome:"Meu Salão de Beleza",e:"💇‍♀️",scr:"sl",go:()=>{ slStart(); go("sl"); setTimeout(()=>toast("Atenda a cliente e acerte as perguntas para vencer!"),400); },chk:g=>g.type==="sl"&&g.fim&&!g.q?(g.won?"win":"fail"):null},
+ "out-cb":{area:"out",nome:"Cuidando com Amor",e:"🍼",scr:["cb","cbHome","cbCria","cbLoja","cbAlbum"],go:()=>{ const r=cbRec(V.player); if(r.babies.length){ V.cbId=r.babies[0].id; cbDecayAway(r.babies[0]); V.cbRoom="quarto"; V.game={type:"cb",won:false,count:0}; go("cb"); } else { V.game={type:"cb",won:false,count:0}; go("cbHome"); } setTimeout(()=>toast("Faça 3 cuidados com o bebê para vencer a etapa!"),400); },chk:g=>g&&g.type==="cb"&&g.won?"win":null},
  "out-qs":{area:"out",nome:"Quem Sou Eu? (perguntas)",e:"🤔",scr:"qsPerg",go:()=>{ qsPergNew(); go("qsPerg"); },chk:g=>g.type==="qsp"&&g.state==="win"?"win":null},
  "out-art":{area:"out",nome:"Pequeno Artista",e:"🎨",scr:"artPlay",go:()=>{ artNew("color",{page:pick(ART_PAGES.filter(p=>p.lv<=lvN(1,2,3))).id}); go("artPlay"); setTimeout(()=>toast("Pinte o desenho e salve no museu para vencer!"),400); },chk:g=>g.type==="art"&&g.saved?"win":null},
  "log-tg":{area:"log",nome:"Mestre das Formas (Tangram)",e:"🔷",scr:"tg",go:()=>{ tgStart(tgNextFig(),"fig"); go("tg"); },chk:g=>g.type==="tg"&&g.done?"win":null},
@@ -4903,6 +5070,358 @@ R.qsPerg = () => { const g=V.game; if(!g||g.type!=="qsp") return `<div class="wr
     <p class="qshint" style="text-align:center">Ainda podem ser: <b>${live}</b> · Perguntas: ${g.asked.length} · Toque numa carta para dizer “É você!”</p>`:""}
     <div class="qsgrid">${g.cand.map((c,i)=>`<button class="qscardbtn ${g.out.includes(i)?"out":""}" data-act="qsguess" data-i="${i}" ${g.out.includes(i)||g.state!=="play"?"disabled":""}>${qsCardFace(c)}</button>`).join("")}</div></div>`; };
 
+/* ===================== OUTROS JOGOS: CUIDANDO COM AMOR (BEBÊ 0–2 ANOS) ===================== */
+const CB_SKIN=[["#FFE3CC","#E9B08A"],["#F5C9A0","#D99A6A"],["#D9A273","#B07444"],["#A86E45","#7A4A28"],["#7A4A2C","#4E2C18"]];
+const CB_HAIRC={castanho:"#6B3E1F",preto:"#2A1A12",loiro:"#E8C36A",ruivo:"#C8552B"};
+const CB_EYES={castanho:"#6B3E1F",preto:"#1E1410",azul:"#3B8FD9",verde:"#3E9B5A"};
+const CB_HAIR={careca:"Carequinha",liso:"Liso",cacheado:"Cacheado",crespo:"Crespo"};
+const CB_PENT={solto:"Solto",chiquinhas:"Chiquinhas",coque:"Coquinho",tranca:"Trancinha",topete:"Topetinho"};
+const CB_ACC={nada:["",""],laco:["🎀","Laço"],presilha:["🌸","Presilha"],tiara:["👑","Tiara"],tiaraf:["🌼","Tiara de flor"],bone:["🧢","Boné"]};
+const CB_IDADE={m0:["👶","Recém-nascido","0 a 6 meses",.8],m6:["🍼","Bebê","6 a 12 meses",.9],a1:["🧸","1 a 2 anos","já anda e fala",1]};
+const CB_CUID=[["mamae","👩","Mamãe"],["papai","👨","Papai"],["irma","👧","Irmã mais velha"],["baba","👩‍🦱","Babá"],["vovo","👵","Vovó"]];
+const CB_NEEDS=[["fome","🍽️","Fome"],["sono","💤","Sono"],["limpeza","🛁","Limpeza"],["alegria","😊","Alegria"],["carinho","❤️","Carinho"],["saude","🩺","Saúde"]];
+const CB_ROUPAS=[
+ {id:"macacao",n:"Macacão amarelo",cat:"Roupas",p:0,c:"#FFD54F"},{id:"body_rosa",n:"Body rosa",cat:"Roupas",p:15,c:"#F8A5C2"},{id:"body_azul",n:"Body azul",cat:"Roupas",p:15,c:"#7EC8F5"},{id:"listras",n:"Listrado arco-íris",cat:"Roupas",p:25,c:"#FF8A80",st:["#FF8A80","#FFD54F","#81C784","#64B5F6"]},
+ {id:"jardineira",n:"Jardineira jeans",cat:"Roupas",p:25,c:"#5C8BD6",st:["#5C8BD6","#FFFFFF"]},{id:"vestido",n:"Vestidinho de flor",cat:"Roupas",p:30,c:"#CE93D8",dot:"#FFF59D"},
+ {id:"pij_estrela",n:"Pijama de estrelas",cat:"Pijamas",p:20,c:"#3949AB",dot:"#FFE082"},{id:"pij_nuvem",n:"Pijama de nuvem",cat:"Pijamas",p:20,c:"#B3E5FC",dot:"#FFFFFF"},
+ {id:"maio",n:"Roupa de banho",cat:"Banho",p:15,c:"#26C6DA",st:["#26C6DA","#FFFFFF"]},
+ {id:"f_princesa",n:"Princesa",cat:"Fantasias",p:40,c:"#F48FB1",top:"👑",dot:"#FFFFFF"},{id:"f_heroi",n:"Super-herói",cat:"Fantasias",p:40,c:"#E53935",top:"⭐",cape:"#1E88E5"},
+ {id:"f_astro",n:"Astronauta",cat:"Fantasias",p:45,c:"#ECEFF1",top:"🪐",st:["#ECEFF1","#FF8A65"]},{id:"f_dino",n:"Dinossauro",cat:"Fantasias",p:45,c:"#66BB6A",spikes:"#FDD835"},
+ {id:"f_abelha",n:"Abelhinha",cat:"Fantasias",p:40,c:"#FDD835",st:["#FDD835","#3E2723"],ant:true},{id:"f_anjo",n:"Anjinho",cat:"Fantasias",p:45,c:"#FFFFFF",halo:true,wings:true},
+ {id:"f_sereia",n:"Sereia",cat:"Fantasias",p:45,c:"#26A69A",dot:"#B2DFDB",top:"🐚"},{id:"f_pirata",n:"Pirata",cat:"Fantasias",p:40,c:"#FFFFFF",st:["#FFFFFF","#E53935"],top:"🏴‍☠️"},
+ {id:"f_bombeira",n:"Bombeira",cat:"Fantasias",p:40,c:"#E53935",st:["#E53935","#FDD835"],top:"⛑️"},{id:"f_pastora",n:"Pastorzinho de Natal",cat:"Fantasias",p:40,c:"#BCAAA4",top:"🐑"},
+ {id:"c_chapeu",n:"Chapéu de sol",cat:"Acessórios",p:15,acc:"👒"},{id:"c_gorro",n:"Gorrinho",cat:"Acessórios",p:15,acc:"🧶"},{id:"c_oculos",n:"Óculos de sol",cat:"Acessórios",p:15,acc:"🕶️"}];
+const CB_DICAS={mamadeira:"Antes de dar a mamadeira, um adulto testa o leite no pulso: tem que estar morninho!",papinha:"Comida de bebê é amassadinha e sem sal. Frutas e legumes deixam o bebê forte!",fralda:"Trocar a fralda sempre que suja deixa a pele do bebê saudável e sem assaduras.",banho:"Bebê só toma banho com um adulto do lado. A água tem que ser morninha: o adulto testa com o cotovelo.",ninar:"Bebê dorme de barriga para cima, no berço, sem travesseiro nem brinquedos.",brincar:"Brincar de esconde-esconde ensina o bebê que as pessoas voltam!",abraco:"Bebês precisam de muito colo e carinho para crescer felizes.",massagem:"Uma massagem suave com creme ajuda o bebê a relaxar.",dentes:"Desde o primeiro dentinho, a escovação é com escova macia e um pouquinho de pasta.",passos:"Os primeiros passos acontecem perto de 1 ano. Sempre segurando as mãozinhas!",cabelo:"Para pentear sem puxar, comece pelas pontinhas.",medico:"O pediatra acompanha o crescimento do bebê. Ir ao médico é cuidar!",blocos:"Empilhar blocos ajuda o bebê a ficar mais esperto com as mãos."};
+const CB_ACOES=[
+ {id:"mamadeira",e:"🍼",n:"Mamadeira",room:"cozinha",ages:["m0","m6"],fx:{fome:45,alegria:5},steps:[{t:"escolha",q:"Qual temperatura do leite?",o:[["🔥","Bem quente",0],["☺️","Morninho",1],["🧊","Gelado",0]],ok:"Isso! Morninho é o certo."},{t:"segurar",q:"Segure a mamadeira para o bebê mamar",e:"🍼",face:"come"},{t:"tocar",q:"Dê tapinhas nas costas para arrotar",e:"🤚",n:3,face:"feliz",fim:"Arrrrrotou! 😄"}]},
+ {id:"papinha",e:"🥣",n:"Papinha",room:"cozinha",ages:["m6","a1"],fx:{fome:50,saude:8},steps:[{t:"escolha",q:"O que vai na papinha?",o:[["🍌","Banana amassada",1],["🍭","Pirulito",0],["🍟","Batata frita",0]],ok:"Muito bem! Fruta é saudável."},{t:"aviao",q:"Aviãozinho! Toque quando a boquinha abrir",n:4}]},
+ {id:"fralda",e:"🧷",n:"Trocar fralda",room:"quarto",ages:["m0","m6","a1"],fx:{limpeza:50,alegria:5},steps:[{t:"ordem",q:"Toque na ordem certa",o:[["🧷","Tirar a fralda suja"],["🧻","Limpar com lencinho"],["🧴","Passar pomada"],["🩲","Colocar fralda limpa"]]}]},
+ {id:"banho",e:"🛁",n:"Banho",room:"banheiro",ages:["m0","m6","a1"],fx:{limpeza:60,alegria:10},steps:[{t:"escolha",q:"Como está a água? (o adulto testa com o cotovelo)",o:[["🥵","Muito quente",0],["😊","Morninha",1],["🥶","Gelada",0]],ok:"Perfeita! Morninha."},{t:"tocar",q:"Esfregue as sujeirinhas com a esponja",e:"🫧",n:6,dirty:true},{t:"segurar",q:"Segure o chuveirinho para enxaguar",e:"🚿"},{t:"tocar",q:"Seque com a toalha macia",e:"🧺",n:3,fim:"Cheirosinho! ✨"}]},
+ {id:"ninar",e:"🌙",n:"Ninar e dormir",room:"quarto",ages:["m0","m6","a1"],fx:{sono:70,alegria:5},steps:[{t:"escolha",q:"Como o bebê deve dormir no berço?",o:[["⬆️","De barriga para cima",1],["⬇️","De barriga para baixo",0],["🧸","Cheio de brinquedos",0]],ok:"Isso! De barriga para cima é o mais seguro."},{t:"balancar",q:"Balance o bebê: arraste o dedo de um lado para o outro",n:10},{t:"tocar",q:"Apague a luz",e:"💡",n:1,face:"dorme",fim:"Shhh… dormiu 😴"}]},
+ {id:"brincar",e:"🙈",n:"Esconde-esconde",room:"sala",ages:["m0","m6","a1"],fx:{alegria:40,carinho:10},steps:[{t:"tocar",q:"Achou! Toque nas mãozinhas para brincar de esconde-esconde",e:"🙈",n:4,face:"ri"}]},
+ {id:"chocalho",e:"🪇",n:"Chocalho",room:"sala",ages:["m0","m6"],fx:{alegria:35},steps:[{t:"tocar",q:"Balance o chocalho para o bebê",e:"🪇",n:5,face:"ri"}]},
+ {id:"blocos",e:"🧱",n:"Empilhar blocos",room:"sala",ages:["a1"],fx:{alegria:35,saude:5},steps:[{t:"empilhar",q:"Empilhe os blocos do maior para o menor",n:4}]},
+ {id:"abraco",e:"🤗",n:"Colo e abraço",room:"sala",ages:["m0","m6","a1"],fx:{carinho:60,alegria:15},steps:[{t:"segurar",q:"Segure para dar um abraço bem gostoso",e:"🤗",face:"feliz"}]},
+ {id:"massagem",e:"🧴",n:"Massagem",room:"quarto",ages:["m0","m6"],fx:{carinho:35,sono:15},steps:[{t:"tocar",q:"Passe o creme com carinho",e:"🧴",n:5,face:"feliz"}]},
+ {id:"dentes",e:"🪥",n:"Escovar dentinhos",room:"banheiro",ages:["a1"],fx:{saude:30,limpeza:20},steps:[{t:"tocar",q:"Escove todos os dentinhos",e:"🦷",n:5,face:"dentes"}]},
+ {id:"passos",e:"👣",n:"Primeiros passos",room:"sala",ages:["a1"],fx:{alegria:30,saude:15},steps:[{t:"tocar",q:"Segure as mãozinhas: toque para dar cada passinho",e:"👣",n:5,face:"ri"}]},
+ {id:"medico",e:"🩺",n:"Pediatra",room:"quarto",ages:["m0","m6","a1"],fx:{saude:60,carinho:5},steps:[{t:"tocar",q:"O médico escuta o coraçãozinho com o estetoscópio",e:"🩺",n:3},{t:"escolha",q:"Depois da consulta, o bebê ganha…",o:[["🌟","Um adesivo de coragem",1],["🍬","Um monte de balas",0],["📱","O celular",0]],ok:"Isso! Um adesivo de coragem!"}]},
+ {id:"cabelo",e:"💇",n:"Salão de cabelo",room:"salao",ages:["m6","a1"],fx:{limpeza:15,alegria:20},steps:[{t:"tocar",q:"Lave o cabelinho com xampu",e:"🫧",n:4},{t:"segurar",q:"Seque com o secador",e:"💨"},{t:"pentear",q:"Penteie: arraste o dedo pelo cabelo",n:300},{t:"penteado",q:"Escolha o penteado e o enfeite"}]}];
+const CB_ROOMS={quarto:["🛏️","Quarto","#FDE4EC","#F8C9D8"],cozinha:["🍳","Cozinha","#FFF4D6","#FFE3A3"],banheiro:["🛁","Banheiro","#DDF3FF","#B6E3FA"],sala:["🛋️","Sala","#E9F7E1","#CDEBBF"],salao:["💇","Salão","#F3E6FF","#E0C8FF"]};
+const CB_CONQ=[["banho","🛁","Primeiro banho"],["dez","🏅","Super babá (10 cuidados)"],["rotina","📅","Rotina completa"],["penteado","💇","Rainha dos penteados (5)"],["estilista","👗","Estilista (3 compras)"],["foto","📸","Fotógrafa (5 fotos)"]];
+const CBR=Object.assign({},cacheGet("cuidar")||{}); const saveCBR=()=>cacheSet("cuidar",CBR);
+const cbRec=pid=>{ const r=CBR[pid]||(CBR[pid]={babies:[],moedas:20,owned:["macacao"],fotos:[],conq:[],cont:{},mis:null}); return r; };
+const cbBaby=()=>{ const r=cbRec(V.player); return r.babies.find(b=>b.id===V.cbId)||r.babies[0]; };
+function cbClamp(v){ return Math.max(0,Math.min(100,Math.round(v))); }
+function cbDecayAway(b){ const min=(Date.now()-(b.t||Date.now()))/60000; if(min>1){ const d=Math.min(35,min/3); CB_NEEDS.forEach(([k])=>{ b.needs[k]=Math.max(25,cbClamp(b.needs[k]-d*(k==="saude"?.3:1))); }); } b.t=Date.now(); }
+function cbMissions(r,b){ const h=hojeStr(); if(!r.mis||r.mis.d!==h||r.mis.bid!==b.id||!r.mis.list.every(id=>CB_ACOES.find(a=>a.id===id&&a.ages.includes(b.idade)))){ const ok=CB_ACOES.filter(a=>a.ages.includes(b.idade)); r.mis={d:h,bid:b.id,list:shuffle(ok).slice(0,3).map(a=>a.id),done:[],fim:false}; saveCBR(); } return r.mis; }
+function cbHour(){ const h=new Date().getHours(); return h<12?["🌅","Manhã"]:h<18?["☀️","Tarde"]:["🌙","Noite"]; }
+/* --------- desenho do bebê (3D) --------- */
+function cbBabySVG(b,face,opt={}){ const [s1,s2]=CB_SKIN[b.skin||0], hc=CB_HAIRC[b.hairC]||CB_HAIRC.castanho, ec=CB_EYES[b.eyes]||CB_EYES.castanho, R=CB_ROUPAS.find(x=>x.id===b.roupa)||CB_ROUPAS[0], acc=CB_ROUPAS.find(x=>x.id===b.extra), sc=CB_IDADE[b.idade][3], id="b"+Math.random().toString(36).slice(2,7);
+  face=face||cbFace(b);
+  let body=`<defs><radialGradient id="${id}s" cx=".38" cy=".32" r=".8"><stop offset="0" stop-color="${s1}"/><stop offset="1" stop-color="${s2}"/></radialGradient><radialGradient id="${id}h" cx=".35" cy=".25" r=".9"><stop offset="0" stop-color="${hc}" stop-opacity=".75"/><stop offset=".5" stop-color="${hc}"/><stop offset="1" stop-color="#000" stop-opacity=".35"/></radialGradient><linearGradient id="${id}r" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".45"/><stop offset=".35" stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".18"/></linearGradient>${R.st?`<pattern id="${id}p" width="14" height="14" patternUnits="userSpaceOnUse">${R.st.map((c,i)=>`<rect y="${i*14/R.st.length}" width="14" height="${14/R.st.length}" fill="${c}"/>`).join("")}</pattern>`:R.dot?`<pattern id="${id}p" width="16" height="16" patternUnits="userSpaceOnUse"><rect width="16" height="16" fill="${R.c}"/><circle cx="8" cy="8" r="2.6" fill="${R.dot}"/></pattern>`:""}<filter id="${id}f"><feDropShadow dx="0" dy="5" stdDeviation="4" flood-opacity=".25"/></filter></defs>`;
+  const fill=(R.st||R.dot)?`url(#${id}p)`:R.c;
+  let g=`<ellipse cx="100" cy="232" rx="58" ry="8" fill="rgba(0,0,0,.18)"/>`;
+  if(R.wings) g+=`<path d="M62 150 Q20 110 30 180 Q50 170 66 172 Z" fill="#fff" stroke="#E0E0E0"/><path d="M138 150 Q180 110 170 180 Q150 170 134 172 Z" fill="#fff" stroke="#E0E0E0"/>`;
+  if(R.cape) g+=`<path d="M70 132 L130 132 L150 222 L50 222 Z" fill="${R.cape}"/>`;
+  // pernas e braços
+  g+=`<rect x="74" y="196" width="22" height="34" rx="11" fill="url(#${id}s)"/><rect x="104" y="196" width="22" height="34" rx="11" fill="url(#${id}s)"/>`;
+  g+=`<rect x="40" y="136" width="22" height="48" rx="11" transform="rotate(${face==="ri"?-35:18} 51 140)" fill="url(#${id}s)"/><rect x="138" y="136" width="22" height="48" rx="11" transform="rotate(${face==="ri"?35:-18} 149 140)" fill="url(#${id}s)"/>`;
+  // corpo/roupa
+  g+=`<path d="M64 140 Q100 120 136 140 L142 206 Q100 222 58 206 Z" fill="${fill}"/><path d="M64 140 Q100 120 136 140 L142 206 Q100 222 58 206 Z" fill="url(#${id}r)"/>`;
+  if(R.spikes) g+=[0,1,2,3].map(i=>`<path d="M${88+i*0} ${126+i*20} l-10 6 l10 6 z" fill="${R.spikes}" transform="translate(${70-i*2} 0)"/>`).join("");
+  if(R.id==="f_sereia") g+=`<path d="M70 200 Q100 236 130 200 L118 228 L100 222 L82 228 Z" fill="#00897B"/>`;
+  // cabeça
+  g+=`<circle cx="100" cy="88" r="${56}" fill="url(#${id}s)"/><ellipse cx="44" cy="92" rx="9" ry="12" fill="url(#${id}s)"/><ellipse cx="156" cy="92" rx="9" ry="12" fill="url(#${id}s)"/>`;
+  // cabelo
+  const hs=b.hair, pt=b.pent||"solto";
+  if(hs==="crespo") g=g.replace(`<circle cx="100" cy="88"`,`<circle cx="100" cy="74" r="66" fill="url(#${id}h)"/><circle cx="100" cy="88"`);
+  if(hs==="careca") g+=`<path d="M92 34 q6 -10 10 0 M100 33 q8 -12 12 -2" stroke="${hc}" stroke-width="3" fill="none" stroke-linecap="round"/>`;
+  if(hs==="liso") g+=`<path d="M44 84 Q46 30 100 30 Q154 30 156 84 Q140 58 118 56 Q112 66 98 60 Q86 68 70 58 Q52 64 44 84 Z" fill="url(#${id}h)"/>`;
+  if(hs==="cacheado") g+=[[56,62,16],[70,44,17],[92,34,18],[116,36,17],[136,48,16],[148,66,14],[48,80,11],[152,82,11]].map(([x,y,r])=>`<circle cx="${x}" cy="${y}" r="${r}" fill="url(#${id}h)"/>`).join("");
+  if(hs==="crespo") g+=`<path d="M48 70 Q60 40 100 38 Q140 40 152 70 Q130 56 100 58 Q70 56 48 70 Z" fill="url(#${id}h)"/>`;
+  if(hs!=="careca"){ if(pt==="chiquinhas") g+=`<circle cx="40" cy="52" r="17" fill="url(#${id}h)"/><circle cx="160" cy="52" r="17" fill="url(#${id}h)"/><circle cx="52" cy="60" r="5" fill="#E91E63"/><circle cx="148" cy="60" r="5" fill="#E91E63"/>`;
+    if(pt==="coque") g+=`<circle cx="100" cy="22" r="18" fill="url(#${id}h)"/><rect x="88" y="34" width="24" height="5" rx="2.5" fill="#E91E63"/>`;
+    if(pt==="tranca") g+=`<path d="M150 78 q16 20 4 40 q14 16 2 34" stroke="${hc}" stroke-width="12" fill="none" stroke-linecap="round"/><circle cx="156" cy="154" r="5" fill="#E91E63"/>`;
+    if(pt==="topete") g+=`<path d="M86 34 Q100 4 118 30 Q104 22 96 36 Z" fill="url(#${id}h)"/>`; }
+  // rosto
+  const eye=(x)=> face==="dorme"?`<path d="M${x-9} 92 Q${x} 99 ${x+9} 92" stroke="#3B2314" stroke-width="3" fill="none" stroke-linecap="round"/>`:face==="chora"?`<path d="M${x-9} 94 Q${x} 87 ${x+9} 94" stroke="#3B2314" stroke-width="3" fill="none" stroke-linecap="round"/>`:`<ellipse cx="${x}" cy="92" rx="11" ry="13" fill="#fff"/><circle cx="${x}" cy="94" r="8" fill="${ec}"/><circle cx="${x}" cy="94" r="4" fill="#111"/><circle cx="${x+3}" cy="90" r="3" fill="#fff"/><circle cx="${x-3}" cy="98" r="1.4" fill="#fff" opacity=".8"/>`;
+  g+=eye(78)+eye(122);
+  if(face==="chora") g+=`<path d="M74 100 q-4 14 0 20 q4 -6 0 -20" fill="#7EC8F5"/><path d="M126 100 q-4 14 0 20 q4 -6 0 -20" fill="#7EC8F5"/>`;
+  g+=`<ellipse cx="66" cy="112" rx="9" ry="5" fill="#FF8FA3" opacity=".55"/><ellipse cx="134" cy="112" rx="9" ry="5" fill="#FF8FA3" opacity=".55"/><ellipse cx="100" cy="104" rx="4" ry="3" fill="${s2}" opacity=".7"/>`;
+  g+= face==="chora"?`<ellipse cx="100" cy="122" rx="10" ry="8" fill="#8E2A2A"/>`: face==="come"?`<ellipse cx="100" cy="120" rx="9" ry="8" fill="#8E2A2A"/>`: face==="boca"?`<ellipse cx="100" cy="120" rx="12" ry="11" fill="#8E2A2A"/><ellipse cx="100" cy="125" rx="7" ry="4" fill="#F48FB1"/>`: face==="dentes"?`<path d="M86 114 Q100 132 114 114 Z" fill="#8E2A2A"/><rect x="94" y="114" width="5" height="5" fill="#fff"/><rect x="101" y="114" width="5" height="5" fill="#fff"/>`: face==="dorme"?`<path d="M94 120 Q100 124 106 120" stroke="#8E2A2A" stroke-width="3" fill="none" stroke-linecap="round"/>`: face==="ri"?`<path d="M84 114 Q100 136 116 114 Z" fill="#8E2A2A"/><ellipse cx="100" cy="126" rx="7" ry="3" fill="#F48FB1"/>`: face==="triste"?`<path d="M88 124 Q100 114 112 124" stroke="#8E2A2A" stroke-width="3.4" fill="none" stroke-linecap="round"/>`:`<path d="M86 116 Q100 130 114 116" stroke="#8E2A2A" stroke-width="3.6" fill="none" stroke-linecap="round"/>`;
+  if(b.chupeta&&(face==="dorme")) g+=`<circle cx="100" cy="122" r="8" fill="#81D4FA" stroke="#fff" stroke-width="2"/>`;
+  if(face==="dorme") g+=`<text x="150" y="40" font-size="22" fill="#5C6BC0" font-weight="900">z</text><text x="164" y="24" font-size="16" fill="#5C6BC0" font-weight="900">z</text>`;
+  if(R.halo) g+=`<ellipse cx="100" cy="22" rx="30" ry="7" fill="none" stroke="#FFD54F" stroke-width="5"/>`;
+  if(R.ant) g+=`<path d="M84 36 Q76 10 66 8 M116 36 Q124 10 134 8" stroke="#3E2723" stroke-width="3" fill="none"/><circle cx="66" cy="8" r="5" fill="#3E2723"/><circle cx="134" cy="8" r="5" fill="#3E2723"/>`;
+  const topE=R.top||(acc&&acc.acc)||((CB_ACC[b.acc]||["",""])[0]);
+  if(topE) g+=`<text x="${(acc&&acc.acc==="🕶️")?100:R.top?100:132}" y="${(acc&&acc.acc==="🕶️")?102:R.top?30:44}" font-size="${(acc&&acc.acc==="🕶️")?40:34}" text-anchor="middle" dominant-baseline="middle">${topE}</text>`;
+  if(R.top&&b.acc&&b.acc!=="nada") g+=`<text x="140" y="50" font-size="22" text-anchor="middle">${CB_ACC[b.acc][0]}</text>`;
+  return `<svg class="cbbaby ${opt.cls||""}" viewBox="0 ${-10} 200 252" role="img" aria-label="${esc(b.nome)}">${body}<g filter="url(#${id}f)" transform="translate(${100-100*sc} ${(1-sc)*230}) scale(${sc})">${g}</g></svg>`; }
+function cbFace(b){ const low=CB_NEEDS.map(([k])=>[k,b.needs[k]]).sort((a,c)=>a[1]-c[1])[0]; if(low[1]<15) return "chora"; if(b.needs.sono<25) return "dorme"; if(low[1]<35) return "triste"; return b.needs.alegria>75?"ri":"feliz"; }
+function cbAsk(b){ const low=CB_NEEDS.map(([k,e,n])=>[k,e,n,b.needs[k]]).sort((a,c)=>a[3]-c[3])[0]; if(low[3]>=40) return null; return {fome:"Tô com fominha… 🍼",sono:"Tô com soninho… 💤",limpeza:"Ai, preciso de um banho ou de fralda nova! 🛁",alegria:"Quero brincar! 🧸",carinho:"Quero colo… 🤗",saude:"Não tô me sentindo muito bem… 🩺"}[low[0]]; }
+/* --------- telas --------- */
+R.cbHome = () => { const r=cbRec(V.player);
+  return `<div class="wrap cbstage"><div class="cbhero"><div class="cbherobaby">${cbBabySVG({nome:"bebê",skin:1,hair:"cacheado",hairC:"castanho",eyes:"castanho",idade:"m6",roupa:"body_rosa",pent:"chiquinhas",acc:"laco",needs:{fome:80,sono:80,limpeza:80,alegria:90,carinho:90,saude:90}},"ri")}</div><div class="lbubble">Vamos cuidar de um bebê com muito amor? 💕 Dar mamadeira, banho, trocar fralda, ninar, pentear o cabelinho e escolher roupas e fantasias!</div></div>
+    <h1 class="cbtitle">Cuidando com Amor</h1>
+    ${r.babies.length?`<h3 class="cbh3">Meus bebês</h3><div class="cbbabies">${r.babies.map(b=>`<button class="cbbcard" data-act="cbopen" data-id="${b.id}">${cbBabySVG(b)}<b>${esc(b.nome)}</b><small>${CB_IDADE[b.idade][0]} ${CB_IDADE[b.idade][1]}</small></button>`).join("")}</div>`:""}
+    <div class="cbbtns"><button class="jelly j-pink" data-act="cbnovo"><span>👶</span>Novo bebê<small>escolha como ele é</small></button>${r.babies.length?`<button class="jelly j-yellow" data-act="nav" data-to="cbLoja"><span>🛍️</span>Lojinha<small>🪙 ${r.moedas} moedas</small></button><button class="jelly j-blue" data-act="nav" data-to="cbAlbum"><span>📸</span>Álbum<small>fotos e conquistas</small></button>`:""}</div></div>`; };
+R.cbCria = () => { const d=V.cbDraft; if(!d) return `<div class="wrap cbstage"><div class="empty">Toque em Novo bebê.</div></div>`;
+  const opt=(f,v,l,extra="")=>`<button class="cbopt ${d[f]===v?"on":""}" data-act="cbdset" data-f="${f}" data-v="${v}" ${extra}>${l}</button>`;
+  const kids=S.personagens;
+  return `<div class="wrap cbstage"><div class="cbcria"><div class="cbprev">${cbBabySVG(d,"ri")}</div><div class="cbform">
+    <label class="cbfield">Nome do bebê<input id="cbNome" maxlength="16" value="${esc(d.nome)}" placeholder="Ex.: Mel"></label>
+    <h4>Idade</h4><div class="cbrow">${Object.entries(CB_IDADE).map(([k,[e,n,s]])=>opt("idade",k,`${e} ${n}<small>${s}</small>`)).join("")}</div>
+    <h4>Pele</h4><div class="cbrow">${CB_SKIN.map((c,i)=>`<button class="cbsw ${d.skin===i?"on":""}" style="--c:${c[0]};--c2:${c[1]}" data-act="cbdset" data-f="skin" data-v="${i}" aria-label="Tom ${i+1}"></button>`).join("")}</div>
+    <h4>Cabelo</h4><div class="cbrow">${Object.entries(CB_HAIR).map(([k,n])=>opt("hair",k,n)).join("")}</div>
+    <div class="cbrow">${Object.entries(CB_HAIRC).map(([k,c])=>`<button class="cbsw ${d.hairC===k?"on":""}" style="--c:${c};--c2:${c}" data-act="cbdset" data-f="hairC" data-v="${k}" aria-label="${k}"></button>`).join("")}</div>
+    <h4>Olhos</h4><div class="cbrow">${Object.entries(CB_EYES).map(([k,c])=>`<button class="cbsw ${d.eyes===k?"on":""}" style="--c:${c};--c2:${c}" data-act="cbdset" data-f="eyes" data-v="${k}" aria-label="${k}"></button>`).join("")}</div>
+    <h4>Quem vai cuidar?</h4><div class="cbrow">${CB_CUID.map(([k,e,n])=>opt("cuid",k,`${e} ${n}`)).join("")}</div>
+    <details class="cbdet"><summary>ou alguém da família (com foto)</summary><div class="chips">${kids.map(p=>`<button class="chip ${d.cuid==="p:"+p.id?"player-on":""}" data-act="cbdset" data-f="cuid" data-v="p:${p.id}">${avatar(p)}${esc(p.nome)}</button>`).join("")}</div></details>
+    <button class="jelly j-green wide" data-act="cbcriar">💕 Começar a cuidar</button></div></div></div>`; };
+function cbCuidHTML(b){ if(b.cuid&&b.cuid.startsWith("p:")){ const p=pers(b.cuid.slice(2)); if(p) return `<div class="cbcuid">${ajBon(p,"#E0559B")}<small>${esc(p.nome)}</small></div>`; } const c=CB_CUID.find(x=>x[0]===b.cuid)||CB_CUID[0]; return `<div class="cbcuid"><span>${c[1]}</span><small>${c[2]}</small></div>`; }
+R.cb = () => { const b=cbBaby(); if(!b) return `<div class="wrap cbstage"><div class="empty">Crie um bebê primeiro.</div></div>`; const r=cbRec(V.player), room=V.cbRoom||"quarto", RM=CB_ROOMS[room], mis=cbMissions(r,b), ask=cbAsk(b), hr=cbHour();
+  const acts=CB_ACOES.filter(a=>a.room===room&&a.ages.includes(b.idade));
+  return `<div class="wrap cbstage"><div class="cbtop"><b>${esc(b.nome)} · ${CB_IDADE[b.idade][0]} ${CB_IDADE[b.idade][1]}</b><span>${hr[0]} ${hr[1]}</span><span class="cbcoins">🪙 ${r.moedas}</span></div>
+    <div class="cbneeds">${CB_NEEDS.map(([k,e,n])=>`<div class="cbneed ${b.needs[k]<35?"low":""}" title="${n}"><span>${e}</span><i><u style="width:${b.needs[k]}%;background:${b.needs[k]<35?"#FF6B6B":b.needs[k]<65?"#FFC531":"#4CD07D"}"></u></i></div>`).join("")}</div>
+    <div class="cbmis"><b>🎯 Missões de hoje</b>${mis.list.map(id=>{ const a=CB_ACOES.find(x=>x.id===id); return `<span class="${mis.done.includes(id)?"ok":""}">${mis.done.includes(id)?"✅":a.e} ${esc(a.n)}</span>`; }).join("")}${mis.fim?`<span class="ok">🏆 Completas!</span>`:""}</div>
+    <div class="cbroom" style="background:radial-gradient(circle at 50% 30%,#fff8,transparent 60%),linear-gradient(${RM[2]},${RM[3]})"><div class="cbdecor">${cbDecor(room)}</div>${cbCuidHTML(b)}<div class="cbbabywrap">${ask?`<div class="cbask">${esc(ask)}</div>`:""}${cbBabySVG(b,null,{cls:"idle"})}</div></div>
+    <div class="cbrooms">${Object.entries(CB_ROOMS).filter(([k])=>k!=="salao"||b.idade!=="m0").map(([k,[e,n]])=>`<button class="cbroombtn ${room===k?"on":""}" data-act="cbroom" data-v="${k}"><span>${e}</span>${n}</button>`).join("")}</div>
+    <div class="cbacts">${acts.map(a=>`<button class="jelly ${mis.list.includes(a.id)&&!mis.done.includes(a.id)?"j-pink":"j-white"} cbact" data-act="cbacao" data-v="${a.id}"><span>${a.e}</span>${esc(a.n)}</button>`).join("")}${room==="quarto"?`<button class="jelly j-white cbact" data-act="cbroupa"><span>👗</span>Trocar roupa</button>`:""}<button class="jelly j-white cbact" data-act="cbfoto"><span>📸</span>Tirar foto</button></div>
+    <div class="row" style="justify-content:center;margin-top:10px"><button class="jelly j-yellow sm" data-act="nav" data-to="cbLoja">🛍️ Lojinha</button><button class="jelly j-blue sm" data-act="nav" data-to="cbAlbum">📸 Álbum</button><button class="jelly j-white sm" data-act="cbcresce">🎂 Crescer</button></div></div>${V.cbMini?cbMiniHTML():""}${V.cbWard?cbWardHTML(b):""}`; };
+function cbDecor(room){ return {quarto:`<span style="left:8%;top:10%">🖼️</span><span style="left:84%;top:8%">🌙</span><span style="left:80%;top:62%">🧸</span><span style="left:6%;top:60%">🛏️</span>`,cozinha:`<span style="left:8%;top:12%">🍎</span><span style="left:84%;top:10%">🥕</span><span style="left:6%;top:62%">🪑</span><span style="left:82%;top:62%">🍼</span>`,banheiro:`<span style="left:8%;top:12%">🪞</span><span style="left:84%;top:10%">🧼</span><span style="left:6%;top:62%">🛁</span><span style="left:84%;top:62%">🦆</span>`,sala:`<span style="left:8%;top:12%">🪴</span><span style="left:84%;top:10%">🖼️</span><span style="left:6%;top:62%">🛋️</span><span style="left:84%;top:62%">🧩</span>`,salao:`<span style="left:8%;top:12%">🪞</span><span style="left:84%;top:10%">💈</span><span style="left:6%;top:62%">✂️</span><span style="left:84%;top:62%">🎀</span>`}[room]; }
+/* --------- mini-jogos --------- */
+function cbStartAcao(id){ const a=CB_ACOES.find(x=>x.id===id), b=cbBaby(); V.cbMini={a,si:0,b,st:null,msg:"",tipo:CB_DICAS[id]}; cbInitStep(); render(true); setTimeout(()=>cbSayStep(),250); }
+function cbInitStep(){ const m=V.cbMini, s=m.a.steps[m.si]; m.msg="";
+  if(s.t==="tocar"){ const n=s.n; m.st={left:n,pts:Array.from({length:n},()=>[rnd(22,78),rnd(s.dirty?35:20,s.dirty?85:80)]),hit:0}; }
+  if(s.t==="segurar") m.st={p:0,hold:false};
+  if(s.t==="escolha") m.st={tried:[]};
+  if(s.t==="ordem") m.st={got:0,o:shuffle(s.o.map((x,i)=>[...x,i])),err:""};
+  if(s.t==="aviao"){ m.st={hits:0,open:false}; setTimeout(cbAviaoTick,50); }
+  if(s.t==="balancar") m.st={n:0,dir:0,lastX:null,x:0};
+  if(s.t==="pentear") m.st={d:0,last:null};
+  if(s.t==="empilhar") m.st={got:0,o:shuffle([4,3,2,1].slice(0,s.n))};
+  if(s.t==="penteado") m.st={}; }
+function cbSayStep(){ const m=V.cbMini; if(!m||m.fim) return; const s=m.a.steps[m.si]; if(!s) return; speak(s.q+(s.t==="escolha"?". "+s.o.map(o=>o[1]).join(", ou "):""),"pt"); }
+function cbStepDone(txt){ const m=V.cbMini; sfx("ok"); if(txt) speak(txt,"pt"); m.si++; if(m.si>=m.a.steps.length) return cbAcaoFim(); cbInitStep(); render(true); setTimeout(cbSayStep,600); }
+function cbAcaoFim(){ const m=V.cbMini, b=m.b, r=cbRec(V.player); Object.entries(m.a.fx).forEach(([k,v])=>b.needs[k]=cbClamp(b.needs[k]+v)); b.t=Date.now(); r.moedas+=3; r.cont[m.a.id]=(r.cont[m.a.id]||0)+1; r.cont.total=(r.cont.total||0)+1;
+  const mis=cbMissions(r,b); let missMsg=""; if(mis.list.includes(m.a.id)&&!mis.done.includes(m.a.id)){ mis.done.push(m.a.id); r.moedas+=5; missMsg=" Missão cumprida! +5 🪙"; if(mis.done.length===mis.list.length&&!mis.fim){ mis.fim=true; r.moedas+=10; addStarsTo(V.player,3); missMsg=" Todas as missões de hoje! 🏆"; if(V.game&&V.game.type==="cb") V.game.won=true; } }
+  if(V.game&&V.game.type==="cb"){ V.game.count=(V.game.count||0)+1; if(V.game.count>=3) V.game.won=true; }
+  cbConq(r); saveCBR(); addStarsTo(V.player,1); confetti(24); sfx("win"); m.fim={txt:`${b.nome} adorou! +3 🪙${missMsg}`}; speak(`${b.nome} adorou!${missMsg}`,"pt"); render(true); }
+function cbConq(r){ const add=k=>{ if(!r.conq.includes(k)){ r.conq.push(k); const c=CB_CONQ.find(x=>x[0]===k); toast(`🏆 Conquista: ${c[2]}`); } };
+  if(r.cont.banho) add("banho"); if((r.cont.total||0)>=10) add("dez"); if(r.mis&&r.mis.fim) add("rotina"); if((r.cont.penteado||0)>=5) add("penteado"); if((r.cont.compras||0)>=3) add("estilista"); if(r.fotos.length>=5) add("foto"); }
+function cbMiniHTML(){ const m=V.cbMini, b=m.b, s=m.a.steps[m.si];
+  if(m.fim) return `<div class="qmodal"><div class="panel qmbox mq cbmini"><div class="cbminibaby">${cbBabySVG(b,"ri")}</div><h2>${m.a.e} ${esc(m.fim.txt)}</h2>${m.tipo?`<p class="cbdica">💡 ${esc(m.tipo)}</p>`:""}<button class="jelly j-green wide" data-act="cbminiok">Continuar 💕</button></div></div>`;
+  let body="", face=s.face||"feliz";
+  if(s.t==="tocar"){ body=m.st.pts.map((p,i)=>i<m.st.hit?"":`<button class="cbtgt ${s.dirty?"dirt":""}" style="left:${p[0]}%;top:${p[1]}%" data-act="cbtgt">${s.dirty?"":s.e}</button>`).join(""); if(s.dirty) body+=m.st.pts.slice(m.st.hit).map(p=>`<span class="cbbub" style="left:${p[0]}%;top:${p[1]}%">🟤</span>`).join(""); }
+  if(s.t==="aviao"){ face=m.st.open?"boca":"feliz"; body=`<button class="cbspoon" data-act="cbspoon">🥄</button>`; }
+  if(s.t==="segurar"){ face=s.face||(m.st.hold?"feliz":"feliz"); }
+  if(s.t==="ninar"||s.t==="balancar") face="feliz";
+  const prog = s.t==="tocar"?`${m.st.hit}/${s.n}`:s.t==="aviao"?`${m.st.hits}/${s.n}`:s.t==="balancar"?`${Math.min(m.st.n,s.n)}/${s.n}`:s.t==="segurar"?`${Math.round(m.st.p)}%`:s.t==="pentear"?`${Math.min(100,Math.round(m.st.d/s.n*100))}%`:"";
+  let below="";
+  if(s.t==="escolha") below=`<div class="cbchoices">${s.o.map(([e,n,ok],k)=>`<button class="jelly ${m.st.tried.includes(k)?"j-gray":"j-white"} cbch" data-act="cbch" data-k="${k}" ${m.st.tried.includes(k)?"disabled":""}><span>${e}</span>${esc(n)}</button>`).join("")}</div>`;
+  if(s.t==="ordem") below=`<div class="cbchoices col">${m.st.o.map(([e,n,i])=>`<button class="jelly ${i<m.st.got?"j-green":"j-white"} cbch row" data-act="cbord" data-i="${i}" ${i<m.st.got?"disabled":""}><span>${e}</span>${esc(n)}${i<m.st.got?" ✓":""}</button>`).join("")}</div>`;
+  if(s.t==="segurar") below=`<div class="cbbar"><u style="width:${m.st.p}%"></u></div><button class="jelly j-pink wide cbhold" data-cbhold="1">${s.e} Segure aqui</button>`;
+  if(s.t==="empilhar") below=`<div class="cbstack">${[...m.st.o].filter(x=>!m.st.done||!m.st.done.includes(x)).map(v=>`<button class="cbblock b${v}" style="width:${30+v*18}px" data-act="cbblk" data-v="${v}">${v}</button>`).join("")}</div><div class="cbtower">${(m.st.done||[]).map(v=>`<div class="cbblock b${v}" style="width:${30+v*18}px">${v}</div>`).reverse().join("")}</div>`;
+  if(s.t==="penteado") below=`<h4>Penteado</h4><div class="cbrow">${Object.entries(CB_PENT).map(([k,n])=>`<button class="cbopt ${b.pent===k?"on":""}" data-act="cbpent" data-v="${k}">${n}</button>`).join("")}</div><h4>Enfeite</h4><div class="cbrow">${Object.entries(CB_ACC).map(([k,[e,n]])=>`<button class="cbopt ${b.acc===k?"on":""}" data-act="cbacc" data-v="${k}">${e||"🚫"} ${n||"Nenhum"}</button>`).join("")}</div><button class="jelly j-green wide" data-act="cbpentok">✨ Pronto!</button>`;
+  return `<div class="qmodal"><div class="panel qmbox cbmini"><div class="cbminihead"><b>${m.a.e} ${esc(m.a.n)}</b><span>Passo ${m.si+1} de ${m.a.steps.length}</span><button class="ic" data-act="cbminisay" aria-label="Ouvir">🔊</button><button class="ic" data-act="cbminiclose" aria-label="Fechar">✕</button></div>
+    <p class="cbq">${esc(s.q)}${prog?` <b class="cbprog">${prog}</b>`:""}</p>
+    <div class="cbarea" id="cbArea" data-t="${s.t}">${cbBabySVG(b,face,{cls:s.t==="balancar"?"rock":""})}${body}${s.t==="segurar"&&m.st.hold?`<span class="cbholdfx">${s.e}</span>`:""}</div>${below}${m.msg?`<div class="ajfb no">${esc(m.msg)}</div>`:""}</div></div>`; }
+function cbWardHTML(b){ const r=cbRec(V.player), own=CB_ROUPAS.filter(x=>r.owned.includes(x.id));
+  return `<div class="qmodal"><div class="panel qmbox cbmini"><div class="cbminihead"><b>👗 Guarda-roupa de ${esc(b.nome)}</b><button class="ic" data-act="cbwardclose" aria-label="Fechar">✕</button></div><div class="cbminibaby">${cbBabySVG(b,"ri")}</div>
+    <div class="cbgrid">${own.map(x=>`<button class="cbitem ${(b.roupa===x.id||b.extra===x.id)?"on":""}" data-act="cbveste" data-v="${x.id}">${x.acc?`<span class="cbacci">${x.acc}</span>`:`<span class="cbswatch" style="background:${x.st?`repeating-linear-gradient(0deg,${x.st.map((c,i)=>`${c} ${i*8}px ${(i+1)*8}px`).join(",")})`:x.c}">${x.top||""}</span>`}<small>${esc(x.n)}</small></button>`).join("")}</div>
+    ${b.extra?`<button class="jelly j-white sm" data-act="cbtiraacc">Tirar acessório</button>`:""}<p class="ex">Compre mais roupas e fantasias na 🛍️ Lojinha com as moedas que você ganha cuidando!</p></div></div>`; }
+R.cbLoja = () => { const r=cbRec(V.player), b=cbBaby(), cats=[...new Set(CB_ROUPAS.map(x=>x.cat))];
+  return `<div class="wrap cbstage"><div class="cbtop"><b>🛍️ Lojinha do Bebê</b><span class="cbcoins">🪙 ${r.moedas}</span></div>${b?`<div class="cbminibaby">${cbBabySVG(b,"ri")}</div>`:""}
+    ${cats.map(c=>`<h3 class="cbh3">${c}</h3><div class="cbgrid">${CB_ROUPAS.filter(x=>x.cat===c).map(x=>{ const own=r.owned.includes(x.id); return `<button class="cbitem ${own?"own":""}" data-act="cbcompra" data-v="${x.id}">${x.acc?`<span class="cbacci">${x.acc}</span>`:`<span class="cbswatch" style="background:${x.st?`repeating-linear-gradient(0deg,${x.st.map((cc,i)=>`${cc} ${i*8}px ${(i+1)*8}px`).join(",")})`:x.c}">${x.top||""}</span>`}<small>${esc(x.n)}</small><b>${own?"✅ Já é seu":`🪙 ${x.p}`}</b></button>`; }).join("")}</div>`).join("")}
+    <p class="cbhint">Ganhe moedas cuidando do bebê: cada cuidado vale 🪙 3 e cada missão do dia vale 🪙 5.</p></div>`; };
+R.cbAlbum = () => { const r=cbRec(V.player);
+  return `<div class="wrap cbstage"><h2 class="cbh3" style="font-size:1.6rem">📸 Álbum do bebê</h2>${r.fotos.length?`<div class="cbfotos">${r.fotos.map((f,i)=>`<div class="cbfoto">${cbBabySVG(f.b,f.face)}<small>${esc(f.b.nome)} · ${esc(f.l)} · ${dtBR(f.d)}</small><button class="ic" data-act="cbfotodel" data-i="${i}" aria-label="Excluir">🗑️</button></div>`).join("")}</div>`:`<div class="cbhint">Ainda não tem fotos. Toque em 📸 Tirar foto enquanto cuida!</div>`}
+    <h2 class="cbh3" style="font-size:1.6rem">🏆 Conquistas</h2><div class="cbconqs">${CB_CONQ.map(([k,e,n])=>`<div class="cbconq ${r.conq.includes(k)?"got":""}"><span>${r.conq.includes(k)?e:"🔒"}</span><small>${esc(n)}</small></div>`).join("")}</div></div>`; };
+/* --------- tempo e gestos --------- */
+let cbTimer=null;
+function cbKick(){ if(V.screen!=="cb"){ clearInterval(cbTimer); cbTimer=null; return; } if(cbTimer) return; cbTimer=setInterval(()=>{ if(V.screen!=="cb"){ clearInterval(cbTimer); cbTimer=null; return; } if(V.cbMini||V.cbWard) return; const b=cbBaby(); if(!b) return; const k=pick(["fome","sono","limpeza","alegria","carinho","fome","alegria"]); b.needs[k]=cbClamp(b.needs[k]-rnd(2,4)); if(Math.min(b.needs.fome,b.needs.limpeza,b.needs.sono)<20) b.needs.saude=cbClamp(b.needs.saude-2); b.t=Date.now(); saveCBR(); render(true); },7000); }
+let cbHoldT=null;
+document.addEventListener("pointerdown",e=>{ const h=e.target.closest&&e.target.closest("[data-cbhold]"); if(h&&V.cbMini){ e.preventDefault(); const m=V.cbMini; m.st.hold=true; clearInterval(cbHoldT); cbHoldT=setInterval(()=>{ if(V.cbMini!==m||!m.st.hold){ clearInterval(cbHoldT); return; } m.st.p=Math.min(100,m.st.p+4); const u=document.querySelector(".cbbar u"); if(u) u.style.width=m.st.p+"%"; const pr=document.querySelector(".cbprog"); if(pr) pr.textContent=Math.round(m.st.p)+"%"; if(m.st.p>=100){ clearInterval(cbHoldT); m.st.hold=false; cbStepDone(); } },90); render(true); return; }
+  const a=e.target.closest&&e.target.closest("#cbArea"); if(a&&V.cbMini){ const s=V.cbMini.a.steps[V.cbMini.si]; if(s.t==="balancar"||s.t==="pentear"){ e.preventDefault(); V.cbMini.st.lastX=e.clientX; V.cbMini.st.last=[e.clientX,e.clientY]; V.cbMini.st.drag=true; } } });
+document.addEventListener("pointermove",e=>{ const m=V.cbMini; if(!m||!m.st||!m.st.drag) return; const s=m.a.steps[m.si];
+  if(s.t==="balancar"){ const dx=e.clientX-m.st.lastX; if(Math.abs(dx)>25){ const d=Math.sign(dx); if(d!==m.st.dir){ m.st.dir=d; m.st.n++; const svg=document.querySelector("#cbArea .cbbaby"); if(svg) svg.style.transform=`rotate(${d*8}deg)`; const pr=document.querySelector(".cbprog"); if(pr) pr.textContent=Math.min(m.st.n,s.n)+"/"+s.n; if(m.st.n%2===0) sfx("tap"); if(m.st.n>=s.n){ m.st.drag=false; cbStepDone(); return; } } m.st.lastX=e.clientX; } }
+  if(s.t==="pentear"){ const [x0,y0]=m.st.last, dd=Math.hypot(e.clientX-x0,e.clientY-y0); m.st.d+=dd; m.st.last=[e.clientX,e.clientY]; const pr=document.querySelector(".cbprog"); if(pr) pr.textContent=Math.min(100,Math.round(m.st.d/s.n*100))+"%"; if(Math.random()<.08) sfx("tap"); if(m.st.d>=s.n){ m.st.drag=false; cbStepDone("Que cabelo lindo!"); } } });
+document.addEventListener("pointerup",()=>{ const m=V.cbMini; if(m&&m.st){ if(m.st.hold){ m.st.hold=false; clearInterval(cbHoldT); render(true); } m.st.drag=false; } });
+let cbAviT=null;
+function cbAviaoTick(){ clearInterval(cbAviT); cbAviT=setInterval(()=>{ const m=V.cbMini; if(!m||m.a.steps[m.si].t!=="aviao"||m.fim){ clearInterval(cbAviT); return; } m.st.open=!m.st.open; render(true); },950); }
+
+/* ===================== OUTROS JOGOS: MEU SALÃO DE BELEZA ===================== */
+const SL_HC={castanho:"#6B3E1F",preto:"#2A1A12",loiro:"#E8C36A",ruivo:"#C8552B",grisalho:"#C9C9CF"};
+const SL_PAINT=[["rosa","#FF6FB5"],["roxo","#9B5CF0"],["azul","#3B8FD9"],["verde","#3CC48A"],["vermelho","#E53935"],["loiro","#F2CF6B"],["preto","#2A1A12"],["laranja","#FF9A3C"],["arco-íris","arco"]];
+const SL_NAIL=[["rosa","#FF6FB5"],["vermelho","#E53935"],["roxo","#9B5CF0"],["azul","#3B8FD9"],["verde menta","#7FE0C0"],["dourado","#E8B23A"],["branco","#FFFFFF"],["preto","#2A1A12"]];
+const SL_NPAT=[["lisa","Lisa"],["glitter","Glitter ✨"],["franc","Francesinha"],["bolinhas","Bolinhas"]];
+const SL_STYLE={solto:"Solto",rabo:"Rabo de cavalo",tranca:"Trança",coque:"Coque",chiquinhas:"Chiquinhas",black:"Black power"};
+const SL_LEN={curto:"Curto",medio:"Médio",longo:"Longo"};
+const SL_WIGS={loira:["Loira longa","#F2CF6B","longo","liso"],black:["Black power","#2A1A12","medio","crespo"],rosa:["Rosa curtinha","#FF8DC7","curto","liso"],azul:["Azul com franja","#4FB3FF","medio","liso"],ruiva:["Ruiva cacheada","#D4552B","longo","cacheado"],arco:["Arco-íris","arco","longo","ondulado"]};
+const SL_LIPS=[["rosa","#FF6FA8"],["vermelho","#E0303A"],["coral","#FF8A65"],["roxo","#A35BD6"],["brilho","#F7B8C8"]];
+const SL_SHADOW=[["lilás","#C9A0F5"],["azul","#8EC9FF"],["rosa","#FFA6D2"],["dourado","#F5D27A"],["verde","#9EE3B5"]];
+const SL_FACEP=[["borboleta","🦋"],["estrela","⭐"],["coração","❤️"],["gatinho","🐱"],["arco-íris","🌈"],["flor","🌸"]];
+const SL_ROUPA=[["rosa","#FF8DC7"],["lilás","#B98CF5"],["azul","#6FB7FF"],["menta","#7FE0C0"],["amarelo","#FFD54F"],["vermelho","#EF5350"],["branco","#FFFFFF"],["preto","#3A3A44"]];
+const SL_ACC={brinco:["💎","Brinco"],colar:["📿","Colar"],tiara:["👑","Tiara"],laco:["🎀","Laço"],oculos:["🕶️","Óculos"],chapeu:["👒","Chapéu"],bolsa:["👜","Bolsa"]};
+const SL_ST={lavar:["🚿","Lavar"],cortar:["✂️","Cortar"],pintar:["🎨","Pintar"],pentear:["💨","Penteado"],peruca:["👱","Peruca"],maquiagem:["💄","Maquiagem"],unhas:["💅","Unhas"],provador:["👗","Provador"]};
+const SL_AREAS={ing:["🇺🇸","Inglês"],mat:["🔢","Matemática"],por:["📝","Português"],rel:["📖","Ensino Religioso"],log:["🧩","Raciocínio Lógico"]};
+const SL_NAMES=[["Ana","f"],["Bia","f"],["Clara","f"],["Duda","f"],["Gabi","f"],["Helena","f"],["Isa","f"],["Júlia","f"],["Lara","f"],["Malu","f"],["Nina","f"],["Sofia","f"],["Vovó Rosa","v"],["Tia Lu","f"],["Mamãe Carla","f"],["Lucas","m"],["Pedro","m"],["Theo","m"]];
+const SL_SKIN=[["#FFE3CC","#E9B08A"],["#F5C9A0","#D99A6A"],["#D9A273","#B07444"],["#A86E45","#7A4A28"],["#7A4A2C","#4E2C18"]];
+const SLR=Object.assign({},cacheGet("salao")||{}); const saveSLR=()=>cacheSet("salao",SLR);
+const slRec=pid=>SLR[pid]||(SLR[pid]={nome:`Salão d${/a$/i.test(pers(pid)?.nome||"")?"a":"o"} ${pers(pid)?.nome||"Bela"}`,cor:"rosa",areas:Object.keys(SL_AREAS),moedas:0,gemas:0,atend:0,acertos:0,book:[]});
+const SL_DECOR={rosa:["#FFE6F2","#FFC6DF"],lilas:["#EFE3FF","#D6C2FF"],menta:["#E0FBF1","#B7EEDB"],dourado:["#FFF4D6","#FFE3A3"],azul:["#E3F1FF","#C1E0FF"]};
+/* --------- cliente --------- */
+function slNewClient(){ const fam=Math.random()<.25?pick(S.personagens):null; let nome,g;
+  if(fam){ nome=capF(apelido(fam)); g=/^(Tio|Vovô|Primo|Papai)/.test(nome)||["Douglas","Antônio","Yann","Victor","Juninho","Benicio","Luan","Gael"].includes(fam.nome)?"m":(fam.grupo==="Avós e avôs"?"v":"f"); } else { [nome,g]=pick(SL_NAMES); }
+  const tex=pick(["liso","ondulado","cacheado","crespo"]), hc=g==="v"?"grisalho":pick(["castanho","preto","loiro","ruivo","castanho","preto"]);
+  const c={nome,g,foto:fam&&fotoDe(fam)?fotoDe(fam):null,skin:rnd(0,4),hair:{len:g==="m"?"curto":g==="v"?"medio":pick(["medio","longo","longo"]),tex,color:SL_HC[hc],style:"solto",bangs:false,wig:null,mechas:null,dirty:true},
+    lips:null,shadow:null,blush:false,glitter:false,facep:null,roupa:pick(SL_ROUPA)[1],acc:[],nails:null};
+  const reqPool=[()=>{ const [n,v]=pick(SL_PAINT.filter(p=>p[1]!=="#2A1A12")); return {k:"cor",v,txt:`cabelo ${n}`,e:"🎨"}; },()=>{ const [n,v]=pick(SL_NAIL); return {k:"unha",v,txt:`unhas ${n}`,e:"💅"}; },()=>{ const s=pick(g==="m"?["solto","black"]:["rabo","tranca","coque","chiquinhas"]); return {k:"pente",v:s,txt:SL_STYLE[s].toLowerCase(),e:"💇"}; },
+    ()=>{ const [n,v]=pick(SL_FACEP); return {k:"facep",v,txt:`pintura de ${n} no rosto`,e:v}; },()=>{ const [n,v]=pick(SL_LIPS); return {k:"batom",v,txt:`batom ${n}`,e:"💄"}; },()=>{ const k=pick(Object.keys(SL_ACC)); return {k:"acc",v:k,txt:SL_ACC[k][1].toLowerCase(),e:SL_ACC[k][0]}; },
+    ()=>({k:"peruca",txt:"uma peruca divertida",e:"👱"}),()=>({k:"curto",txt:"cabelo curtinho",e:"✂️"}),()=>{ const [n,v]=pick(SL_ROUPA); return {k:"roupa",v,txt:`roupa da cor ${n}`,e:"👗"}; }];
+  let reqs=[]; const surpresa=Math.random()<.15;
+  if(!surpresa){ const n=lvN(2,3,4), seen=new Set(); let t=0; while(reqs.length<n&&t++<40){ const r=pick(reqPool)(); if(g==="m"&&["batom","unha","peruca"].includes(r.k)) continue; if(seen.has(r.k)) continue; if(r.k==="curto"&&reqs.some(x=>x.k==="pente")) continue; if(r.k==="pente"&&reqs.some(x=>x.k==="curto")) continue; seen.add(r.k); reqs.push(r); } }
+  const fala=surpresa?"Quero uma surpresa! Me deixa bem bonit"+(g==="m"?"o":"a")+"! 🎁":`Quero ${reqs.map(r=>r.txt).join(", ").replace(/, ([^,]*)$/," e $1")}!`;
+  return {c,reqs,surpresa,fala,fam:!!fam}; }
+function slReqOk(c,r){ const H=c.hair; switch(r.k){ case "cor": return !H.wig&&H.color===r.v; case "unha": return c.nails&&c.nails.c===r.v&&c.nails.n>=5; case "pente": return !H.wig&&H.style===r.v; case "facep": return c.facep===r.v; case "batom": return c.lips===r.v; case "acc": return c.acc.includes(r.v); case "peruca": return !!H.wig; case "curto": return !H.wig&&H.len==="curto"; case "roupa": return c.roupa===r.v; } return false; }
+/* --------- desenho (3D) --------- */
+function slHairFill(id,color,mechas){ if(color==="arco") return [`url(#${id}arc)`,`<linearGradient id="${id}arc" x1="0" y1="0" x2="0" y2="1">${["#FF5A7A","#FFA24A","#FFE14A","#5FD38D","#4FA9F0","#9B6BFF"].map((c,i)=>`<stop offset="${i/5}" stop-color="${c}"/>`).join("")}</linearGradient>`];
+  if(mechas) return [`url(#${id}mec)`,`<pattern id="${id}mec" width="26" height="40" patternUnits="userSpaceOnUse" patternTransform="rotate(12)"><rect width="26" height="40" fill="${color}"/><rect x="16" width="7" height="40" fill="${mechas}"/></pattern>`];
+  return [`url(#${id}hg)`,`<radialGradient id="${id}hg" cx=".38" cy=".22" r=".9"><stop offset="0" stop-color="#fff" stop-opacity=".0"/><stop offset="0" stop-color="${color}"/><stop offset=".75" stop-color="${color}"/><stop offset="1" stop-color="#000" stop-opacity=".45"/></radialGradient>`]; }
+function slClientSVG(c,opt={}){ const id="s"+Math.random().toString(36).slice(2,7), [s1,s2]=SL_SKIN[c.skin], H=c.hair, W=H.wig?SL_WIGS[H.wig]:null;
+  const hcol=W?W[1]:H.color, len=W?W[2]:H.len, tex=W?W[3]:H.tex, style=W?"solto":H.style, [hf,hdef]=slHairFill(id,hcol,W?null:H.mechas);
+  let d=`<defs><radialGradient id="${id}s" cx=".4" cy=".3" r=".8"><stop offset="0" stop-color="${s1}"/><stop offset="1" stop-color="${s2}"/></radialGradient>${hdef}<linearGradient id="${id}r" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".5"/><stop offset=".4" stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".2"/></linearGradient><filter id="${id}f"><feDropShadow dx="0" dy="6" stdDeviation="5" flood-opacity=".25"/></filter><radialGradient id="${id}gl" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#fff" stop-opacity=".95"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient></defs>`;
+  const Ly={curto:150,medio:205,longo:262}[len];
+  let back="", front="";
+  if(style==="black"||(tex==="crespo"&&style==="solto")) back+=`<circle cx="120" cy="${len==="curto"?96:100}" r="${len==="curto"?78:96}" fill="${hf}"/>`;
+  else if(style==="solto"){ if(tex==="cacheado"||tex==="ondulado"){ for(let y=70;y<=Ly-10;y+=24) for(const x of [48,192]) back+=`<circle cx="${x+(y%48?6:-6)*(x<120?1:-1)}" cy="${y}" r="${tex==="cacheado"?24:20}" fill="${hf}"/>`; back+=`<path d="M48 80 Q120 10 192 80 L192 ${Ly-20} Q120 ${Ly+6} 48 ${Ly-20} Z" fill="${hf}"/>`; }
+    else back+=`<path d="M50 90 Q120 4 190 90 L196 ${Ly} Q120 ${Ly+14} 44 ${Ly} Z" fill="${hf}"/>`; }
+  else if(style==="rabo") back+=`<path d="M160 70 Q218 90 196 ${Math.max(170,Ly)} Q186 ${Math.max(150,Ly-30)} 176 110 Z" fill="${hf}"/><circle cx="168" cy="72" r="9" fill="#FF6FB5"/>`;
+  else if(style==="tranca"){ for(let i=0;i<6;i++) back+=`<ellipse cx="${178+(i%2?6:-6)}" cy="${110+i*22}" rx="15" ry="13" fill="${hf}"/>`; back+=`<circle cx="178" cy="242" r="7" fill="#FF6FB5"/>`; }
+  else if(style==="coque") back+=`<circle cx="120" cy="26" r="30" fill="${hf}"/><rect x="100" y="46" width="40" height="7" rx="3.5" fill="#FF6FB5"/>`;
+  else if(style==="chiquinhas") back+=`<circle cx="44" cy="70" r="28" fill="${hf}"/><circle cx="196" cy="70" r="28" fill="${hf}"/><circle cx="60" cy="80" r="7" fill="#FF6FB5"/><circle cx="180" cy="80" r="7" fill="#FF6FB5"/>`;
+  front=`<path d="M58 98 Q60 26 120 24 Q180 26 182 98 Q166 64 140 60 Q${H.bangs&&!W?"120 96 100 62":"128 70 112 62"} Q82 62 58 98 Z" fill="${hf}"/>`;
+  if(H.bangs&&!W) front+=`<path d="M70 70 Q120 40 170 70 L166 96 Q150 82 138 92 Q122 80 108 92 Q92 80 74 96 Z" fill="${hf}"/>`;
+  const outfit=`<path d="M30 300 Q34 236 120 226 Q206 236 210 300 Z" fill="${c.roupa}"/><path d="M30 300 Q34 236 120 226 Q206 236 210 300 Z" fill="url(#${id}r)"/>`;
+  let g=`${back}${outfit}<rect x="104" y="168" width="32" height="44" rx="12" fill="url(#${id}s)"/>`;
+  if(c.acc.includes("colar")) g+=`<path d="M92 222 Q120 250 148 222" stroke="#F5D27A" stroke-width="4" fill="none"/><circle cx="120" cy="244" r="7" fill="#FF6FB5" stroke="#fff" stroke-width="2"/>`;
+  if(c.acc.includes("bolsa")) g+=`<text x="200" y="290" font-size="40" text-anchor="middle">👜</text>`;
+  g+=`<ellipse cx="62" cy="112" rx="11" ry="15" fill="url(#${id}s)"/><ellipse cx="178" cy="112" rx="11" ry="15" fill="url(#${id}s)"/><ellipse cx="120" cy="108" rx="60" ry="68" fill="url(#${id}s)"/>`;
+  if(c.acc.includes("brinco")) g+=`<circle cx="60" cy="130" r="5" fill="#9EE3FF" stroke="#fff" stroke-width="2"/><circle cx="180" cy="130" r="5" fill="#9EE3FF" stroke="#fff" stroke-width="2"/>`;
+  const eye=x=>`${c.shadow?`<ellipse cx="${x}" cy="102" rx="16" ry="12" fill="${c.shadow}" opacity=".7"/>`:""}<ellipse cx="${x}" cy="110" rx="12" ry="14" fill="#fff"/><circle cx="${x}" cy="112" r="8.5" fill="#5A3A22"/><circle cx="${x}" cy="112" r="4.5" fill="#111"/><circle cx="${x+3}" cy="108" r="3" fill="#fff"/><path d="M${x-12} 98 Q${x} 92 ${x+12} 98" stroke="#3B2314" stroke-width="2.4" fill="none" stroke-linecap="round"/>`;
+  g+=eye(98)+eye(142);
+  g+=`<ellipse cx="80" cy="134" rx="10" ry="6" fill="#FF8FA3" opacity="${c.blush?.75:.35}"/><ellipse cx="160" cy="134" rx="10" ry="6" fill="#FF8FA3" opacity="${c.blush?.75:.35}"/><ellipse cx="120" cy="128" rx="4" ry="3" fill="${s2}" opacity=".7"/>`;
+  g+=c.lips?`<path d="M104 146 Q120 140 136 146 Q120 162 104 146 Z" fill="${c.lips}"/><path d="M110 147 Q120 150 130 147" stroke="#fff" stroke-width="1.6" opacity=".6" fill="none"/>`:`<path d="M104 146 Q120 160 136 146" stroke="#8E2A2A" stroke-width="3.6" fill="none" stroke-linecap="round"/>`;
+  if(c.facep) g+=`<text x="${c.facep==="🌈"?120:154}" y="${c.facep==="🌈"?82:140}" font-size="${c.facep==="🌈"?22:20}" text-anchor="middle" dominant-baseline="middle" opacity=".9">${c.facep}</text>`;
+  if(c.glitter) g+=[[86,124],[152,122],[120,86],[100,140],[140,136]].map(([x,y])=>`<circle cx="${x}" cy="${y}" r="2" fill="#FFF7B0"/>`).join("");
+  g+=front;
+  if(H.dirty&&!W&&opt.dirty!==false) g+=``;
+  if(opt.foam) g+=[[80,56],[110,40],[146,46],[170,70],[66,80],[132,34]].map(([x,y])=>`<circle cx="${x}" cy="${y}" r="13" fill="#fff" opacity=".9"/>`).join("");
+  if(c.acc.includes("tiara")) g+=`<text x="120" y="38" font-size="34" text-anchor="middle">👑</text>`;
+  if(c.acc.includes("laco")) g+=`<text x="166" y="52" font-size="32" text-anchor="middle">🎀</text>`;
+  if(c.acc.includes("chapeu")) g+=`<text x="120" y="40" font-size="70" text-anchor="middle">👒</text>`;
+  if(c.acc.includes("oculos")) g+=`<text x="120" y="114" font-size="62" text-anchor="middle" dominant-baseline="middle">🕶️</text>`;
+  return `<svg class="slcli ${opt.cls||""}" viewBox="0 -10 240 310" role="img" aria-label="${esc(c.nome)}">${d}<g filter="url(#${id}f)">${g}</g></svg>`; }
+function slHandSVG(n,opt={}){ const nl=[[70,64,17],[104,40,18],[138,36,18],[170,52,16],[38,140,16]], col=n&&n.c, pat=n&&n.pat, done=(n&&n.done)||[];
+  let g=`<defs><radialGradient id="hnd" cx=".4" cy=".3" r=".9"><stop offset="0" stop-color="#FFE0C8"/><stop offset="1" stop-color="#E0A678"/></radialGradient><filter id="hndf"><feDropShadow dx="0" dy="5" stdDeviation="4" flood-opacity=".25"/></filter></defs><g filter="url(#hndf)">`;
+  g+=`<path d="M58 250 L56 170 Q40 150 30 130 Q24 112 40 116 Q56 122 66 146 L64 80 Q62 52 72 50 Q84 50 84 80 L86 120 L90 50 Q92 24 104 26 Q118 28 116 52 L116 118 L124 46 Q126 20 140 22 Q152 24 150 50 L144 122 L156 66 Q160 40 172 42 Q184 46 180 74 L168 160 Q166 200 150 250 Z" fill="url(#hnd)"/>`;
+  nl.forEach(([x,y,r],i)=>{ const on=done.includes(i); const fill=on?(col||"#FFF"):"#FFF1E6"; g+=`<ellipse class="slnail" data-act="${opt.act?"slnail":""}" data-i="${i}" cx="${x}" cy="${y}" rx="${r*.62}" ry="${r*.8}" fill="${fill}" stroke="${on?"rgba(0,0,0,.15)":"#F0C9AE"}" stroke-width="2"/>`;
+    if(on&&pat==="glitter") g+=`<circle cx="${x-3}" cy="${y-3}" r="2" fill="#FFF7B0"/><circle cx="${x+3}" cy="${y+4}" r="1.6" fill="#fff"/>`;
+    if(on&&pat==="franc") g+=`<path d="M${x-r*.6} ${y-r*.45} Q${x} ${y-r*.95} ${x+r*.6} ${y-r*.45}" stroke="#fff" stroke-width="5" fill="none"/>`;
+    if(on&&pat==="bolinhas") g+=`<circle cx="${x}" cy="${y-4}" r="2.4" fill="#fff"/><circle cx="${x-4}" cy="${y+5}" r="2.2" fill="#fff"/><circle cx="${x+4}" cy="${y+5}" r="2.2" fill="#fff"/>`;
+    if(on) g+=`<ellipse cx="${x-3}" cy="${y-5}" rx="2.4" ry="4.5" fill="#fff" opacity=".55"/>`; });
+  return `<svg class="slhand ${opt.cls||""}" viewBox="0 0 210 260">${g}</g></svg>`; }
+/* --------- perguntas --------- */
+const SL_EN=[["cabelo","hair","💇"],["unha","nail","💅"],["batom","lipstick","💄"],["espelho","mirror","🪞"],["tesoura","scissors","✂️"],["pente","comb","🪮"],["vestido","dress","👗"],["rosa","pink","🩷"],["azul","blue","💙"],["roxo","purple","💜"],["verde","green","💚"],["amarelo","yellow","💛"],["vermelho","red","❤️"],["olhos","eyes","👀"],["boca","mouth","👄"],["mão","hand","✋"],["chapéu","hat","👒"],["óculos","glasses","👓"],["sapato","shoe","👠"],["bonita","beautiful","✨"]];
+const SL_PT=["batom","cabelo","escova","espelho","pente","tesoura","unha","laço","colar","perfume","tiara","brinco","toalha","secador","bolsa","vestido"];
+function slAsk(areas){ const a=pick(areas&&areas.length?areas:Object.keys(SL_AREAS));
+  if(a==="ing"){ if(Math.random()<.5){ const ts=S.temas.filter(t=>palavras(t).length>=4); if(ts.length){ const ws=palavras(pick(ts)), w=pick(ws), o=shuffle(ws.filter(x=>x.en!==w.en)).slice(0,lvN(1,2,3)); return {area:"🇺🇸 Inglês",t:`Como se diz “${w.pt}” em inglês?`,ill:w.foto?"":w.i,foto:w.foto||"",opts:shuffle([w,...o]).map(x=>({x:x.en,ok:x.en===w.en})),why:`“${w.pt}” em inglês é “${w.en}”.`,en:w.en}; } }
+    const w=pick(SL_EN), o=shuffle(SL_EN.filter(x=>x[1]!==w[1])).slice(0,lvN(1,2,3)); return {area:"🇺🇸 Inglês",t:`Como se diz “${w[0]}” em inglês?`,ill:w[2],opts:shuffle([w,...o]).map(x=>({x:x[1],ok:x[1]===w[1]})),why:`“${w[0]}” em inglês é “${w[1]}”.`,en:w[1]}; }
+  if(a==="mat"){ const ty=rnd(0,M.nivel==="ini"?1:2); let t,ans,why;
+    if(ty===0){ const p=rnd(lvN(2,5,8),lvN(9,20,45)), pg=lvN(10,p<=20?20:50,p<=50?50:100); t=`O corte custa R$ ${p}. A cliente pagou com R$ ${pg}. Qual é o troco?`; ans=pg-p; why=`${pg} − ${p} = ${ans}. O troco é R$ ${ans}.`; }
+    else if(ty===1){ const x=rnd(1,5), y=rnd(1,5); t=`Pintei ${x} unhas de uma mão e ${y} da outra. Quantas unhas pintei?`; ans=x+y; why=`${x} + ${y} = ${ans}.`; }
+    else { const n=rnd(2,lvN(3,5,9)), p=rnd(2,lvN(5,9,12)); t=`${n} clientes pagaram R$ ${p} cada uma. Quanto o salão ganhou?`; ans=n*p; why=`${n} × ${p} = ${ans}. O salão ganhou R$ ${ans}.`; }
+    const oth=[...new Set(genOpts(ans).filter(v=>v!==ans&&v>=0))]; while(oth.length<3) oth.push(ans+oth.length+1); return {area:"🔢 Matemática",t,ill:"🪙",opts:shuffle([ans,...shuffle(oth).slice(0,lvN(2,2,3))]).map(v=>({x:String(v),ok:v===ans})),why}; }
+  if(a==="por"){ const w=pick(SL_PT);
+    if(Math.random()<.5){ const L=w[0].toUpperCase(), o=shuffle(SL_PT.filter(x=>x[0]!==w[0])).slice(0,lvN(1,2,3)); return {area:"📝 Português",t:`Qual destas palavras começa com a letra ${L}?`,ill:"🔤",opts:shuffle([w,...o]).map(x=>({x,ok:x===w})),why:`“${w}” começa com ${L}.`}; }
+    const i=rnd(1,w.length-2), L=w[i], vog="aeiou".includes(L)?"aeiou":"bcdfglmnprst", o=shuffle(vog.split("").filter(x=>x!==L)).slice(0,lvN(1,2,3)); return {area:"📝 Português",t:`Qual letra falta? ${(w.slice(0,i)+"_"+w.slice(i+1)).toUpperCase()}`,ill:"✏️",opts:shuffle([L,...o]).map(x=>({x:x.toUpperCase(),ok:x===L})),why:`A palavra é ${w.toUpperCase()}.`}; }
+  if(a==="log"){ const em=shuffle(["💅","💄","🎀","👑","💇","🪮","🌸","💎"]), u=lvN(em.slice(0,2),pick([em.slice(0,3),[em[0],em[0],em[1]]]),pick([em.slice(0,4),[em[0],em[1],em[1],em[2]]])), len=u.length*2+(M.nivel==="ini"?0:1), seq=Array.from({length:len},(_,i)=>u[i%u.length]), ans=u[len%u.length];
+    return {area:"🧩 Raciocínio",t:`Qual vem depois? ${seq.join(" ")} ❓`,ill:"🧩",opts:shuffle([ans,...shuffle(em.filter(x=>x!==ans)).slice(0,2)]).map(x=>({x,ok:x===ans})),why:`O grupinho ${u.join(" ")} se repete.`}; }
+  if(Math.random()<.6&&typeof QZ!=="undefined"){ const q=qzObj(pick(QZ)); return {...q,area:"📖 Bíblia"}; }
+  const q=ajNextQ({ids:[V.player],pool:[],manual:null,step:0}); if(q.kind==="bin") return {area:"✝️ Atitudes",t:q.t+" Essa atitude é boa ou ruim?",ill:"💛",opts:[{x:"👍 Atitude boa",ok:q.good},{x:"👎 Atitude ruim",ok:!q.good}],why:q.why,ref:q.ref}; return {...q,area:"✝️ Atitudes",ill:"💛"}; }
+/* --------- telas --------- */
+R.slHome = () => { const r=slRec(V.player), [d1,d2]=SL_DECOR[r.cor]||SL_DECOR.rosa, all=Object.keys(SL_AREAS).every(a=>r.areas.includes(a));
+  const demo={nome:"",g:"f",skin:2,hair:{len:"longo",tex:"cacheado",color:"#9B5CF0",style:"solto",bangs:false,wig:null,mechas:"#FF6FB5"},lips:"#FF6FA8",shadow:"#C9A0F5",blush:true,glitter:true,facep:"⭐",roupa:"#7FE0C0",acc:["brinco","tiara"],nails:null};
+  return `<div class="wrap slstage" style="--d1:${d1};--d2:${d2}"><div class="slsign"><span>✨</span>${esc(r.nome)}<span>✨</span></div>
+    <div class="slhero"><div class="slherocli">${slClientSVG(demo)}</div><div class="lbubble">Bem-vinda ao seu salão! 💇‍♀️ Corte, pinte, penteie, maquie e faça as unhas das clientes. A cada 3 serviços, uma perguntinha valendo 💎!</div></div>
+    <h1 class="sltitle">Meu Salão de Beleza</h1><div class="slstats"><span>👩 ${r.atend} clientes</span><span>🪙 ${r.moedas}</span><span>💎 ${r.gemas}</span></div>
+    <div class="slbox"><label class="cbfield">Nome do salão<input id="slNome" maxlength="28" value="${esc(r.nome)}"></label>
+      <h4>Cor do salão</h4><div class="cbrow">${Object.entries(SL_DECOR).map(([k,[a,b]])=>`<button class="cbsw ${r.cor===k?"on":""}" style="--c:${a};--c2:${b}" data-act="slcor" data-v="${k}" aria-label="${k}"></button>`).join("")}</div>
+      <h4>Perguntas de quais áreas?</h4><div class="cbrow"><button class="cbopt ${all?"on":""}" data-act="slarea" data-v="all">🌟 Todas</button>${Object.entries(SL_AREAS).map(([k,[e,n]])=>`<button class="cbopt ${!all&&r.areas.includes(k)?"on":""}" data-act="slarea" data-v="${k}">${e} ${n}</button>`).join("")}</div>
+      <button class="jelly j-pink wide" data-act="slgo">💖 Abrir o salão</button><button class="jelly j-white wide" data-act="nav" data-to="slBook">📸 Book do Salão (${r.book.length})</button></div></div>`; };
+function slStart(){ const r=slRec(V.player), cl=slNewClient(); V.game={type:"sl",...cl,before:JSON.parse(JSON.stringify(cl.c)),st:"lavar",ss:{},acts:0,since:0,asked:0,correct:0,wrong:0,done:{},q:null,fim:null,won:false,areas:r.areas}; slInitSt(); }
+function slInitSt(){ const g=V.game, s=g.st; g.ss={phase:0,msg:""};
+  if(s==="lavar") g.ss.pts=Array.from({length:6},()=>[rnd(26,74),rnd(8,34)]), g.ss.hit=0, g.ss.p=0;
+  if(s==="cortar") g.ss.len=g.c.hair.len, g.ss.bangs=g.c.hair.bangs, g.ss.pts=Array.from({length:3},(_,i)=>[30+i*20,rnd(34,50)]), g.ss.hit=0;
+  if(s==="pintar") g.ss.col=null, g.ss.mec=false, g.ss.d=0;
+  if(s==="pentear") g.ss.style=g.c.hair.style, g.ss.p=0;
+  if(s==="unhas") g.ss.col=(g.c.nails&&g.c.nails.c)||SL_NAIL[0][1], g.ss.pat="lisa", g.ss.done=[], g.ss.p=0; }
+function slAct(label){ const g=V.game; g.acts++; g.since++; g.done[g.st]=(g.done[g.st]||0)+1; sfx("ok"); confetti(14); speak(pick(["Ficou lindo!","Que maravilha!","Arrasou!","Perfeito!"]),"pt"); toast("✨ "+label);
+  if(g.since>=3){ g.since=0; g.q={q:slAsk(g.areas),res:null}; setTimeout(()=>{ if(V.game===g&&g.q) speak(g.q.q.t,"pt"); },500); } render(true); }
+R.sl = () => { const g=V.game; if(!g||g.type!=="sl") return `<div class="wrap slstage"><div class="empty">Toque em Abrir o salão.</div></div>`; const r=slRec(V.player), [d1,d2]=SL_DECOR[r.cor]||SL_DECOR.rosa, c=g.c, s=g.st, ss=g.ss;
+  const reqHTML=g.surpresa?`<span class="slreq">🎁 Surpresa!</span>`:g.reqs.map(q=>`<span class="slreq ${slReqOk(c,q)?"ok":""}">${slReqOk(c,q)?"✅":q.e} ${esc(q.txt)}</span>`).join("");
+  let over="", panel="";
+  if(s==="lavar"){ if(ss.phase===0){ over=ss.pts.map((p,i)=>i<ss.hit?"":`<button class="sltgt foam" style="left:${p[0]}%;top:${p[1]}%" data-act="sltgt">🫧</button>`).join(""); panel=`<p class="slq">Esfregue o xampu: toque nas espumas (${ss.hit}/6)</p>`; }
+    else panel=`<p class="slq">Segure o chuveirinho para enxaguar</p><div class="cbbar"><u style="width:${ss.p}%"></u></div><button class="jelly j-blue wide slhold" data-slhold="1">🚿 Segure aqui</button>`; }
+  if(s==="cortar"){ if(ss.phase===0) panel=`<p class="slq">Qual comprimento?</p><div class="cbrow">${Object.entries(SL_LEN).map(([k,n])=>`<button class="cbopt ${ss.len===k?"on":""}" data-act="sllen" data-v="${k}">${n}</button>`).join("")}<button class="cbopt ${ss.bangs?"on":""}" data-act="slbangs">Franjinha</button></div><button class="jelly j-pink wide" data-act="slcut">✂️ Cortar</button>`;
+    else { over=ss.pts.map((p,i)=>i<ss.hit?"":`<button class="sltgt" style="left:${p[0]}%;top:${p[1]}%" data-act="sltgt">✂️</button>`).join(""); panel=`<p class="slq">Toque nas tesouras para cortar (${ss.hit}/3)</p>`; } }
+  if(s==="pintar"){ if(ss.phase===0) panel=`<p class="slq">Escolha a cor da tinta</p><div class="cbrow">${SL_PAINT.map(([n,v])=>`<button class="slcolor ${ss.col===v?"on":""}" style="background:${v==="arco"?"linear-gradient(#FF5A7A,#FFE14A,#5FD38D,#4FA9F0,#9B6BFF)":v}" data-act="slpcol" data-v="${v}" title="${n}" aria-label="${n}"></button>`).join("")}</div><label class="check"><input type="checkbox" id="slMec" ${ss.mec?"checked":""}> Só mechas (mantém a cor natural)</label><button class="jelly j-pink wide" data-act="slpaint" ${ss.col?"":"disabled"}>🖌️ Começar a pintar</button>`;
+    else panel=`<p class="slq">Passe o pincel no cabelo: arraste o dedo na cliente <b class="cbprog">${Math.min(100,Math.round(ss.d/350*100))}%</b></p>`; }
+  if(s==="pentear"){ if(ss.phase===0) panel=`<p class="slq">Escolha o penteado</p><div class="cbrow">${Object.entries(SL_STYLE).map(([k,n])=>`<button class="cbopt ${ss.style===k?"on":""}" data-act="slsty" data-v="${k}">${n}</button>`).join("")}</div><button class="jelly j-pink wide" data-act="slstyok">💨 Secar e pentear</button>`;
+    else panel=`<p class="slq">Segure o secador</p><div class="cbbar"><u style="width:${ss.p}%"></u></div><button class="jelly j-blue wide slhold" data-slhold="1">💨 Segure aqui</button>`; }
+  if(s==="peruca") panel=`<p class="slq">Escolha uma peruca</p><div class="slwigs">${Object.entries(SL_WIGS).map(([k,[n,col]])=>`<button class="slwig ${c.hair.wig===k?"on":""}" data-act="slwig" data-v="${k}"><span style="background:${col==="arco"?"linear-gradient(#FF5A7A,#FFE14A,#5FD38D,#4FA9F0,#9B6BFF)":col}"></span><small>${n}</small></button>`).join("")}</div>${c.hair.wig?`<button class="jelly j-white sm" data-act="slwigoff">Tirar peruca</button>`:""}`;
+  if(s==="maquiagem") panel=`${c.g==="m"?"":`<h4>Sombra</h4><div class="cbrow">${SL_SHADOW.map(([n,v])=>`<button class="slcolor ${c.shadow===v?"on":""}" style="background:${v}" data-act="slmk" data-f="shadow" data-v="${v}" title="${n}" aria-label="Sombra ${n}"></button>`).join("")}</div><h4>Batom</h4><div class="cbrow">${SL_LIPS.map(([n,v])=>`<button class="slcolor ${c.lips===v?"on":""}" style="background:${v}" data-act="slmk" data-f="lips" data-v="${v}" title="${n}" aria-label="Batom ${n}"></button>`).join("")}</div>`}
+    <h4>Pintura no rosto</h4><div class="cbrow">${SL_FACEP.map(([n,v])=>`<button class="cbopt ${c.facep===v?"on":""}" data-act="slmk" data-f="facep" data-v="${v}">${v} ${n}</button>`).join("")}</div>
+    <div class="cbrow" style="margin-top:8px"><button class="cbopt ${c.blush?"on":""}" data-act="slmkt" data-f="blush">🌸 Blush</button><button class="cbopt ${c.glitter?"on":""}" data-act="slmkt" data-f="glitter">✨ Glitter</button></div><button class="jelly j-pink wide" data-act="slmkok">💄 Pronto, maquiagem!</button>`;
+  if(s==="unhas") panel=`<p class="slq">Escolha a cor e toque em cada unha (${ss.done.length}/5)</p><div class="cbrow">${SL_NAIL.map(([n,v])=>`<button class="slcolor ${ss.col===v?"on":""}" style="background:${v}" data-act="slncol" data-v="${v}" title="${n}" aria-label="Esmalte ${n}"></button>`).join("")}</div><div class="cbrow" style="margin-top:6px">${SL_NPAT.map(([k,n])=>`<button class="cbopt ${ss.pat===k?"on":""}" data-act="slnpat" data-v="${k}">${n}</button>`).join("")}</div>${ss.done.length>=5?`<div class="cbbar"><u style="width:${ss.p}%"></u></div><button class="jelly j-blue wide slhold" data-slhold="1">🌬️ Segure para secar</button>`:""}`;
+  if(s==="provador") panel=`<h4>Roupa</h4><div class="cbrow">${SL_ROUPA.map(([n,v])=>`<button class="slcolor ${c.roupa===v?"on":""}" style="background:${v}" data-act="slroupa" data-v="${v}" title="${n}" aria-label="Roupa ${n}"></button>`).join("")}</div><h4>Acessórios</h4><div class="cbrow">${Object.entries(SL_ACC).map(([k,[e,n]])=>`<button class="cbopt ${c.acc.includes(k)?"on":""}" data-act="slacc" data-v="${k}">${e} ${n}</button>`).join("")}</div><button class="jelly j-pink wide" data-act="slprovok">👗 Pronto, provador!</button>`;
+  const main=s==="unhas"?`<div class="slhandwrap">${slHandSVG({c:ss.col,pat:ss.pat,done:ss.done},{act:true})}</div>`:`${slClientSVG(c,{foam:s==="lavar"&&ss.phase===0&&ss.hit<6})}`;
+  const canEnd=g.acts>=2;
+  let modal="";
+  if(g.q){ const q=g.q.q, rs=g.q.res; modal=`<div class="qmodal"><div class="panel qmbox slqm"><div class="row" style="justify-content:space-between"><span class="qmarea">${esc(q.area)}</span><span class="ex">Pergunta do salão 💎</span></div>${q.foto?`<div class="sbqpic"><img src="${q.foto}" alt=""></div>`:q.ill?`<div class="sbqpic">${esc(q.ill)}</div>`:""}
+    <p class="ajq">${esc(q.t)} <button class="ic" style="width:36px;height:36px;font-size:1rem" data-act="slqread" aria-label="Ouvir">🔊</button></p>${q.opts.map((o,k)=>`<button class="ajopt ${rs?(o.ok?"qjok":rs.k===k?"qjno":""):""}" data-act="slqans" data-k="${k}" ${rs?"disabled":""}>${esc(o.x)}</button>`).join("")}
+    ${rs?`<div class="ajfb ${rs.ok?"ok":"no"}"><b>${rs.ok?"Acertou! +💎 2":"Quase!"}</b> ${esc(q.why||"")}${q.ref?` <span class="ajref">📖 ${esc(q.ref)}</span>`:""}</div><button class="jelly j-green wide" data-act="slqok">Continuar no salão 💇‍♀️</button>`:""}</div></div>`; }
+  if(g.fim){ const f=g.fim; modal=`<div class="qmodal"><div class="panel qmbox mq slend"><h2>🪞 Olha só, ${esc(c.nome)}!</h2><div class="slba"><div><small>Antes</small>${slClientSVG(g.before)}</div><div><small>Depois</small>${slClientSVG(c,{cls:"shine"})}</div></div>${c.nails?`<div class="slhandmini">${slHandSVG({...c.nails,done:[0,1,2,3,4]})}</div>`:""}
+    <div class="slstars">${"⭐".repeat(f.stars)}${"☆".repeat(5-f.stars)}</div><p class="lead">“${esc(f.fala)}”</p><p class="slpay">🪙 +${f.moedas}${f.gemas?` · 💎 +${f.gemas}`:""} · perguntas: ${g.correct}/${g.asked}</p>
+    <div class="row" style="justify-content:center"><button class="jelly j-yellow sm" data-act="slbook" ${f.saved?"disabled":""}>${f.saved?"✅ No book":"📸 Guardar no book"}</button><button class="jelly j-pink sm" data-act="slnext">▶ Próxima cliente</button></div></div></div>`; }
+  return `<div class="wrap slstage" style="--d1:${d1};--d2:${d2}"><div class="slsign sm"><span>✨</span>${esc(r.nome)}<span>✨</span></div>
+    <div class="slorder"><div class="slorderav">${g.c.foto?`<img src="${g.c.foto}" alt="">`:"💁"}</div><div><b>${esc(c.nome)}</b> pediu:<div class="slreqs">${reqHTML}</div></div><div class="slcount"><small>serviços</small><b>${g.acts}</b><small>${3-g.since} até a pergunta</small></div></div>
+    <div class="slchair"><div class="slmirror"></div><div class="slarea" id="slArea" data-st="${s}">${main}${over}</div></div>
+    <div class="slstations">${Object.entries(SL_ST).map(([k,[e,n]])=>`<button class="slstbtn ${s===k?"on":""} ${g.done[k]?"done":""}" data-act="slst" data-v="${k}"><span>${e}</span>${n}${g.done[k]?"<i>✓</i>":""}</button>`).join("")}</div>
+    <div class="slpanel">${panel}${ss.msg?`<div class="ajfb no">${esc(ss.msg)}</div>`:""}</div>
+    <button class="jelly ${canEnd?"j-yellow":"j-gray"} wide" data-act="slfim" ${canEnd?"":"disabled"}>🪞 Mostrar no espelho ${canEnd?"":"(faça 2 serviços)"}</button></div>${modal}`; };
+R.slBook = () => { const r=slRec(V.player); return `<div class="wrap slstage" style="--d1:${(SL_DECOR[r.cor]||SL_DECOR.rosa)[0]};--d2:${(SL_DECOR[r.cor]||SL_DECOR.rosa)[1]}"><div class="slsign sm"><span>📸</span>Book do ${esc(r.nome)}<span>📸</span></div>
+  ${r.book.length?`<div class="slbook">${r.book.map((b,i)=>`<div class="slpolaroid">${slClientSVG(b.c)}<small>${esc(b.c.nome)} · ${"⭐".repeat(b.s)} · ${dtBR(b.d)}</small><button class="ic" data-act="slbookdel" data-i="${i}" aria-label="Excluir">🗑️</button></div>`).join("")}</div>`:`<div class="cbhint">O book ainda está vazio. Atenda uma cliente e guarde a foto!</div>`}</div>`; };
+function slFinish(){ const g=V.game, c=g.c; let stars;
+  if(g.surpresa) stars=Math.min(5,2+Math.min(3,Object.keys(g.done).length-1));
+  else { const ok=g.reqs.filter(q=>slReqOk(c,q)).length; stars=Math.max(1,Math.min(5,Math.round(1+ok/g.reqs.length*3+(g.acts>=4?1:0)))); }
+  const fala=stars>=5?"Amei! Ficou perfeito! Vou voltar sempre! 😍":stars>=4?"Ficou lindo, obrigada! 💖":stars>=3?"Gostei! Mas faltou um pouquinho do que eu pedi.":"Hmm… não era bem isso que eu pedi, mas obrigada!";
+  const moedas=5+stars*3, gemas=0, r=slRec(V.player); r.moedas+=moedas; r.atend++; saveSLR(); addStarsTo(V.player,Math.max(1,stars-2));
+  g.fim={stars,fala,moedas,gemas}; g.won=g.asked===0||g.correct>=Math.ceil(g.asked/2); sfx("win"); confetti(40); speak(fala,"pt"); render(true); }
+/* --------- gestos --------- */
+let slHoldT=null;
+document.addEventListener("pointerdown",e=>{ if(V.screen!=="sl") return; const g=V.game; if(!g||g.type!=="sl"||g.q||g.fim) return;
+  const h=e.target.closest&&e.target.closest("[data-slhold]"); if(h){ e.preventDefault(); const ss=g.ss; ss.hold=true; clearInterval(slHoldT); slHoldT=setInterval(()=>{ if(V.game!==g||!ss.hold){ clearInterval(slHoldT); return; } ss.p=Math.min(100,ss.p+5); const u=document.querySelector(".slpanel .cbbar u"); if(u) u.style.width=ss.p+"%"; if(ss.p>=100){ clearInterval(slHoldT); ss.hold=false; slHoldDone(); } },90); return; }
+  const a=e.target.closest&&e.target.closest("#slArea"); if(a&&g.st==="pintar"&&g.ss.phase===1){ e.preventDefault(); g.ss.drag=[e.clientX,e.clientY]; } });
+document.addEventListener("pointermove",e=>{ const g=V.game; if(!g||g.type!=="sl"||!g.ss||!g.ss.drag) return; const [x0,y0]=g.ss.drag; g.ss.d+=Math.hypot(e.clientX-x0,e.clientY-y0); g.ss.drag=[e.clientX,e.clientY]; const pr=document.querySelector(".slpanel .cbprog"); if(pr) pr.textContent=Math.min(100,Math.round(g.ss.d/350*100))+"%";
+  if(g.ss.d>=350){ g.ss.drag=null; const H=g.c.hair; if(g.ss.mec&&g.ss.col!=="arco") H.mechas=g.ss.col; else { H.color=g.ss.col; H.mechas=null; } H.wig=null; slInitSt(); slAct("Cabelo pintado!"); } });
+document.addEventListener("pointerup",()=>{ const g=V.game; if(!g||g.type!=="sl"||!g.ss) return; g.ss.drag=null; if(g.ss.hold){ g.ss.hold=false; clearInterval(slHoldT); } });
+function slHoldDone(){ const g=V.game, s=g.st;
+  if(s==="lavar"){ g.c.hair.dirty=false; slInitSt(); slAct("Cabelo lavadinho!"); }
+  if(s==="pentear"){ g.c.hair.style=g.ss.style; g.c.hair.wig=null; slInitSt(); slAct("Penteado pronto!"); }
+  if(s==="unhas"){ g.c.nails={c:g.ss.col,pat:g.ss.pat,n:5}; slInitSt(); slAct("Unhas lindas!"); } }
+
 /* ===================== FIM DA AVENTURA (DEVOCIONAL) ===================== */
 const DEVOS=[
  {id:"amor",e:"💛",tags:["jesus","mateus","joao","marcos"],tema:"Amor",hist:"Um homem perguntou a Jesus qual era o mandamento mais importante. Jesus respondeu: amar a Deus de todo o coração e amar o próximo como a nós mesmos.",vers:"Amem uns aos outros. Assim como eu os amei, amem também uns aos outros.",ref:"João 13:34",expl:"Jesus quer que a gente trate as pessoas com o mesmo carinho que Ele tem por nós.",refl:"Amar é fazer coisas boas para os outros, mesmo quando ninguém está vendo.",orac:"Jesus, obrigado por me amar. Ensina-me a amar as pessoas como Tu amas. Amém!",miss:["Espalhe o amor!","Hoje, faça algo especial por alguém da sua família. Pode ser um abraço, ajudar a guardar os brinquedos ou dizer uma palavra carinhosa."]},
@@ -4959,6 +5478,7 @@ function render(keepScroll){
   if(V.jrun&&[].concat(V.jrun.scr).includes(V.screen)){ $("#app").querySelector(".bar")?.insertAdjacentHTML("afterend",`<div class="jbanner">🗺️ Etapa ${V.jrun.i+1} da Jornada <button class="btn sm" data-act="jvoltar">Voltar ao mapa</button></div>`); jCheck(); if(V.jmodal) $("#app").insertAdjacentHTML("beforeend",jModalHTML()); }
   if(V.screen==="tes"&&V.tsAnim) setTimeout(tsAfter,80);
   pacKick();
+  cbKick();
   if(V.screen==="artPlay") artMount();
   if(V.screen==="jmapa"){ if(V.jAnim) setTimeout(jAfterMap,60); else if(!keepScroll) setTimeout(jScrollCur,60); }
   if(keepScroll) window.scrollTo(0,y);
@@ -5265,6 +5785,61 @@ document.addEventListener("click",e=>{
     case "qsperg": qsPergNew(); if(V.screen!=="qsPerg") go("qsPerg"); else render(); setTimeout(()=>{ const g=V.game; if(g&&g.type==="qsp") speak(g.en?"I am one of these cards. Ask me questions!":"Eu sou uma destas cartas! Faça perguntas para descobrir.",g.en?"en":"pt"); },300); break;
     case "qsask": { const g=V.game, q=qsQuestions(g).find(x=>x.k===el.dataset.k); if(!q) break; const a=q.f(g.secret); g.asked.push({k:q.k,t:q.t,a}); g.last={t:q.t,a}; g.cand.forEach((c,i)=>{ if(!g.out.includes(i)&&q.f(c)!==a) g.out.push(i); }); speak(a?(g.en?"Yes!":"Sim!"):(g.en?"No!":"Não!"),g.en?"en":"pt"); sfx(a?"ok":"tap"); render(true); break; }
     case "qsguess": { const g=V.game, i=+el.dataset.i, c=g.cand[i]; if(g.state!=="play"||g.out.includes(i)) break; if(c===g.secret){ g.state="win"; const n=g.asked.length+g.guesses; g.stars=n<=lvN(4,4,5)?3:n<=lvN(6,7,8)?2:1; addStarsTo(V.player,g.stars); sfx("win"); confetti(40); speak(g.en?`Yes! I am ${g.secret.name}!`:`Acertou! Eu sou ${g.secret.name}!`,g.en?"en":"pt"); } else { g.out.push(i); g.guesses++; g.last={t:g.en?`Am I ${c.name}?`:`Você é ${c.name}?`,a:false}; sfx("no"); speak(g.en?"No, I'm not!":"Não sou eu!",g.en?"en":"pt"); } render(true); break; }
+    case "cbnovo": V.cbDraft={nome:"",idade:"m0",skin:1,hair:"liso",hairC:"castanho",eyes:"castanho",cuid:"mamae",roupa:"macacao",pent:"solto",acc:"nada",needs:{fome:70,sono:70,limpeza:70,alegria:70,carinho:70,saude:90}}; go("cbCria"); break;
+    case "cbdset": { const d=V.cbDraft, f=el.dataset.f; const nm=$("#cbNome"); if(nm) d.nome=nm.value; d[f]=f==="skin"?+el.dataset.v:el.dataset.v; if(f==="hair"&&d.hair==="careca") d.pent="solto"; sfx("tap"); render(true); break; }
+    case "cbcriar": { const d=V.cbDraft, nm=$("#cbNome"); d.nome=((nm&&nm.value)||"").trim()||"Bebê"; const r=cbRec(V.player), b={...d,id:uid(),t:Date.now()}; r.babies.unshift(b); r.babies=r.babies.slice(0,8); saveCBR(); V.cbId=b.id; V.cbRoom="quarto"; V.cbDraft=null; V.game={type:"cb",won:false,count:0}; go("cb"); speak(`Oi, ${b.nome}! Vamos cuidar de você com muito amor!`,"pt"); break; }
+    case "cbopen": { V.cbId=id; const b=cbBaby(); cbDecayAway(b); saveCBR(); V.cbRoom="quarto"; V.game={type:"cb",won:false,count:0}; go("cb"); const ask=cbAsk(b); if(ask) setTimeout(()=>speak(ask,"pt"),300); break; }
+    case "cbroom": V.cbRoom=el.dataset.v; sfx("tap"); render(true); break;
+    case "cbacao": cbStartAcao(el.dataset.v); break;
+    case "cbminisay": cbSayStep(); break;
+    case "cbminiclose": V.cbMini=null; clearInterval(cbAviT); render(true); break;
+    case "cbminiok": V.cbMini=null; render(true); break;
+    case "cbtgt": { const m=V.cbMini, s=m.a.steps[m.si]; m.st.hit++; sfx(s.dirty?"tap":"ok"); if(m.st.hit>=s.n) cbStepDone(s.fim); else render(true); break; }
+    case "cbspoon": { const m=V.cbMini, s=m.a.steps[m.si]; if(m.st.open){ m.st.hits++; m.st.open=false; sfx("ok"); speak(pick(["Nham!","Hummm!","Delícia!"]),"pt"); if(m.st.hits>=s.n){ clearInterval(cbAviT); cbStepDone("Comeu tudinho!"); break; } m.msg=""; } else { m.msg="Espere a boquinha abrir! 😮"; sfx("no"); } render(true); break; }
+    case "cbch": { const m=V.cbMini, s=m.a.steps[m.si], k=+el.dataset.k; if(s.o[k][2]){ cbStepDone(s.ok); } else { m.st.tried.push(k); m.msg="Hmm… essa não é a melhor escolha. Tente outra!"; sfx("no"); render(true); } break; }
+    case "cbord": { const m=V.cbMini, s=m.a.steps[m.si], i=+el.dataset.i; if(i===m.st.got){ m.st.got++; m.msg=""; sfx("ok"); if(m.st.got>=s.o.length){ cbStepDone("Fralda limpinha!"); break; } } else { m.msg=`Quase! Primeiro: ${s.o[m.st.got][1].toLowerCase()}.`; sfx("no"); } render(true); break; }
+    case "cbblk": { const m=V.cbMini, s=m.a.steps[m.si], v=+el.dataset.v; m.st.done=m.st.done||[]; const need=[4,3,2,1].slice(0,s.n)[m.st.done.length]; if(v===need){ m.st.done.push(v); sfx("ok"); m.msg=""; if(m.st.done.length>=s.n){ cbStepDone("Que torre linda!"); break; } } else { m.msg="Comece pelo bloco maior!"; sfx("no"); } render(true); break; }
+    case "cbpent": V.cbMini.b.pent=el.dataset.v; sfx("tap"); render(true); break;
+    case "cbacc": V.cbMini.b.acc=el.dataset.v; sfx("tap"); render(true); break;
+    case "cbpentok": { const r=cbRec(V.player); r.cont.penteado=(r.cont.penteado||0)+1; cbStepDone("Ficou lindo!"); break; }
+    case "cbroupa": V.cbWard=true; render(true); break;
+    case "cbwardclose": V.cbWard=false; saveCBR(); render(true); break;
+    case "cbveste": { const b=cbBaby(), x=CB_ROUPAS.find(r=>r.id===el.dataset.v); if(x.acc) b.extra=x.id; else b.roupa=x.id; b.needs.alegria=cbClamp(b.needs.alegria+3); saveCBR(); sfx("ok"); render(true); break; }
+    case "cbtiraacc": cbBaby().extra=null; saveCBR(); render(true); break;
+    case "cbcompra": { const r=cbRec(V.player), x=CB_ROUPAS.find(c=>c.id===el.dataset.v); if(r.owned.includes(x.id)){ const b=cbBaby(); if(b){ if(x.acc) b.extra=x.id; else b.roupa=x.id; saveCBR(); toast(`${b.nome} está usando: ${x.n}`); render(true); } break; } if(r.moedas<x.p){ toast(`Faltam 🪙 ${x.p-r.moedas}. Cuide do bebê para ganhar mais moedas!`); break; } r.moedas-=x.p; r.owned.push(x.id); r.cont.compras=(r.cont.compras||0)+1; const b=cbBaby(); if(b){ if(x.acc) b.extra=x.id; else b.roupa=x.id; } cbConq(r); saveCBR(); sfx("win"); confetti(20); toast(`🛍️ Comprou: ${x.n}!`); render(true); break; }
+    case "cbfoto": { const r=cbRec(V.player), b=cbBaby(); r.fotos.unshift({b:JSON.parse(JSON.stringify(b)),face:"ri",l:CB_ROOMS[V.cbRoom||"quarto"][1],d:hojeStr()}); r.fotos=r.fotos.slice(0,24); cbConq(r); saveCBR(); sfx("win"); confetti(16); toast("📸 Foto guardada no álbum!"); break; }
+    case "cbfotodel": { const r=cbRec(V.player); r.fotos.splice(+el.dataset.i,1); saveCBR(); render(true); break; }
+    case "cbcresce": { const b=cbBaby(), ord=["m0","m6","a1"], i=ord.indexOf(b.idade); if(i<2){ b.idade=ord[i+1]; saveCBR(); sfx("win"); confetti(30); speak(`${b.nome} cresceu! Agora é ${CB_IDADE[b.idade][1]}!`,"pt"); render(true); } else toast("Em breve: virar criança e ir para a escola! 🎒"); break; }
+    case "slcor": { const r=slRec(V.player); const nm=$("#slNome"); if(nm) r.nome=nm.value.trim()||r.nome; r.cor=el.dataset.v; saveSLR(); render(true); break; }
+    case "slarea": { const r=slRec(V.player), v=el.dataset.v, all=Object.keys(SL_AREAS); const nm=$("#slNome"); if(nm) r.nome=nm.value.trim()||r.nome; if(v==="all") r.areas=all.slice(); else { const was=all.every(a=>r.areas.includes(a)); r.areas=was?[v]:(r.areas.includes(v)?r.areas.filter(x=>x!==v):[...r.areas,v]); if(!r.areas.length) r.areas=all.slice(); } saveSLR(); render(true); break; }
+    case "slgo": { const r=slRec(V.player), nm=$("#slNome"); if(nm) r.nome=nm.value.trim()||r.nome; saveSLR(); slStart(); go("sl"); setTimeout(()=>{ const g=V.game; if(g&&g.type==="sl") speak(`Chegou a ${g.c.nome}! ${g.fala}`,"pt"); },300); break; }
+    case "slst": V.game.st=el.dataset.v; slInitSt(); sfx("tap"); render(true); break;
+    case "sltgt": { const g=V.game, ss=g.ss; ss.hit++; sfx("tap"); if(g.st==="lavar"&&ss.hit>=6){ ss.phase=1; ss.p=0; speak("Agora segure o chuveirinho para enxaguar!","pt"); } if(g.st==="cortar"&&ss.hit>=3){ g.c.hair.len=ss.len; g.c.hair.bangs=ss.bangs; g.c.hair.wig=null; slInitSt(); slAct("Corte novo!"); break; } render(true); break; }
+    case "sllen": V.game.ss.len=el.dataset.v; render(true); break;
+    case "slbangs": V.game.ss.bangs=!V.game.ss.bangs; render(true); break;
+    case "slcut": { const g=V.game; if(g.c.hair.wig){ g.ss.msg="Tire a peruca antes de cortar!"; render(true); break; } g.ss.phase=1; render(true); break; }
+    case "slpcol": V.game.ss.col=el.dataset.v; V.game.ss.mec=!!($("#slMec")&&$("#slMec").checked); render(true); break;
+    case "slpaint": { const g=V.game; g.ss.mec=!!($("#slMec")&&$("#slMec").checked); g.ss.phase=1; g.ss.d=0; speak("Passe o pincel no cabelo!","pt"); render(true); break; }
+    case "slsty": V.game.ss.style=el.dataset.v; render(true); break;
+    case "slstyok": V.game.ss.phase=1; V.game.ss.p=0; render(true); break;
+    case "slwig": { const g=V.game; g.c.hair.wig=el.dataset.v; slAct("Peruca nova!"); break; }
+    case "slwigoff": V.game.c.hair.wig=null; render(true); break;
+    case "slmk": { const g=V.game, f=el.dataset.f, v=el.dataset.v; g.c[f]=g.c[f]===v?null:v; g.ss.mk=true; sfx("tap"); render(true); break; }
+    case "slmkt": { const g=V.game, f=el.dataset.f; g.c[f]=!g.c[f]; g.ss.mk=true; sfx("tap"); render(true); break; }
+    case "slmkok": { const g=V.game; if(!g.ss.mk){ g.ss.msg="Escolha alguma maquiagem primeiro!"; render(true); break; } slInitSt(); slAct("Maquiagem pronta!"); break; }
+    case "slncol": V.game.ss.col=el.dataset.v; V.game.ss.done=[]; V.game.ss.p=0; sfx("tap"); render(true); break;
+    case "slnpat": V.game.ss.pat=el.dataset.v; sfx("tap"); render(true); break;
+    case "slnail": { const ss=V.game.ss, i=+el.dataset.i; if(!ss.done.includes(i)){ ss.done.push(i); sfx("tap"); if(ss.done.length===5) speak("Agora segure para secar!","pt"); } render(true); break; }
+    case "slroupa": V.game.c.roupa=el.dataset.v; V.game.ss.pv=true; sfx("tap"); render(true); break;
+    case "slacc": { const c=V.game.c, k=el.dataset.v; c.acc=c.acc.includes(k)?c.acc.filter(x=>x!==k):[...c.acc,k]; if(k==="chapeu") c.acc=c.acc.filter(x=>x!=="tiara"||!c.acc.includes("chapeu")); if(k==="tiara") c.acc=c.acc.filter(x=>x!=="chapeu"||!c.acc.includes("tiara")); V.game.ss.pv=true; sfx("tap"); render(true); break; }
+    case "slprovok": { const g=V.game; if(!g.ss.pv){ g.ss.msg="Troque a roupa ou escolha um acessório primeiro!"; render(true); break; } slInitSt(); slAct("Look pronto!"); break; }
+    case "slqread": if(V.game&&V.game.q) speak(V.game.q.q.t,"pt"); break;
+    case "slqans": { const g=V.game, k=+el.dataset.k, ok=g.q.q.opts[k].ok; g.q.res={ok,k}; g.asked++; if(ok){ g.correct++; const r=slRec(V.player); r.gemas+=2; r.acertos++; saveSLR(); addStarsTo(V.player,1); sfx("win"); speak("Acertou!","pt"); if(g.q.q.en) setTimeout(()=>speak(g.q.q.en,"en"),700); } else { g.wrong++; sfx("no"); speak("Quase! "+(g.q.q.why||""),"pt"); } render(true); break; }
+    case "slqok": V.game.q=null; render(true); break;
+    case "slfim": slFinish(); break;
+    case "slbook": { const g=V.game, r=slRec(V.player); r.book.unshift({c:JSON.parse(JSON.stringify(g.c)),s:g.fim.stars,d:hojeStr()}); r.book=r.book.slice(0,24); saveSLR(); g.fim.saved=true; sfx("ok"); toast("📸 Guardado no book!"); render(true); break; }
+    case "slbookdel": { const r=slRec(V.player); r.book.splice(+el.dataset.i,1); saveSLR(); render(true); break; }
+    case "slnext": slStart(); render(true); window.scrollTo(0,0); setTimeout(()=>{ const g=V.game; if(g&&g.type==="sl") speak(`Chegou a ${g.c.nome}! ${g.fala}`,"pt"); },300); break;
     case "quizn": V.quizN=+el.dataset.n; V.game=null; render(true); break;
     case "qans": { const g=V.game, q=g.qs[g.i], k=+el.dataset.k; if(q.done) break;
       if(q.opts[k].en===q.w.en){ q.done=true; if(!q.tried.length){ g.ok++; addStars(1); } speak(q.w.en); }
